@@ -1,0 +1,57 @@
+nohup: ignoring input
+PTBTokenizer tokenized 307315 tokens at 989773.90 tokens per second.
+PTBTokenizer tokenized 70631 tokens at 440164.27 tokens per second.
+Parsing reference captions
+Parsing test captions
+Initiating Stanford parsing pipeline
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator tokenize
+[main] INFO edu.stanford.nlp.pipeline.TokenizerAnnotator - TokenizerAnnotator: No tokenizer type provided. Defaulting to PTBTokenizer.
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ssplit
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator parse
+[main] INFO edu.stanford.nlp.parser.common.ParserGrammar - Loading parser from serialized file edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz ... 
+done [0.5 sec].
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator lemma
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ner
+Loading classifier from edu/stanford/nlp/models/ner/english.all.3class.distsim.crf.ser.gz ... done [1.4 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.muc.7class.distsim.crf.ser.gz ... done [0.5 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.conll.4class.distsim.crf.ser.gz ... done [0.5 sec].
+Threads( StanfordCoreNLP ) [19.395 seconds]
+Error: Could not cache item to /hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/pycocoevalcap/spice/cache with key:
+"a stop sign with a sticker on it that says sentrifing gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gentrification gent"
+Caption may be too long
+SPICE evaluation took: 31.18 s
+loading annotations into memory...
+Done (t=0.08s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.02s)
+creating index...
+index created!
+tokenization...
+setting up scorers...
+computing Bleu score...
+{'testlen': 60119, 'reflen': 55963, 'guess': [60119, 55119, 50119, 45119], 'correct': [43736, 24491, 12059, 5837]}
+ratio: 1.074263352572216
+Bleu_1: 0.727
+Bleu_2: 0.569
+Bleu_3: 0.427
+Bleu_4: 0.317
+computing METEOR score...
+METEOR: 0.296
+computing Rouge score...
+ROUGE_L: 0.560
+computing CIDEr score...
+CIDEr: 1.137
+computing SPICE score...
+SPICE: 0.235
+
+Evaluation Scores:
+Bleu_1: 0.727
+Bleu_2: 0.569
+Bleu_3: 0.427
+Bleu_4: 0.317
+METEOR: 0.296
+ROUGE_L: 0.560
+CIDEr: 1.137
+SPICE: 0.235

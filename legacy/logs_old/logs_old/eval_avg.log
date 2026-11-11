@@ -1,0 +1,135 @@
+nohup: ignoring input
+2662715 | 2025-10-27 07:56:16,574 | 🔵 info | run_eval | func/eval.py:29 | model_name deepseek-avg | lora_path /hpcfs/users/a1956473/projects/mm_difs/models_saved/deepseek-avg/epoch_1
+2662715 | 2025-10-27 07:56:18,782 | 🔵 info | get_balanced_memory | lib/accelerate/utils/modeling.py:1004 | We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+300-07-56-16-4514
+start importing transformers
+start importing evaluate
+done importing everything
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.46s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.27s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.24s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.27s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+2662715 | 2025-10-27 07:56:34,384 | 🔵 info | run_eval            |                     func/eval.py:45   | start importing metrics
+2662715 | 2025-10-27 07:56:38,645 | 🔵 info | show                |           lib/nltk/downloader.py:766  | [nltk_data] Downloading package wordnet to /home/a1956473/nltk_data...
+2662715 | 2025-10-27 07:56:38,665 | 🔵 info | show                |           lib/nltk/downloader.py:766  | [nltk_data]   Package wordnet is already up-to-date!
+2662715 | 2025-10-27 07:56:38,665 | 🔵 info | show                |           lib/nltk/downloader.py:766  | [nltk_data] Downloading package punkt_tab to
+[nltk_data]     /home/a1956473/nltk_data...
+2662715 | 2025-10-27 07:56:38,692 | 🔵 info | show                |           lib/nltk/downloader.py:766  | [nltk_data]   Package punkt_tab is already up-to-date!
+2662715 | 2025-10-27 07:56:38,692 | 🔵 info | show                |           lib/nltk/downloader.py:766  | [nltk_data] Downloading package omw-1.4 to /home/a1956473/nltk_data...
+2662715 | 2025-10-27 07:56:38,741 | 🔵 info | show                |           lib/nltk/downloader.py:766  | [nltk_data]   Package omw-1.4 is already up-to-date!
+2662715 | 2025-10-27 07:56:40,044 | 🔵 info | run_eval            |                     func/eval.py:49   | done importing metrics
+2662715 | 2025-10-27 07:56:42,259 | 🔴 error | log_wrap            |                            logab:0    | CUDA out of memory. Tried to allocate 768.00 MiB. GPU 0 has a total capacity of 39.41 GiB of which 463.56 MiB is free. Process 3815378 has 7.89 GiB memory in use. Process 2662037 has 15.19 GiB memory in use. Including non-PyTorch memory, this process has 15.87 GiB memory in use. Of the allocated memory 13.84 GiB is allocated by PyTorch, and 411.11 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2662715 | 2025-10-27 07:56:42,259 | 🔵 info  | log_wrap            |                            logab:0    | Execution time 25.6868 seconds
+--------+-------------------------+----------+---------------------+---------------------------------------+-----------------------------------------
+
+Traceback (most recent call last):
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/logab/log_utils.py", line 188, in log_wrap
+    yield
+  File "/hpcfs/users/a1956473/projects/mm_difs/xec_test.py", line 12, in <module>
+    fire.Fire(run_eval)
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/scratchdata1/users/a1956473/projects/mm_difs/func/eval.py", line 57, in run_eval
+    outputs = model.generate(**batch, max_new_tokens=128, pad_token_id=processor.tokenizer.eos_token_id, eos_token_id=processor.tokenizer.eos_token_id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/peft/peft_model.py", line 886, in generate
+    return self.get_base_model().generate(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/generation/utils.py", line 2634, in generate
+    result = self._sample(
+             ^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/generation/utils.py", line 3615, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/utils/generic.py", line 959, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/models/deepseek_vl_hybrid/modeling_deepseek_vl_hybrid.py", line 452, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/utils/generic.py", line 959, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/models/deepseek_vl_hybrid/modeling_deepseek_vl_hybrid.py", line 349, in forward
+    image_embeds = self.get_image_features(pixel_values, high_res_pixel_values)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/models/deepseek_vl_hybrid/modeling_deepseek_vl_hybrid.py", line 284, in get_image_features
+    high_res_vision_encodings = self.get_high_res_image_features(high_res_pixel_values)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/models/deepseek_vl_hybrid/modeling_deepseek_vl_hybrid.py", line 379, in get_high_res_image_features
+    output = self.high_res_vision_model(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/models/sam/modeling_sam.py", line 1107, in forward
+    return self.vision_encoder(pixel_values, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/utils/generic.py", line 1083, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/models/sam/modeling_sam.py", line 1077, in forward
+    hidden_states = layer_module(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/utils/generic.py", line 1043, in wrapped_forward
+    output = orig_forward(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/models/sam/modeling_sam.py", line 977, in forward
+    hidden_states, attn_weights = self.attn(
+                                  ^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/models/sam/modeling_sam.py", line 876, in forward
+    decomposed_rel_pos = self.get_decomposed_rel_pos(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/models/sam/modeling_sam.py", line 807, in get_decomposed_rel_pos
+    decomposed_rel_pos = rel_h[:, :, :, :, None] + rel_w[:, :, :, None, :]
+                         ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 768.00 MiB. GPU 0 has a total capacity of 39.41 GiB of which 463.56 MiB is free. Process 3815378 has 7.89 GiB memory in use. Process 2662037 has 15.19 GiB memory in use. Including non-PyTorch memory, this process has 15.87 GiB memory in use. Of the allocated memory 13.84 GiB is allocated by PyTorch, and 411.11 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+--------+-------------------------+----------+---------------------+---------------------------------------+-----------------------------------------

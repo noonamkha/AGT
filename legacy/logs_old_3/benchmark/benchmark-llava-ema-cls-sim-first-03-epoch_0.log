@@ -1,0 +1,53 @@
+PTBTokenizer tokenized 307315 tokens at 1155933.65 tokens per second.
+PTBTokenizer tokenized 60527 tokens at 394794.67 tokens per second.
+Parsing reference captions
+Parsing test captions
+Initiating Stanford parsing pipeline
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator tokenize
+[main] INFO edu.stanford.nlp.pipeline.TokenizerAnnotator - TokenizerAnnotator: No tokenizer type provided. Defaulting to PTBTokenizer.
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ssplit
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator parse
+[main] INFO edu.stanford.nlp.parser.common.ParserGrammar - Loading parser from serialized file edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz ... 
+done [0.4 sec].
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator lemma
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ner
+Loading classifier from edu/stanford/nlp/models/ner/english.all.3class.distsim.crf.ser.gz ... done [1.2 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.muc.7class.distsim.crf.ser.gz ... done [0.5 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.conll.4class.distsim.crf.ser.gz ... done [0.6 sec].
+Threads( StanfordCoreNLP ) [7.734 seconds]
+SPICE evaluation took: 16.95 s
+loading annotations into memory...
+Done (t=0.09s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.03s)
+creating index...
+index created!
+tokenization...
+setting up scorers...
+computing Bleu score...
+{'testlen': 50146, 'reflen': 49705, 'guess': [50146, 45146, 40146, 35146], 'correct': [39028, 21772, 10364, 4668]}
+ratio: 1.0088723468463734
+Bleu_1: 0.778
+Bleu_2: 0.613
+Bleu_3: 0.459
+Bleu_4: 0.337
+computing METEOR score...
+METEOR: 0.287
+computing Rouge score...
+ROUGE_L: 0.575
+computing CIDEr score...
+CIDEr: 1.176
+computing SPICE score...
+SPICE: 0.225
+
+Evaluation Scores:
+Bleu_1: 0.778
+Bleu_2: 0.613
+Bleu_3: 0.459
+Bleu_4: 0.337
+METEOR: 0.287
+ROUGE_L: 0.575
+CIDEr: 1.176
+SPICE: 0.225

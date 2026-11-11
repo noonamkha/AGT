@@ -1,0 +1,21 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+3658537 | 2025-11-20 14:26:24 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+Using the latest cached version of the dataset since namkha1032/coco-mini-30k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-mini-30k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-30k/default/0.0.0/92019eec65034f7a7dff9299317c52733932db35 (last modified on Wed Nov 19 16:53:09 2025).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-30k/default/0.0.0/92019eec65034f7a7dff9299317c52733932db35 (last modified on Wed Nov 19 16:53:09 2025).
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stabilityai/stable-diffusion-xl-base-1.0: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:00,  7.77it/s]Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:02,  2.03it/s]Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:02,  1.83it/s]Loading pipeline components...:  57%|█████▋    | 4/7 [00:14<00:16,  5.49s/it]Loading pipeline components...:  71%|███████▏  | 5/7 [00:14<00:07,  3.56s/it]Loading pipeline components...:  86%|████████▌ | 6/7 [00:18<00:03,  3.80s/it]Loading pipeline components...: 100%|██████████| 7/7 [00:19<00:00,  2.72s/it]
+3658537 | 2025-11-20 14:26:46 | INFO     | func/diff_gen.py:29 | gen_image | model downloaded successfully
+3658537 | 2025-11-20 14:27:12 | INFO     | func/diff_gen.py:31 | gen_image | model loaded successfully
+3658537 | 2025-11-20 14:27:12 | INFO     | func/diff_gen.py:46 | gen_image | start_index: 1000 | end_index: 2000 | total: 1000
+3658537 | 2025-11-20 14:27:39 | INFO     | func/diff_gen.py:66 | gen_image | Finish 1232/1000 | image_id: 255769 | caption: A large city bus is parked on the side of a street.
+3658537 | 2025-11-20 14:27:57 | INFO     | func/diff_gen.py:66 | gen_image | Finish 1233/1000 | image_id: 510358 | caption: The back of a stopped bus is on the side of the street with an open door.
+3658537 | 2025-11-20 14:28:15 | INFO     | func/diff_gen.py:66 | gen_image | Finish 1234/1000 | image_id: 19158 | caption: A passenger bus parked at the sidewalk of a quiet street.
+3658537 | 2025-11-20 14:28:33 | INFO     | func/diff_gen.py:66 | gen_image | Finish 1235/1000 | image_id: 148458 | caption: The cat sits looking the other way as the pigeons congregate.
+3658537 | 2025-11-20 14:28:51 | INFO     | func/diff_gen.py:66 | gen_image | Finish 1236/1000 | image_id: 99584 | caption: A white bus with a painting of a blue flower on the front stopped on a street near a snow covered sidewalk.
+3658537 | 2025-11-20 14:29:08 | INFO     | func/diff_gen.py:66 | gen_image | Finish 1237/1000 | image_id: 26879 | caption: A sign for bicyclists to press a button to cross the road.
+3658537 | 2025-11-20 14:29:26 | INFO     | func/diff_gen.py:66 | gen_image | Finish 1238/1000 | image_id: 399864 | caption: A bus is moving along a narrow street next to trees with houses in the background.
+slurmstepd: error: *** JOB 6720996 ON p3-gpu-50 CANCELLED AT 2025-11-20T14:29:41 ***

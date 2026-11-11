@@ -1,0 +1,8 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+2114650 | 2026-01-18 10:41:43 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+2114650 | 2026-01-18 10:41:43 | INFO     | func/test_llava.py:45 | run_test_llava | model_path: /hpcfs/users/a1956473/projects/vlm-diff/checkpoints/llava-freeze-full-mse-first-01/epoch_0
+2114650 | 2026-01-18 10:41:43 | INFO     | func/test_llava.py:46 | run_test_llava | model_name: llava-freeze-full-mse-first-01
+[rank: 0] Seed set to 42
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]slurmstepd: error: *** JOB 7016515 ON p2-gpu-37 CANCELLED AT 2026-01-18T10:41:46 ***

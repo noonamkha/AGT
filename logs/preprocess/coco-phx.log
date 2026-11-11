@@ -1,0 +1,89 @@
+nohup: ignoring input
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+3409194 | 2026-02-17 10:39:52 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/lightning/fabric/plugins/environments/slurm.py:204: The `srun` command is available on your system but is not used. HINT: If your intention is to run Lightning on SLURM, prepend your python command with `srun` like so: srun python /scratchdata1/users/a1956473/projects/vlm-diff/func/ ...
+You are using a CUDA device ('NVIDIA A100-PCIE-40GB') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+Seed set to 42
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap | Caught FileNotFoundError in DataLoader worker process 0.
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap | Original Traceback (most recent call last):
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |   File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |     data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |            ^^^^^^^^^^^^^^^^^^^^
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |   File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |     data = [self.dataset[idx] for idx in possibly_batched_index]
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |   File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |     data = [self.dataset[idx] for idx in possibly_batched_index]
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |             ~~~~~~~~~~~~^^^^^
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |   File "/scratchdata1/users/a1956473/projects/vlm-diff/data/data_handle.py", line 164, in __getitem__
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |     return self.preprocess_image_cap(self.dataset[idx])
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |   File "/scratchdata1/users/a1956473/projects/vlm-diff/data/data_handle.py", line 144, in preprocess_image_cap
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |     images = [Image.open(p).convert("RGB") for p in image_paths]
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |   File "/scratchdata1/users/a1956473/projects/vlm-diff/data/data_handle.py", line 144, in <listcomp>
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |     images = [Image.open(p).convert("RGB") for p in image_paths]
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |               ^^^^^^^^^^^^^
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |   File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/PIL/Image.py", line 3513, in open
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |     fp = builtins.open(filename, "rb")
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+3409194 | 2026-02-17 10:40:06 | ERROR    | logab:0  | log_wrap | FileNotFoundError: [Errno 2] No such file or directory: '/hpcfs/users/a1956473/datasets/coco-gen/499636_0.jpg'
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+Traceback (most recent call last):
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/logab/log_utils.py", line 264, in log_wrap
+    yield
+  File "/scratchdata1/users/a1956473/projects/vlm-diff/func/savetensors.py", line 84, in <module>
+    Fire(save_tensors)
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratchdata1/users/a1956473/projects/vlm-diff/func/savetensors.py", line 77, in save_tensors
+    for batch_idx, (train_image_ids, batch_train) in enumerate(train_loader):
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/lightning/fabric/wrappers.py", line 326, in __iter__
+    for item in self._dataloader:
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 733, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1515, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1550, in _process_data
+    data.reraise()
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/_utils.py", line 750, in reraise
+    raise exception
+FileNotFoundError: Caught FileNotFoundError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "/scratchdata1/users/a1956473/projects/vlm-diff/data/data_handle.py", line 164, in __getitem__
+    return self.preprocess_image_cap(self.dataset[idx])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratchdata1/users/a1956473/projects/vlm-diff/data/data_handle.py", line 144, in preprocess_image_cap
+    images = [Image.open(p).convert("RGB") for p in image_paths]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratchdata1/users/a1956473/projects/vlm-diff/data/data_handle.py", line 144, in <listcomp>
+    images = [Image.open(p).convert("RGB") for p in image_paths]
+              ^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/PIL/Image.py", line 3513, in open
+    fp = builtins.open(filename, "rb")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/hpcfs/users/a1956473/datasets/coco-gen/499636_0.jpg'
+
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+3409194 | 2026-02-17 10:40:06 | INFO     | logab:0  | log_wrap | Execution time 14.3072 seconds

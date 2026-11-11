@@ -1,0 +1,59 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+1789676 | 2026-01-25 15:27:48 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+1789676 | 2026-01-25 15:27:48 | INFO     | func/test.py:50 | run_test_llava | model_name: llava-ft-rank-8-input--2
+1789676 | 2026-01-25 15:27:48 | INFO     | func/test.py:50 | run_test_llava | epoch: epoch_0
+1789676 | 2026-01-25 15:27:48 | INFO     | func/test.py:50 | run_test_llava | batch_size: 32
+1789676 | 2026-01-25 15:27:48 | INFO     | func/test.py:50 | run_test_llava | dataset: coco-karpathy
+1789676 | 2026-01-25 15:27:48 | INFO     | func/test.py:50 | run_test_llava | devices: [0]
+1789676 | 2026-01-25 15:27:48 | INFO     | func/test.py:50 | run_test_llava | model_id: llava-hf/llava-1.5-7b-hf
+[rank: 0] Seed set to 42
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]
+--------+---------------------+----------+-----------------+----------------+---------------------------------------------------
+1789676 | 2026-01-25 15:27:50 | ERROR    |        logab:0  | log_wrap       | Error(s) in loading state_dict for Embedding:
+1789676 | 2026-01-25 15:27:50 | ERROR    |        logab:0  | log_wrap       | 	size mismatch for weight: copying a param with shape torch.Size([32064, 4096]) from checkpoint, the shape in current model is torch.Size([32000, 4096]).
+--------+---------------------+----------+-----------------+----------------+---------------------------------------------------
+--------+---------------------+----------+-----------------+----------------+---------------------------------------------------
+Traceback (most recent call last):
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/logab/log_utils.py", line 253, in log_wrap
+    yield
+  File "/scratchdata1/users/a1956473/projects/vlm-diff/func/test.py", line 122, in <module>
+    Fire(run_test_llava)
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratchdata1/users/a1956473/projects/vlm-diff/func/test.py", line 66, in run_test_llava
+    model = LlavaForConditionalGeneration.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+    ) = cls._load_pretrained_model(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+    _error_msgs, disk_offload_index = load_shard_file(args)
+                                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/modeling_utils.py", line 843, in load_shard_file
+    disk_offload_index = _load_state_dict_into_meta_model(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/modeling_utils.py", line 770, in _load_state_dict_into_meta_model
+    _load_parameter_into_model(model, param_name, param.to(param_device))
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/modeling_utils.py", line 667, in _load_parameter_into_model
+    module.load_state_dict({param_type: tensor}, strict=False, assign=True)
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/nn/modules/module.py", line 2593, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for Embedding:
+	size mismatch for weight: copying a param with shape torch.Size([32064, 4096]) from checkpoint, the shape in current model is torch.Size([32000, 4096]).
+--------+---------------------+----------+-----------------+----------------+---------------------------------------------------
+1789676 | 2026-01-25 15:27:50 | INFO     |        logab:0  | log_wrap       | Execution time 2.6823 seconds

@@ -1,0 +1,60 @@
+PTBTokenizer tokenized 307085 tokens at 1100988.50 tokens per second.
+PTBTokenizer tokenized 71492 tokens at 414110.76 tokens per second.
+Parsing reference captions
+Parsing test captions
+Initiating Stanford parsing pipeline
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator tokenize
+[main] INFO edu.stanford.nlp.pipeline.TokenizerAnnotator - TokenizerAnnotator: No tokenizer type provided. Defaulting to PTBTokenizer.
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ssplit
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator parse
+[main] INFO edu.stanford.nlp.parser.common.ParserGrammar - Loading parser from serialized file edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz ... 
+done [0.4 sec].
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator lemma
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ner
+Loading classifier from edu/stanford/nlp/models/ner/english.all.3class.distsim.crf.ser.gz ... done [1.3 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.muc.7class.distsim.crf.ser.gz ... done [0.5 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.conll.4class.distsim.crf.ser.gz ... done [0.6 sec].
+Threads( StanfordCoreNLP ) [54.669 seconds]
+Error: Could not cache item to /hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/pycocoevalcap/spice/cache with key:
+"a plate of food with a sandwich and a plate of fries and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with a sandwich and a plate of food with"
+Caption may be too long
+SPICE evaluation took: 1.072 min
+------------------------------------------------------------------------
+result_file: coco-karpathy-llava-mylayer-ft-epoch_0
+annotation_file: coco-karpathy
+------------------------------------------------------------------------
+loading annotations into memory...
+Done (t=0.05s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.03s)
+creating index...
+index created!
+tokenization...
+setting up scorers...
+computing Bleu score...
+{'testlen': 60933, 'reflen': 56165, 'guess': [60933, 55933, 50933, 45933], 'correct': [44440, 25227, 12438, 5812]}
+ratio: 1.0848927267871258
+Bleu_1: 0.729
+Bleu_2: 0.574
+Bleu_3: 0.431
+Bleu_4: 0.318
+computing METEOR score...
+METEOR: 0.299
+computing Rouge score...
+ROUGE_L: 0.563
+computing CIDEr score...
+CIDEr: 1.146
+computing SPICE score...
+SPICE: 0.239
+
+Evaluation Scores:
+Bleu_1: 0.729
+Bleu_2: 0.574
+Bleu_3: 0.431
+Bleu_4: 0.318
+METEOR: 0.299
+ROUGE_L: 0.563
+CIDEr: 1.146
+SPICE: 0.239

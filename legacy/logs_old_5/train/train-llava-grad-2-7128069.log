@@ -1,0 +1,259 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+2659447 | 2026-01-29 17:36:32 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | is_diff: True
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | model_name: llava-grad-2
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | diff_scale: 1
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | llm_scale: 1
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | proj_flow: False
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | training_mode: ema
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | feature_mode: pooler
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | is_avg: False
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | norm: True
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | loss_fn: sim
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | dataset: coco-mini-15k
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | encoder_range: (0, 24)
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | enc_layer: -1
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | is_projector: True
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | input_layer: -1
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | is_stop: False
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | is_test: False
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | devices: [0]
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | finetune_mode: lora
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | epochs: 1
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | batch_size: 2
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | effective_batch_size: 32
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | learning_rate: 0.0002
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | weight_decay: 0.01
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | lora_rank: 64
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | lora_alpha: 128
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | lora_dropout: 0.05
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | model_id: llava-hf/llava-1.5-7b-hf
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:102 | run_train_llava | accumulated_steps: 16
+2659447 | 2026-01-29 17:36:32 | INFO     | func/train.py:103 | run_train_llava | ----------------------------------------------
+* Trackio project initialized: vlm-diff
+* Trackio metrics logged to: /hpcfs/users/a1956473/.cache/huggingface/trackio
+* View dashboard by running in your terminal:
+[1m[38;5;208mtrackio show --project "vlm-diff"[0m
+* or by running in Python: trackio.show(project="vlm-diff")
+* GPU detected, enabling automatic GPU metrics logging
+* Created new run: train-llava-grad-2
+[rank: 0] Seed set to 42
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/991edc15014b1f8e274594eb61c6ec699c7a66fb (last modified on Wed Jan 21 11:25:00 2026).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/991edc15014b1f8e274594eb61c6ec699c7a66fb (last modified on Wed Jan 21 11:25:00 2026).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/991edc15014b1f8e274594eb61c6ec699c7a66fb (last modified on Wed Jan 21 11:25:00 2026).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/991edc15014b1f8e274594eb61c6ec699c7a66fb (last modified on Wed Jan 21 11:25:00 2026).
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:04<00:09,  4.61s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:06<00:03,  3.05s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:08<00:00,  2.39s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:08<00:00,  2.73s/it]
+trainable params: 29,163,520 || all params: 7,092,590,592 || trainable%: 0.4112
+2659447 | 2026-01-29 17:36:44 | INFO     | func/train.py:245 | run_train_llava | start training
+2659447 | 2026-01-29 17:36:54 | INFO     | func/train.py:365 | run_train_llava | 0.4030 Batch: 15/5000 | Diff loss: 0.75097656 | LLM loss: 3.34665975 | Eval loss: 3.79966119
+2659447 | 2026-01-29 17:37:03 | INFO     | func/train.py:365 | run_train_llava | 0.4078 Batch: 31/5000 | Diff loss: 0.83740234 | LLM loss: 2.77180228 | Eval loss: 3.79956799
+2659447 | 2026-01-29 17:37:12 | INFO     | func/train.py:365 | run_train_llava | 0.4066 Batch: 47/5000 | Diff loss: 0.81787109 | LLM loss: 3.43606813 | Eval loss: 3.79350118
+2659447 | 2026-01-29 17:37:21 | INFO     | func/train.py:365 | run_train_llava | 0.3916 Batch: 63/5000 | Diff loss: 0.71972656 | LLM loss: 3.40953498 | Eval loss: 3.78445747
+2659447 | 2026-01-29 17:37:29 | INFO     | func/train.py:365 | run_train_llava | 0.4065 Batch: 79/5000 | Diff loss: 0.83642578 | LLM loss: 3.22566396 | Eval loss: 3.76941708
+2659447 | 2026-01-29 17:37:38 | INFO     | func/train.py:365 | run_train_llava | 0.4053 Batch: 95/5000 | Diff loss: 0.69775391 | LLM loss: 2.81928570 | Eval loss: 3.74576844
+2659447 | 2026-01-29 17:37:46 | INFO     | func/train.py:365 | run_train_llava | 0.4042 Batch: 111/5000 | Diff loss: 0.68505859 | LLM loss: 3.26003523 | Eval loss: 3.71546721
+2659447 | 2026-01-29 17:37:55 | INFO     | func/train.py:365 | run_train_llava | 0.4039 Batch: 127/5000 | Diff loss: 0.66943359 | LLM loss: 2.86133907 | Eval loss: 3.68221889
+2659447 | 2026-01-29 17:38:04 | INFO     | func/train.py:365 | run_train_llava | 0.4068 Batch: 143/5000 | Diff loss: 0.61621094 | LLM loss: 3.27637225 | Eval loss: 3.64066436
+2659447 | 2026-01-29 17:38:12 | INFO     | func/train.py:365 | run_train_llava | 0.4065 Batch: 159/5000 | Diff loss: 0.60693359 | LLM loss: 2.98951647 | Eval loss: 3.58174995
+2659447 | 2026-01-29 17:38:21 | INFO     | func/train.py:365 | run_train_llava | 0.4049 Batch: 175/5000 | Diff loss: 0.64697266 | LLM loss: 3.09953635 | Eval loss: 3.53899422
+2659447 | 2026-01-29 17:38:29 | INFO     | func/train.py:365 | run_train_llava | 0.3875 Batch: 191/5000 | Diff loss: 0.55371094 | LLM loss: 3.19524710 | Eval loss: 3.47430276
+2659447 | 2026-01-29 17:38:38 | INFO     | func/train.py:365 | run_train_llava | 0.4191 Batch: 207/5000 | Diff loss: 0.54882812 | LLM loss: 2.90213548 | Eval loss: 3.33268097
+2659447 | 2026-01-29 17:38:47 | INFO     | func/train.py:365 | run_train_llava | 0.3910 Batch: 223/5000 | Diff loss: 0.50146484 | LLM loss: 2.55412269 | Eval loss: 3.17443448
+2659447 | 2026-01-29 17:38:55 | INFO     | func/train.py:365 | run_train_llava | 0.4089 Batch: 239/5000 | Diff loss: 0.60742188 | LLM loss: 2.83734354 | Eval loss: 3.02496964
+2659447 | 2026-01-29 17:39:04 | INFO     | func/train.py:365 | run_train_llava | 0.4086 Batch: 255/5000 | Diff loss: 0.52832031 | LLM loss: 2.82442311 | Eval loss: 2.86435718
+2659447 | 2026-01-29 17:39:12 | INFO     | func/train.py:365 | run_train_llava | 0.4078 Batch: 271/5000 | Diff loss: 0.58447266 | LLM loss: 2.46018846 | Eval loss: 2.75518079
+2659447 | 2026-01-29 17:39:21 | INFO     | func/train.py:365 | run_train_llava | 0.4077 Batch: 287/5000 | Diff loss: 0.52587891 | LLM loss: 2.35048627 | Eval loss: 2.67222289
+2659447 | 2026-01-29 17:39:30 | INFO     | func/train.py:365 | run_train_llava | 0.4417 Batch: 303/5000 | Diff loss: 0.45166016 | LLM loss: 2.35722038 | Eval loss: 2.59266985
+2659447 | 2026-01-29 17:39:38 | INFO     | func/train.py:365 | run_train_llava | 0.3925 Batch: 319/5000 | Diff loss: 0.53222656 | LLM loss: 2.49882676 | Eval loss: 2.52952379
+2659447 | 2026-01-29 17:39:47 | INFO     | func/train.py:365 | run_train_llava | 0.4026 Batch: 335/5000 | Diff loss: 0.44775391 | LLM loss: 2.12383312 | Eval loss: 2.47625154
+2659447 | 2026-01-29 17:39:56 | INFO     | func/train.py:365 | run_train_llava | 0.4006 Batch: 351/5000 | Diff loss: 0.53076172 | LLM loss: 2.16896697 | Eval loss: 2.44764403
+2659447 | 2026-01-29 17:40:04 | INFO     | func/train.py:365 | run_train_llava | 0.4011 Batch: 367/5000 | Diff loss: 0.46240234 | LLM loss: 2.01192037 | Eval loss: 2.42707226
+2659447 | 2026-01-29 17:40:12 | INFO     | func/train.py:365 | run_train_llava | 0.3988 Batch: 383/5000 | Diff loss: 0.51708984 | LLM loss: 2.11342115 | Eval loss: 2.38871787
+2659447 | 2026-01-29 17:40:21 | INFO     | func/train.py:365 | run_train_llava | 0.4030 Batch: 399/5000 | Diff loss: 0.41162109 | LLM loss: 2.15341163 | Eval loss: 2.34307882
+2659447 | 2026-01-29 17:40:29 | INFO     | func/train.py:365 | run_train_llava | 0.4022 Batch: 415/5000 | Diff loss: 0.47119141 | LLM loss: 1.91530069 | Eval loss: 2.30548666
+2659447 | 2026-01-29 17:40:38 | INFO     | func/train.py:365 | run_train_llava | 0.3998 Batch: 431/5000 | Diff loss: 0.51904297 | LLM loss: 2.03575428 | Eval loss: 2.27541594
+2659447 | 2026-01-29 17:40:47 | INFO     | func/train.py:365 | run_train_llava | 0.4014 Batch: 447/5000 | Diff loss: 0.48046875 | LLM loss: 1.69461285 | Eval loss: 2.25033215
+2659447 | 2026-01-29 17:40:55 | INFO     | func/train.py:365 | run_train_llava | 0.4006 Batch: 463/5000 | Diff loss: 0.50878906 | LLM loss: 2.07321180 | Eval loss: 2.22597687
+2659447 | 2026-01-29 17:41:04 | INFO     | func/train.py:365 | run_train_llava | 0.3890 Batch: 479/5000 | Diff loss: 0.47167969 | LLM loss: 1.96998285 | Eval loss: 2.20220335
+2659447 | 2026-01-29 17:41:12 | INFO     | func/train.py:365 | run_train_llava | 0.4047 Batch: 495/5000 | Diff loss: 0.50244141 | LLM loss: 2.09492622 | Eval loss: 2.18172344
+2659447 | 2026-01-29 17:41:21 | INFO     | func/train.py:365 | run_train_llava | 0.4050 Batch: 511/5000 | Diff loss: 0.43017578 | LLM loss: 1.84456575 | Eval loss: 2.16005264
+2659447 | 2026-01-29 17:41:30 | INFO     | func/train.py:365 | run_train_llava | 0.3891 Batch: 527/5000 | Diff loss: 0.49365234 | LLM loss: 1.95564539 | Eval loss: 2.14189916
+2659447 | 2026-01-29 17:41:38 | INFO     | func/train.py:365 | run_train_llava | 0.4071 Batch: 543/5000 | Diff loss: 0.49755859 | LLM loss: 2.01936966 | Eval loss: 2.12494374
+2659447 | 2026-01-29 17:41:47 | INFO     | func/train.py:365 | run_train_llava | 0.4072 Batch: 559/5000 | Diff loss: 0.43164062 | LLM loss: 1.93310143 | Eval loss: 2.10917508
+2659447 | 2026-01-29 17:41:55 | INFO     | func/train.py:365 | run_train_llava | 0.4094 Batch: 575/5000 | Diff loss: 0.42382812 | LLM loss: 1.93954673 | Eval loss: 2.10216552
+2659447 | 2026-01-29 17:42:04 | INFO     | func/train.py:365 | run_train_llava | 0.3883 Batch: 591/5000 | Diff loss: 0.48828125 | LLM loss: 1.75511577 | Eval loss: 2.09550545
+2659447 | 2026-01-29 17:42:13 | INFO     | func/train.py:365 | run_train_llava | 0.4057 Batch: 607/5000 | Diff loss: 0.46289062 | LLM loss: 1.90898931 | Eval loss: 2.08938187
+2659447 | 2026-01-29 17:42:21 | INFO     | func/train.py:365 | run_train_llava | 0.4047 Batch: 623/5000 | Diff loss: 0.44189453 | LLM loss: 1.86749408 | Eval loss: 2.08338512
+2659447 | 2026-01-29 17:42:30 | INFO     | func/train.py:365 | run_train_llava | 0.4063 Batch: 639/5000 | Diff loss: 0.36035156 | LLM loss: 1.57063952 | Eval loss: 2.07901075
+2659447 | 2026-01-29 17:42:38 | INFO     | func/train.py:365 | run_train_llava | 0.4051 Batch: 655/5000 | Diff loss: 0.46728516 | LLM loss: 1.92449133 | Eval loss: 2.07607441
+2659447 | 2026-01-29 17:42:47 | INFO     | func/train.py:365 | run_train_llava | 0.4084 Batch: 671/5000 | Diff loss: 0.47265625 | LLM loss: 1.98025256 | Eval loss: 2.07418089
+2659447 | 2026-01-29 17:42:56 | INFO     | func/train.py:365 | run_train_llava | 0.4098 Batch: 687/5000 | Diff loss: 0.43603516 | LLM loss: 1.98647133 | Eval loss: 2.07076462
+2659447 | 2026-01-29 17:43:04 | INFO     | func/train.py:365 | run_train_llava | 0.4088 Batch: 703/5000 | Diff loss: 0.46533203 | LLM loss: 1.86450437 | Eval loss: 2.07344138
+2659447 | 2026-01-29 17:43:13 | INFO     | func/train.py:365 | run_train_llava | 0.4081 Batch: 719/5000 | Diff loss: 0.41992188 | LLM loss: 2.04602066 | Eval loss: 2.06920128
+2659447 | 2026-01-29 17:43:22 | INFO     | func/train.py:365 | run_train_llava | 0.4079 Batch: 735/5000 | Diff loss: 0.40869141 | LLM loss: 1.72031235 | Eval loss: 2.06847306
+2659447 | 2026-01-29 17:43:30 | INFO     | func/train.py:365 | run_train_llava | 0.4075 Batch: 751/5000 | Diff loss: 0.42089844 | LLM loss: 1.90132379 | Eval loss: 2.06695313
+2659447 | 2026-01-29 17:43:39 | INFO     | func/train.py:365 | run_train_llava | 0.4080 Batch: 767/5000 | Diff loss: 0.34082031 | LLM loss: 1.93105292 | Eval loss: 2.06796828
+2659447 | 2026-01-29 17:43:48 | INFO     | func/train.py:365 | run_train_llava | 0.4079 Batch: 783/5000 | Diff loss: 0.34228516 | LLM loss: 1.73527455 | Eval loss: 2.06447744
+2659447 | 2026-01-29 17:43:56 | INFO     | func/train.py:365 | run_train_llava | 0.4089 Batch: 799/5000 | Diff loss: 0.45312500 | LLM loss: 1.83631229 | Eval loss: 2.06266692
+2659447 | 2026-01-29 17:44:05 | INFO     | func/train.py:365 | run_train_llava | 0.4067 Batch: 815/5000 | Diff loss: 0.47558594 | LLM loss: 1.68372372 | Eval loss: 2.06690308
+2659447 | 2026-01-29 17:44:13 | INFO     | func/train.py:365 | run_train_llava | 0.4079 Batch: 831/5000 | Diff loss: 0.42236328 | LLM loss: 1.82604473 | Eval loss: 2.06541649
+2659447 | 2026-01-29 17:44:22 | INFO     | func/train.py:365 | run_train_llava | 0.4035 Batch: 847/5000 | Diff loss: 0.44189453 | LLM loss: 1.84141850 | Eval loss: 2.06455179
+2659447 | 2026-01-29 17:44:30 | INFO     | func/train.py:365 | run_train_llava | 0.4024 Batch: 863/5000 | Diff loss: 0.33984375 | LLM loss: 1.75317993 | Eval loss: 2.06078021
+2659447 | 2026-01-29 17:44:39 | INFO     | func/train.py:365 | run_train_llava | 0.4017 Batch: 879/5000 | Diff loss: 0.38574219 | LLM loss: 1.79587133 | Eval loss: 2.05896436
+2659447 | 2026-01-29 17:44:48 | INFO     | func/train.py:365 | run_train_llava | 0.4008 Batch: 895/5000 | Diff loss: 0.37792969 | LLM loss: 1.85808687 | Eval loss: 2.05511586
+2659447 | 2026-01-29 17:44:56 | INFO     | func/train.py:365 | run_train_llava | 0.4028 Batch: 911/5000 | Diff loss: 0.42675781 | LLM loss: 1.88352302 | Eval loss: 2.05367002
+2659447 | 2026-01-29 17:45:05 | INFO     | func/train.py:365 | run_train_llava | 0.4021 Batch: 927/5000 | Diff loss: 0.33056641 | LLM loss: 1.92299383 | Eval loss: 2.05090222
+2659447 | 2026-01-29 17:45:13 | INFO     | func/train.py:365 | run_train_llava | 0.4014 Batch: 943/5000 | Diff loss: 0.35693359 | LLM loss: 1.61530948 | Eval loss: 2.05164839
+2659447 | 2026-01-29 17:45:22 | INFO     | func/train.py:365 | run_train_llava | 0.4006 Batch: 959/5000 | Diff loss: 0.39843750 | LLM loss: 1.92274194 | Eval loss: 2.04752410
+2659447 | 2026-01-29 17:45:30 | INFO     | func/train.py:365 | run_train_llava | 0.4021 Batch: 975/5000 | Diff loss: 0.40527344 | LLM loss: 1.70492345 | Eval loss: 2.04616012
+2659447 | 2026-01-29 17:45:39 | INFO     | func/train.py:365 | run_train_llava | 0.4001 Batch: 991/5000 | Diff loss: 0.30859375 | LLM loss: 1.87641894 | Eval loss: 2.04387732
+2659447 | 2026-01-29 17:45:48 | INFO     | func/train.py:365 | run_train_llava | 0.4120 Batch: 1007/5000 | Diff loss: 0.40771484 | LLM loss: 1.75836647 | Eval loss: 2.04184540
+2659447 | 2026-01-29 17:45:56 | INFO     | func/train.py:365 | run_train_llava | 0.4063 Batch: 1023/5000 | Diff loss: 0.39892578 | LLM loss: 1.80658976 | Eval loss: 2.03966912
+2659447 | 2026-01-29 17:46:05 | INFO     | func/train.py:365 | run_train_llava | 0.4079 Batch: 1039/5000 | Diff loss: 0.40185547 | LLM loss: 2.06163066 | Eval loss: 2.03831390
+2659447 | 2026-01-29 17:46:13 | INFO     | func/train.py:365 | run_train_llava | 0.4064 Batch: 1055/5000 | Diff loss: 0.40039062 | LLM loss: 1.98388173 | Eval loss: 2.03536551
+2659447 | 2026-01-29 17:46:22 | INFO     | func/train.py:365 | run_train_llava | 0.4079 Batch: 1071/5000 | Diff loss: 0.40771484 | LLM loss: 1.88022031 | Eval loss: 2.03271151
+2659447 | 2026-01-29 17:46:31 | INFO     | func/train.py:365 | run_train_llava | 0.4093 Batch: 1087/5000 | Diff loss: 0.38720703 | LLM loss: 1.82300630 | Eval loss: 2.02634834
+2659447 | 2026-01-29 17:46:39 | INFO     | func/train.py:365 | run_train_llava | 0.4179 Batch: 1103/5000 | Diff loss: 0.38574219 | LLM loss: 1.73085222 | Eval loss: 2.02776040
+2659447 | 2026-01-29 17:46:48 | INFO     | func/train.py:365 | run_train_llava | 0.4106 Batch: 1119/5000 | Diff loss: 0.34130859 | LLM loss: 1.62098506 | Eval loss: 2.03100640
+2659447 | 2026-01-29 17:46:57 | INFO     | func/train.py:365 | run_train_llava | 0.4091 Batch: 1135/5000 | Diff loss: 0.37353516 | LLM loss: 1.80667553 | Eval loss: 2.03103840
+2659447 | 2026-01-29 17:47:05 | INFO     | func/train.py:365 | run_train_llava | 0.4084 Batch: 1151/5000 | Diff loss: 0.33837891 | LLM loss: 2.03616767 | Eval loss: 2.03207458
+2659447 | 2026-01-29 17:47:14 | INFO     | func/train.py:365 | run_train_llava | 0.4081 Batch: 1167/5000 | Diff loss: 0.35253906 | LLM loss: 1.73770202 | Eval loss: 2.03195677
+2659447 | 2026-01-29 17:47:22 | INFO     | func/train.py:365 | run_train_llava | 0.4069 Batch: 1183/5000 | Diff loss: 0.39453125 | LLM loss: 1.89519548 | Eval loss: 2.03104125
+2659447 | 2026-01-29 17:47:31 | INFO     | func/train.py:365 | run_train_llava | 0.4073 Batch: 1199/5000 | Diff loss: 0.34472656 | LLM loss: 1.75908632 | Eval loss: 2.02969462
+2659447 | 2026-01-29 17:47:40 | INFO     | func/train.py:365 | run_train_llava | 0.4068 Batch: 1215/5000 | Diff loss: 0.36767578 | LLM loss: 1.96018597 | Eval loss: 2.03297903
+2659447 | 2026-01-29 17:47:48 | INFO     | func/train.py:365 | run_train_llava | 0.4061 Batch: 1231/5000 | Diff loss: 0.38574219 | LLM loss: 1.79400402 | Eval loss: 2.03523780
+2659447 | 2026-01-29 17:47:57 | INFO     | func/train.py:365 | run_train_llava | 0.4083 Batch: 1247/5000 | Diff loss: 0.35546875 | LLM loss: 1.61842535 | Eval loss: 2.03956520
+2659447 | 2026-01-29 17:48:05 | INFO     | func/train.py:365 | run_train_llava | 0.4099 Batch: 1263/5000 | Diff loss: 0.40917969 | LLM loss: 1.87052673 | Eval loss: 2.04394822
+2659447 | 2026-01-29 17:48:14 | INFO     | func/train.py:365 | run_train_llava | 0.4081 Batch: 1279/5000 | Diff loss: 0.32031250 | LLM loss: 1.87752201 | Eval loss: 2.04111829
+2659447 | 2026-01-29 17:48:23 | INFO     | func/train.py:365 | run_train_llava | 0.3928 Batch: 1295/5000 | Diff loss: 0.32958984 | LLM loss: 1.91189245 | Eval loss: 2.04136008
+2659447 | 2026-01-29 17:48:31 | INFO     | func/train.py:365 | run_train_llava | 0.3930 Batch: 1311/5000 | Diff loss: 0.32324219 | LLM loss: 1.91697992 | Eval loss: 2.04198699
+2659447 | 2026-01-29 17:48:40 | INFO     | func/train.py:365 | run_train_llava | 0.4090 Batch: 1327/5000 | Diff loss: 0.27783203 | LLM loss: 1.48271600 | Eval loss: 2.04087779
+2659447 | 2026-01-29 17:48:49 | INFO     | func/train.py:365 | run_train_llava | 0.4027 Batch: 1343/5000 | Diff loss: 0.32177734 | LLM loss: 1.79828396 | Eval loss: 2.03929020
+2659447 | 2026-01-29 17:48:57 | INFO     | func/train.py:365 | run_train_llava | 0.4013 Batch: 1359/5000 | Diff loss: 0.37158203 | LLM loss: 1.80397837 | Eval loss: 2.03864876
+2659447 | 2026-01-29 17:49:06 | INFO     | func/train.py:365 | run_train_llava | 0.4035 Batch: 1375/5000 | Diff loss: 0.31640625 | LLM loss: 1.62158686 | Eval loss: 2.03495942
+2659447 | 2026-01-29 17:49:14 | INFO     | func/train.py:365 | run_train_llava | 0.4044 Batch: 1391/5000 | Diff loss: 0.30712891 | LLM loss: 1.76284224 | Eval loss: 2.03240863
+2659447 | 2026-01-29 17:49:23 | INFO     | func/train.py:365 | run_train_llava | 0.4032 Batch: 1407/5000 | Diff loss: 0.30126953 | LLM loss: 1.86839547 | Eval loss: 2.03034471
+2659447 | 2026-01-29 17:49:32 | INFO     | func/train.py:365 | run_train_llava | 0.4026 Batch: 1423/5000 | Diff loss: 0.33886719 | LLM loss: 2.00714353 | Eval loss: 2.02953764
+2659447 | 2026-01-29 17:49:40 | INFO     | func/train.py:365 | run_train_llava | 0.4026 Batch: 1439/5000 | Diff loss: 0.30712891 | LLM loss: 1.69159853 | Eval loss: 2.02552171
+2659447 | 2026-01-29 17:49:49 | INFO     | func/train.py:365 | run_train_llava | 0.4021 Batch: 1455/5000 | Diff loss: 0.33007812 | LLM loss: 1.86966879 | Eval loss: 2.02698071
+2659447 | 2026-01-29 17:49:57 | INFO     | func/train.py:365 | run_train_llava | 0.4018 Batch: 1471/5000 | Diff loss: 0.32177734 | LLM loss: 1.54962766 | Eval loss: 2.02500562
+2659447 | 2026-01-29 17:50:06 | INFO     | func/train.py:365 | run_train_llava | 0.4076 Batch: 1487/5000 | Diff loss: 0.32861328 | LLM loss: 1.70591398 | Eval loss: 2.02409229
+2659447 | 2026-01-29 17:50:14 | INFO     | func/train.py:365 | run_train_llava | 0.4072 Batch: 1503/5000 | Diff loss: 0.32324219 | LLM loss: 1.68747541 | Eval loss: 2.02379828
+2659447 | 2026-01-29 17:50:23 | INFO     | func/train.py:365 | run_train_llava | 0.4049 Batch: 1519/5000 | Diff loss: 0.28369141 | LLM loss: 1.79277481 | Eval loss: 2.02850254
+2659447 | 2026-01-29 17:50:32 | INFO     | func/train.py:365 | run_train_llava | 0.4075 Batch: 1535/5000 | Diff loss: 0.26611328 | LLM loss: 1.61905085 | Eval loss: 2.02991492
+2659447 | 2026-01-29 17:50:40 | INFO     | func/train.py:365 | run_train_llava | 0.3896 Batch: 1551/5000 | Diff loss: 0.37207031 | LLM loss: 1.81256316 | Eval loss: 2.03267174
+2659447 | 2026-01-29 17:50:49 | INFO     | func/train.py:365 | run_train_llava | 0.3900 Batch: 1567/5000 | Diff loss: 0.33203125 | LLM loss: 1.80528953 | Eval loss: 2.03295388
+2659447 | 2026-01-29 17:50:57 | INFO     | func/train.py:365 | run_train_llava | 0.4062 Batch: 1583/5000 | Diff loss: 0.26611328 | LLM loss: 1.57928843 | Eval loss: 2.03463394
+2659447 | 2026-01-29 17:51:06 | INFO     | func/train.py:365 | run_train_llava | 0.3901 Batch: 1599/5000 | Diff loss: 0.31054688 | LLM loss: 1.58630988 | Eval loss: 2.03654709
+2659447 | 2026-01-29 17:51:15 | INFO     | func/train.py:365 | run_train_llava | 0.4064 Batch: 1615/5000 | Diff loss: 0.25390625 | LLM loss: 1.88262291 | Eval loss: 2.03519204
+2659447 | 2026-01-29 17:51:23 | INFO     | func/train.py:365 | run_train_llava | 0.4099 Batch: 1631/5000 | Diff loss: 0.29541016 | LLM loss: 1.64163709 | Eval loss: 2.03715207
+2659447 | 2026-01-29 17:51:32 | INFO     | func/train.py:365 | run_train_llava | 0.4076 Batch: 1647/5000 | Diff loss: 0.34521484 | LLM loss: 1.65897414 | Eval loss: 2.03792730
+2659447 | 2026-01-29 17:51:41 | INFO     | func/train.py:365 | run_train_llava | 0.4081 Batch: 1663/5000 | Diff loss: 0.28710938 | LLM loss: 2.01242969 | Eval loss: 2.03750931
+2659447 | 2026-01-29 17:51:49 | INFO     | func/train.py:365 | run_train_llava | 0.4058 Batch: 1679/5000 | Diff loss: 0.34179688 | LLM loss: 1.95624009 | Eval loss: 2.03770173
+2659447 | 2026-01-29 17:51:58 | INFO     | func/train.py:365 | run_train_llava | 0.4064 Batch: 1695/5000 | Diff loss: 0.32714844 | LLM loss: 1.79777580 | Eval loss: 2.03835106
+2659447 | 2026-01-29 17:52:07 | INFO     | func/train.py:365 | run_train_llava | 0.3899 Batch: 1711/5000 | Diff loss: 0.31542969 | LLM loss: 1.82123305 | Eval loss: 2.04072473
+2659447 | 2026-01-29 17:52:15 | INFO     | func/train.py:365 | run_train_llava | 0.4093 Batch: 1727/5000 | Diff loss: 0.34472656 | LLM loss: 1.66875773 | Eval loss: 2.03643834
+2659447 | 2026-01-29 17:52:24 | INFO     | func/train.py:365 | run_train_llava | 0.4070 Batch: 1743/5000 | Diff loss: 0.29687500 | LLM loss: 1.77803169 | Eval loss: 2.03572477
+2659447 | 2026-01-29 17:52:33 | INFO     | func/train.py:365 | run_train_llava | 0.4105 Batch: 1759/5000 | Diff loss: 0.21630859 | LLM loss: 1.44972897 | Eval loss: 2.03302926
+2659447 | 2026-01-29 17:52:41 | INFO     | func/train.py:365 | run_train_llava | 0.4072 Batch: 1775/5000 | Diff loss: 0.31201172 | LLM loss: 1.70785443 | Eval loss: 2.03075375
+2659447 | 2026-01-29 17:52:50 | INFO     | func/train.py:365 | run_train_llava | 0.4062 Batch: 1791/5000 | Diff loss: 0.29638672 | LLM loss: 1.58491295 | Eval loss: 2.02786447
+2659447 | 2026-01-29 17:52:58 | INFO     | func/train.py:365 | run_train_llava | 0.4250 Batch: 1807/5000 | Diff loss: 0.27783203 | LLM loss: 1.62955792 | Eval loss: 2.02713498
+2659447 | 2026-01-29 17:53:07 | INFO     | func/train.py:365 | run_train_llava | 0.4099 Batch: 1823/5000 | Diff loss: 0.30419922 | LLM loss: 1.72798080 | Eval loss: 2.02594890
+2659447 | 2026-01-29 17:53:16 | INFO     | func/train.py:365 | run_train_llava | 0.4096 Batch: 1839/5000 | Diff loss: 0.32666016 | LLM loss: 1.61385816 | Eval loss: 2.02552647
+2659447 | 2026-01-29 17:53:24 | INFO     | func/train.py:365 | run_train_llava | 0.3825 Batch: 1855/5000 | Diff loss: 0.31250000 | LLM loss: 1.85862571 | Eval loss: 2.02382597
+2659447 | 2026-01-29 17:53:33 | INFO     | func/train.py:365 | run_train_llava | 0.4000 Batch: 1871/5000 | Diff loss: 0.25878906 | LLM loss: 1.58769450 | Eval loss: 2.02331846
+2659447 | 2026-01-29 17:53:41 | INFO     | func/train.py:365 | run_train_llava | 0.3991 Batch: 1887/5000 | Diff loss: 0.28808594 | LLM loss: 1.63749300 | Eval loss: 2.02663650
+2659447 | 2026-01-29 17:53:50 | INFO     | func/train.py:365 | run_train_llava | 0.4111 Batch: 1903/5000 | Diff loss: 0.28857422 | LLM loss: 1.85828978 | Eval loss: 2.02412017
+2659447 | 2026-01-29 17:53:58 | INFO     | func/train.py:365 | run_train_llava | 0.3991 Batch: 1919/5000 | Diff loss: 0.27246094 | LLM loss: 1.62605368 | Eval loss: 2.02440679
+2659447 | 2026-01-29 17:54:07 | INFO     | func/train.py:365 | run_train_llava | 0.3999 Batch: 1935/5000 | Diff loss: 0.29492188 | LLM loss: 1.54941418 | Eval loss: 2.02579706
+2659447 | 2026-01-29 17:54:15 | INFO     | func/train.py:365 | run_train_llava | 0.3985 Batch: 1951/5000 | Diff loss: 0.27050781 | LLM loss: 2.08185443 | Eval loss: 2.02990341
+2659447 | 2026-01-29 17:54:24 | INFO     | func/train.py:365 | run_train_llava | 0.4008 Batch: 1967/5000 | Diff loss: 0.22558594 | LLM loss: 1.63802968 | Eval loss: 2.03196322
+2659447 | 2026-01-29 17:54:32 | INFO     | func/train.py:365 | run_train_llava | 0.4002 Batch: 1983/5000 | Diff loss: 0.31689453 | LLM loss: 1.78292172 | Eval loss: 2.03099141
+2659447 | 2026-01-29 17:54:41 | INFO     | func/train.py:365 | run_train_llava | 0.4131 Batch: 1999/5000 | Diff loss: 0.28369141 | LLM loss: 1.81551784 | Eval loss: 2.03124469
+2659447 | 2026-01-29 17:54:50 | INFO     | func/train.py:365 | run_train_llava | 0.4106 Batch: 2015/5000 | Diff loss: 0.24511719 | LLM loss: 1.62209991 | Eval loss: 2.03141067
+2659447 | 2026-01-29 17:54:58 | INFO     | func/train.py:365 | run_train_llava | 0.4101 Batch: 2031/5000 | Diff loss: 0.29394531 | LLM loss: 1.87440001 | Eval loss: 2.03011443
+2659447 | 2026-01-29 17:55:07 | INFO     | func/train.py:365 | run_train_llava | 0.4099 Batch: 2047/5000 | Diff loss: 0.26660156 | LLM loss: 1.76090855 | Eval loss: 2.02960522
+2659447 | 2026-01-29 17:55:16 | INFO     | func/train.py:365 | run_train_llava | 0.4101 Batch: 2063/5000 | Diff loss: 0.22314453 | LLM loss: 1.63905102 | Eval loss: 2.02934500
+2659447 | 2026-01-29 17:55:24 | INFO     | func/train.py:365 | run_train_llava | 0.4099 Batch: 2079/5000 | Diff loss: 0.33398438 | LLM loss: 1.76650783 | Eval loss: 2.03058658
+2659447 | 2026-01-29 17:55:33 | INFO     | func/train.py:365 | run_train_llava | 0.4110 Batch: 2095/5000 | Diff loss: 0.27490234 | LLM loss: 1.74845598 | Eval loss: 2.03141873
+2659447 | 2026-01-29 17:55:42 | INFO     | func/train.py:365 | run_train_llava | 0.4091 Batch: 2111/5000 | Diff loss: 0.28076172 | LLM loss: 1.68985849 | Eval loss: 2.03203882
+2659447 | 2026-01-29 17:55:50 | INFO     | func/train.py:365 | run_train_llava | 0.4088 Batch: 2127/5000 | Diff loss: 0.28710938 | LLM loss: 1.96905274 | Eval loss: 2.03051034
+2659447 | 2026-01-29 17:55:59 | INFO     | func/train.py:365 | run_train_llava | 0.4099 Batch: 2143/5000 | Diff loss: 0.24560547 | LLM loss: 1.81773742 | Eval loss: 2.03324205
+2659447 | 2026-01-29 17:56:08 | INFO     | func/train.py:365 | run_train_llava | 0.4091 Batch: 2159/5000 | Diff loss: 0.26123047 | LLM loss: 1.63869623 | Eval loss: 2.03254572
+2659447 | 2026-01-29 17:56:16 | INFO     | func/train.py:365 | run_train_llava | 0.4090 Batch: 2175/5000 | Diff loss: 0.22412109 | LLM loss: 1.67643630 | Eval loss: 2.03309673
+2659447 | 2026-01-29 17:56:25 | INFO     | func/train.py:365 | run_train_llava | 0.4391 Batch: 2191/5000 | Diff loss: 0.30468750 | LLM loss: 1.89299026 | Eval loss: 2.03073224
+2659447 | 2026-01-29 17:56:33 | INFO     | func/train.py:365 | run_train_llava | 0.3902 Batch: 2207/5000 | Diff loss: 0.24365234 | LLM loss: 1.64593126 | Eval loss: 2.03024788
+2659447 | 2026-01-29 17:56:42 | INFO     | func/train.py:365 | run_train_llava | 0.4116 Batch: 2223/5000 | Diff loss: 0.26562500 | LLM loss: 1.74503288 | Eval loss: 2.02774411
+2659447 | 2026-01-29 17:56:51 | INFO     | func/train.py:365 | run_train_llava | 0.4074 Batch: 2239/5000 | Diff loss: 0.28222656 | LLM loss: 1.76302431 | Eval loss: 2.02756214
+2659447 | 2026-01-29 17:56:59 | INFO     | func/train.py:365 | run_train_llava | 0.4084 Batch: 2255/5000 | Diff loss: 0.23144531 | LLM loss: 1.95907321 | Eval loss: 2.02698442
+2659447 | 2026-01-29 17:57:08 | INFO     | func/train.py:365 | run_train_llava | 0.4111 Batch: 2271/5000 | Diff loss: 0.22558594 | LLM loss: 1.69171695 | Eval loss: 2.02602547
+2659447 | 2026-01-29 17:57:17 | INFO     | func/train.py:365 | run_train_llava | 0.4090 Batch: 2287/5000 | Diff loss: 0.27246094 | LLM loss: 1.54938320 | Eval loss: 2.02179819
+2659447 | 2026-01-29 17:57:25 | INFO     | func/train.py:365 | run_train_llava | 0.4091 Batch: 2303/5000 | Diff loss: 0.31250000 | LLM loss: 1.67122797 | Eval loss: 2.02187904
+2659447 | 2026-01-29 17:57:34 | INFO     | func/train.py:365 | run_train_llava | 0.4095 Batch: 2319/5000 | Diff loss: 0.27636719 | LLM loss: 1.49491619 | Eval loss: 2.01798831
+2659447 | 2026-01-29 17:57:43 | INFO     | func/train.py:365 | run_train_llava | 0.4109 Batch: 2335/5000 | Diff loss: 0.25878906 | LLM loss: 1.66487709 | Eval loss: 2.01876868
+2659447 | 2026-01-29 17:57:52 | INFO     | func/train.py:365 | run_train_llava | 0.4020 Batch: 2351/5000 | Diff loss: 0.24951172 | LLM loss: 1.65773086 | Eval loss: 2.01710699
+2659447 | 2026-01-29 17:58:00 | INFO     | func/train.py:365 | run_train_llava | 0.4016 Batch: 2367/5000 | Diff loss: 0.24121094 | LLM loss: 1.76896893 | Eval loss: 2.01936924
+2659447 | 2026-01-29 17:58:09 | INFO     | func/train.py:365 | run_train_llava | 0.4000 Batch: 2383/5000 | Diff loss: 0.26513672 | LLM loss: 1.91685309 | Eval loss: 2.02050949
+2659447 | 2026-01-29 17:58:17 | INFO     | func/train.py:365 | run_train_llava | 0.3998 Batch: 2399/5000 | Diff loss: 0.20458984 | LLM loss: 1.67256513 | Eval loss: 2.01896846
+2659447 | 2026-01-29 17:58:26 | INFO     | func/train.py:365 | run_train_llava | 0.4066 Batch: 2415/5000 | Diff loss: 0.23876953 | LLM loss: 1.57141917 | Eval loss: 2.02202618
+2659447 | 2026-01-29 17:58:34 | INFO     | func/train.py:365 | run_train_llava | 0.4052 Batch: 2431/5000 | Diff loss: 0.22802734 | LLM loss: 1.75835698 | Eval loss: 2.02648536
+2659447 | 2026-01-29 17:58:43 | INFO     | func/train.py:365 | run_train_llava | 0.4037 Batch: 2447/5000 | Diff loss: 0.29052734 | LLM loss: 1.70718306 | Eval loss: 2.03032086
+2659447 | 2026-01-29 17:58:52 | INFO     | func/train.py:365 | run_train_llava | 0.4047 Batch: 2463/5000 | Diff loss: 0.27197266 | LLM loss: 1.59838921 | Eval loss: 2.03214236
+2659447 | 2026-01-29 17:59:00 | INFO     | func/train.py:365 | run_train_llava | 0.3903 Batch: 2479/5000 | Diff loss: 0.23730469 | LLM loss: 1.64520105 | Eval loss: 2.03212974
+2659447 | 2026-01-29 17:59:09 | INFO     | func/train.py:365 | run_train_llava | 0.4060 Batch: 2495/5000 | Diff loss: 0.19921875 | LLM loss: 1.67985698 | Eval loss: 2.02918817
+2659447 | 2026-01-29 17:59:17 | INFO     | func/train.py:365 | run_train_llava | 0.4120 Batch: 2511/5000 | Diff loss: 0.27490234 | LLM loss: 1.61749593 | Eval loss: 2.02530095
+2659447 | 2026-01-29 17:59:26 | INFO     | func/train.py:365 | run_train_llava | 0.4067 Batch: 2527/5000 | Diff loss: 0.21337891 | LLM loss: 1.34723879 | Eval loss: 2.02447908
+2659447 | 2026-01-29 17:59:35 | INFO     | func/train.py:365 | run_train_llava | 0.4076 Batch: 2543/5000 | Diff loss: 0.22265625 | LLM loss: 1.54877165 | Eval loss: 2.02137411
+2659447 | 2026-01-29 17:59:43 | INFO     | func/train.py:365 | run_train_llava | 0.4026 Batch: 2559/5000 | Diff loss: 0.25244141 | LLM loss: 1.79236673 | Eval loss: 2.01815505
+2659447 | 2026-01-29 17:59:52 | INFO     | func/train.py:365 | run_train_llava | 0.3863 Batch: 2575/5000 | Diff loss: 0.25976562 | LLM loss: 1.89056578 | Eval loss: 2.01723814
+2659447 | 2026-01-29 18:00:00 | INFO     | func/train.py:365 | run_train_llava | 0.4056 Batch: 2591/5000 | Diff loss: 0.30273438 | LLM loss: 1.69854523 | Eval loss: 2.01330066
+2659447 | 2026-01-29 18:00:09 | INFO     | func/train.py:365 | run_train_llava | 0.4079 Batch: 2607/5000 | Diff loss: 0.21777344 | LLM loss: 1.82729039 | Eval loss: 2.01138760
+2659447 | 2026-01-29 18:00:17 | INFO     | func/train.py:365 | run_train_llava | 0.4058 Batch: 2623/5000 | Diff loss: 0.19482422 | LLM loss: 1.79081405 | Eval loss: 2.00893348
+2659447 | 2026-01-29 18:00:26 | INFO     | func/train.py:365 | run_train_llava | 0.4053 Batch: 2639/5000 | Diff loss: 0.25195312 | LLM loss: 1.80704194 | Eval loss: 2.00692964
+2659447 | 2026-01-29 18:00:35 | INFO     | func/train.py:365 | run_train_llava | 0.4041 Batch: 2655/5000 | Diff loss: 0.22070312 | LLM loss: 1.78097730 | Eval loss: 2.00643282
+2659447 | 2026-01-29 18:00:43 | INFO     | func/train.py:365 | run_train_llava | 0.4051 Batch: 2671/5000 | Diff loss: 0.23486328 | LLM loss: 1.75931149 | Eval loss: 2.00822258
+2659447 | 2026-01-29 18:00:52 | INFO     | func/train.py:365 | run_train_llava | 0.4006 Batch: 2687/5000 | Diff loss: 0.26757812 | LLM loss: 1.88309442 | Eval loss: 2.00555411
+2659447 | 2026-01-29 18:01:00 | INFO     | func/train.py:365 | run_train_llava | 0.3995 Batch: 2703/5000 | Diff loss: 0.25439453 | LLM loss: 2.04928351 | Eval loss: 2.00432622
+2659447 | 2026-01-29 18:01:09 | INFO     | func/train.py:365 | run_train_llava | 0.4009 Batch: 2719/5000 | Diff loss: 0.25146484 | LLM loss: 1.67319902 | Eval loss: 2.00571781
+2659447 | 2026-01-29 18:01:17 | INFO     | func/train.py:365 | run_train_llava | 0.3974 Batch: 2735/5000 | Diff loss: 0.20849609 | LLM loss: 1.63778992 | Eval loss: 2.00506818
+2659447 | 2026-01-29 18:01:26 | INFO     | func/train.py:365 | run_train_llava | 0.4050 Batch: 2751/5000 | Diff loss: 0.18847656 | LLM loss: 1.75149574 | Eval loss: 2.00270429
+2659447 | 2026-01-29 18:01:34 | INFO     | func/train.py:365 | run_train_llava | 0.4019 Batch: 2767/5000 | Diff loss: 0.25683594 | LLM loss: 1.73187867 | Eval loss: 2.00224362
+2659447 | 2026-01-29 18:01:43 | INFO     | func/train.py:365 | run_train_llava | 0.6464 Batch: 2783/5000 | Diff loss: 0.23291016 | LLM loss: 1.61997912 | Eval loss: 2.00337898
+2659447 | 2026-01-29 18:01:52 | INFO     | func/train.py:365 | run_train_llava | 0.3845 Batch: 2799/5000 | Diff loss: 0.23730469 | LLM loss: 1.79088406 | Eval loss: 2.00502646
+2659447 | 2026-01-29 18:02:00 | INFO     | func/train.py:365 | run_train_llava | 0.4014 Batch: 2815/5000 | Diff loss: 0.18945312 | LLM loss: 1.83097412 | Eval loss: 2.00639794
+2659447 | 2026-01-29 18:02:09 | INFO     | func/train.py:365 | run_train_llava | 0.4036 Batch: 2831/5000 | Diff loss: 0.26660156 | LLM loss: 1.74051639 | Eval loss: 2.00425622
+2659447 | 2026-01-29 18:02:17 | INFO     | func/train.py:365 | run_train_llava | 0.4008 Batch: 2847/5000 | Diff loss: 0.25048828 | LLM loss: 1.80868926 | Eval loss: 2.00309861
+2659447 | 2026-01-29 18:02:26 | INFO     | func/train.py:365 | run_train_llava | 0.4023 Batch: 2863/5000 | Diff loss: 0.19580078 | LLM loss: 1.54812270 | Eval loss: 2.00336943
+2659447 | 2026-01-29 18:02:34 | INFO     | func/train.py:365 | run_train_llava | 0.4014 Batch: 2879/5000 | Diff loss: 0.24951172 | LLM loss: 1.82297536 | Eval loss: 2.00331169
+2659447 | 2026-01-29 18:02:43 | INFO     | func/train.py:365 | run_train_llava | 0.4029 Batch: 2895/5000 | Diff loss: 0.24560547 | LLM loss: 1.59196275 | Eval loss: 2.00157139
+2659447 | 2026-01-29 18:02:51 | INFO     | func/train.py:365 | run_train_llava | 0.4078 Batch: 2911/5000 | Diff loss: 0.16894531 | LLM loss: 1.67243379 | Eval loss: 2.00437631
+2659447 | 2026-01-29 18:03:00 | INFO     | func/train.py:365 | run_train_llava | 0.4085 Batch: 2927/5000 | Diff loss: 0.22167969 | LLM loss: 1.76314595 | Eval loss: 2.00359338
+2659447 | 2026-01-29 18:03:08 | INFO     | func/train.py:365 | run_train_llava | 0.3922 Batch: 2943/5000 | Diff loss: 0.21875000 | LLM loss: 1.76562694 | Eval loss: 2.00378606
+2659447 | 2026-01-29 18:03:17 | INFO     | func/train.py:365 | run_train_llava | 0.4075 Batch: 2959/5000 | Diff loss: 0.21093750 | LLM loss: 1.62683751 | Eval loss: 2.00530400
+2659447 | 2026-01-29 18:03:26 | INFO     | func/train.py:365 | run_train_llava | 0.4081 Batch: 2975/5000 | Diff loss: 0.23242188 | LLM loss: 1.84152360 | Eval loss: 2.00720747
+2659447 | 2026-01-29 18:03:34 | INFO     | func/train.py:365 | run_train_llava | 0.4058 Batch: 2991/5000 | Diff loss: 0.24365234 | LLM loss: 1.83683354 | Eval loss: 2.00591299
+2659447 | 2026-01-29 18:03:43 | INFO     | func/train.py:365 | run_train_llava | 0.4091 Batch: 3007/5000 | Diff loss: 0.22167969 | LLM loss: 1.60087178 | Eval loss: 2.00567354
+2659447 | 2026-01-29 18:03:52 | INFO     | func/train.py:365 | run_train_llava | 0.4087 Batch: 3023/5000 | Diff loss: 0.23583984 | LLM loss: 1.91195526 | Eval loss: 2.00636102
+2659447 | 2026-01-29 18:04:00 | INFO     | func/train.py:365 | run_train_llava | 0.4086 Batch: 3039/5000 | Diff loss: 0.22119141 | LLM loss: 1.78445411 | Eval loss: 2.00812300
+2659447 | 2026-01-29 18:04:09 | INFO     | func/train.py:365 | run_train_llava | 0.4080 Batch: 3055/5000 | Diff loss: 0.25634766 | LLM loss: 1.73189163 | Eval loss: 2.00825730
+2659447 | 2026-01-29 18:04:18 | INFO     | func/train.py:365 | run_train_llava | 0.4070 Batch: 3071/5000 | Diff loss: 0.19677734 | LLM loss: 1.76071013 | Eval loss: 2.00448668
+2659447 | 2026-01-29 18:04:26 | INFO     | func/train.py:365 | run_train_llava | 0.4075 Batch: 3087/5000 | Diff loss: 0.19970703 | LLM loss: 1.89464329 | Eval loss: 2.00342378
+2659447 | 2026-01-29 18:04:35 | INFO     | func/train.py:365 | run_train_llava | 0.4196 Batch: 3103/5000 | Diff loss: 0.21093750 | LLM loss: 1.89896165 | Eval loss: 2.00341057
+2659447 | 2026-01-29 18:04:43 | INFO     | func/train.py:365 | run_train_llava | 0.4103 Batch: 3119/5000 | Diff loss: 0.20996094 | LLM loss: 1.51141110 | Eval loss: 1.99903545
+2659447 | 2026-01-29 18:04:52 | INFO     | func/train.py:365 | run_train_llava | 0.4110 Batch: 3135/5000 | Diff loss: 0.22900391 | LLM loss: 1.73863848 | Eval loss: 1.99662583
+2659447 | 2026-01-29 18:05:01 | INFO     | func/train.py:365 | run_train_llava | 0.4092 Batch: 3151/5000 | Diff loss: 0.22460938 | LLM loss: 1.80862514 | Eval loss: 2.00025130
+2659447 | 2026-01-29 18:05:09 | INFO     | func/train.py:365 | run_train_llava | 0.4091 Batch: 3167/5000 | Diff loss: 0.20361328 | LLM loss: 1.70434429 | Eval loss: 1.99508682
+2659447 | 2026-01-29 18:05:18 | INFO     | func/train.py:365 | run_train_llava | 0.4087 Batch: 3183/5000 | Diff loss: 0.23486328 | LLM loss: 1.75626759 | Eval loss: 1.99199018
+2659447 | 2026-01-29 18:05:27 | INFO     | func/train.py:365 | run_train_llava | 0.4091 Batch: 3199/5000 | Diff loss: 0.24609375 | LLM loss: 1.68601882 | Eval loss: 1.98871307
+2659447 | 2026-01-29 18:05:35 | INFO     | func/train.py:365 | run_train_llava | 0.3930 Batch: 3215/5000 | Diff loss: 0.23828125 | LLM loss: 1.65451106 | Eval loss: 1.98899423
+2659447 | 2026-01-29 18:05:44 | INFO     | func/train.py:365 | run_train_llava | 0.3909 Batch: 3231/5000 | Diff loss: 0.21240234 | LLM loss: 1.68595588 | Eval loss: 1.98666813
+2659447 | 2026-01-29 18:05:53 | INFO     | func/train.py:365 | run_train_llava | 0.4100 Batch: 3247/5000 | Diff loss: 0.21630859 | LLM loss: 1.89516541 | Eval loss: 1.98771963
+2659447 | 2026-01-29 18:06:01 | INFO     | func/train.py:365 | run_train_llava | 0.4125 Batch: 3263/5000 | Diff loss: 0.20996094 | LLM loss: 1.70981059 | Eval loss: 1.98777986
+2659447 | 2026-01-29 18:06:10 | INFO     | func/train.py:365 | run_train_llava | 0.4035 Batch: 3279/5000 | Diff loss: 0.27099609 | LLM loss: 2.00620680 | Eval loss: 1.98734398
+2659447 | 2026-01-29 18:06:19 | INFO     | func/train.py:365 | run_train_llava | 0.4006 Batch: 3295/5000 | Diff loss: 0.22900391 | LLM loss: 1.79554592 | Eval loss: 1.98657558
+slurmstepd: error: *** JOB 7128069 ON p2-gpu-2 CANCELLED AT 2026-01-29T18:06:21 DUE TO TIME LIMIT ***

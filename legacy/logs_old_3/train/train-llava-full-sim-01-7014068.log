@@ -1,0 +1,967 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+1157871 | 2026-01-17 15:51:01 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | is_diff: True
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | model_name: llava-full-sim-01
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | scale: 0.1
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | grad: False
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | ema: True
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | proj: False
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | feature_mode: full
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | is_avg: False
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | norm: True
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | mse: False
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | devices: [0]
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | is_lora: True
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | epochs: 1
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | batch_size: 4
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | effective_batch_size: 64
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | learning_rate: 0.0002
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | weight_decay: 0.01
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | lora_rank: 64
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | lora_alpha: 128
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | lora_dropout: 0.05
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | model_id: llava-hf/llava-1.5-7b-hf
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:88 | run_train_llava | accumulated_steps: 16
+1157871 | 2026-01-17 15:51:01 | INFO     | func/train_llava_fabric.py:89 | run_train_llava | ----------------------------------------------
+[rank: 0] Seed set to 42
+1157871 | 2026-01-17 15:51:02 | INFO     | func/train_llava_fabric.py:101 | run_train_llava | Loading dataset...
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/be41a533eb7a87866f64004b46e4b6bab720132f (last modified on Sat Jan 17 15:14:51 2026).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/be41a533eb7a87866f64004b46e4b6bab720132f (last modified on Sat Jan 17 15:14:51 2026).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/be41a533eb7a87866f64004b46e4b6bab720132f (last modified on Sat Jan 17 15:14:51 2026).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/be41a533eb7a87866f64004b46e4b6bab720132f (last modified on Sat Jan 17 15:14:51 2026).
+1157871 | 2026-01-17 15:51:02 | INFO     | func/train_llava_fabric.py:105 | run_train_llava | load successfully
+1157871 | 2026-01-17 15:51:02 | INFO     | func/train_llava_fabric.py:118 | run_train_llava | Num workers: 2
+1157871 | 2026-01-17 15:51:02 | INFO     | func/train_llava_fabric.py:137 | run_train_llava | Loading model...
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.31s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.16s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.95s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.02s/it]
+1157871 | 2026-01-17 15:51:10 | INFO     | func/train_llava_fabric.py:153 | run_train_llava | Loading lora...
+trainable params: 28,311,552 || all params: 7,091,738,624 || trainable%: 0.3992
+1157871 | 2026-01-17 15:51:11 | INFO     | func/train_llava_fabric.py:186 | run_train_llava | Setup optimizer...
+1157871 | 2026-01-17 15:51:11 | INFO     | func/train_llava_fabric.py:198 | run_train_llava | fabric setup
+1157871 | 2026-01-17 15:51:11 | INFO     | func/train_llava_fabric.py:202 | run_train_llava | success
+1157871 | 2026-01-17 15:51:11 | INFO     | func/train_llava_fabric.py:203 | run_train_llava | Starting training...
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+1157871 | 2026-01-17 15:51:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 0/2500 | LLM loss: 0.09662744 | Diff loss: 0.07226562 | Total loss: 0.10386011
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+1157871 | 2026-01-17 15:51:20 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.12445615
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:51:20 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen, surrounded by various pots and pans.
+1157871 | 2026-01-17 15:51:20 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, microwave, and sink. A table with a bowl of fruit and a banana.
+1157871 | 2026-01-17 15:51:20 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a shopping cart filled with clothes.
+1157871 | 2026-01-17 15:51:20 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is riding a skateboard in a parking lot, performing a trick.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:51:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 3/2500 | LLM loss: 0.08743603 | Diff loss: 0.07031250 | Total loss: 0.09445507
+1157871 | 2026-01-17 15:51:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 7/2500 | LLM loss: 0.06498802 | Diff loss: 0.06884766 | Total loss: 0.07188499
+1157871 | 2026-01-17 15:51:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 11/2500 | LLM loss: 0.08204609 | Diff loss: 0.07324219 | Total loss: 0.08937031
+1157871 | 2026-01-17 15:51:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 15/2500 | LLM loss: 0.10752720 | Diff loss: 0.06835938 | Total loss: 0.11436314
+1157871 | 2026-01-17 15:51:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 19/2500 | LLM loss: 0.11548343 | Diff loss: 0.06640625 | Total loss: 0.12213627
+1157871 | 2026-01-17 15:51:37 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 23/2500 | LLM loss: 0.08232593 | Diff loss: 0.06835938 | Total loss: 0.08916187
+1157871 | 2026-01-17 15:51:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 27/2500 | LLM loss: 0.13442519 | Diff loss: 0.07421875 | Total loss: 0.14184096
+1157871 | 2026-01-17 15:51:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 31/2500 | LLM loss: 0.09678056 | Diff loss: 0.07177734 | Total loss: 0.10395219
+1157871 | 2026-01-17 15:51:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 35/2500 | LLM loss: 0.10728863 | Diff loss: 0.06884766 | Total loss: 0.11418560
+1157871 | 2026-01-17 15:51:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 39/2500 | LLM loss: 0.11173871 | Diff loss: 0.07031250 | Total loss: 0.11875775
+1157871 | 2026-01-17 15:51:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 43/2500 | LLM loss: 0.06588063 | Diff loss: 0.06933594 | Total loss: 0.07280812
+1157871 | 2026-01-17 15:51:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 47/2500 | LLM loss: 0.12053595 | Diff loss: 0.07324219 | Total loss: 0.12786017
+1157871 | 2026-01-17 15:51:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 51/2500 | LLM loss: 0.08816926 | Diff loss: 0.07324219 | Total loss: 0.09549348
+1157871 | 2026-01-17 15:51:59 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 55/2500 | LLM loss: 0.10633216 | Diff loss: 0.07128906 | Total loss: 0.11347327
+1157871 | 2026-01-17 15:52:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 59/2500 | LLM loss: 0.08287670 | Diff loss: 0.07324219 | Total loss: 0.09020092
+1157871 | 2026-01-17 15:52:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 63/2500 | LLM loss: 0.11573787 | Diff loss: 0.06103516 | Total loss: 0.12184139
+1157871 | 2026-01-17 15:52:10 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.12198471
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:52:10 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen, surrounded by various pots and pans.
+1157871 | 2026-01-17 15:52:10 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and refrigerator.
+1157871 | 2026-01-17 15:52:10 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a shopping cart filled with clothes.
+1157871 | 2026-01-17 15:52:10 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is riding a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:52:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 67/2500 | LLM loss: 0.10728883 | Diff loss: 0.06689453 | Total loss: 0.11397218
+1157871 | 2026-01-17 15:52:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 71/2500 | LLM loss: 0.12163667 | Diff loss: 0.07519531 | Total loss: 0.12914398
+1157871 | 2026-01-17 15:52:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 75/2500 | LLM loss: 0.11660188 | Diff loss: 0.07128906 | Total loss: 0.12374300
+1157871 | 2026-01-17 15:52:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 79/2500 | LLM loss: 0.08176938 | Diff loss: 0.07031250 | Total loss: 0.08878842
+1157871 | 2026-01-17 15:52:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 83/2500 | LLM loss: 0.10678152 | Diff loss: 0.07324219 | Total loss: 0.11410574
+1157871 | 2026-01-17 15:52:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 87/2500 | LLM loss: 0.10068618 | Diff loss: 0.07373047 | Total loss: 0.10807143
+1157871 | 2026-01-17 15:52:30 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 91/2500 | LLM loss: 0.11222112 | Diff loss: 0.06933594 | Total loss: 0.11914861
+1157871 | 2026-01-17 15:52:33 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 95/2500 | LLM loss: 0.08407943 | Diff loss: 0.07226562 | Total loss: 0.09131210
+1157871 | 2026-01-17 15:52:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 99/2500 | LLM loss: 0.09978335 | Diff loss: 0.07226562 | Total loss: 0.10701601
+1157871 | 2026-01-17 15:52:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 103/2500 | LLM loss: 0.12095180 | Diff loss: 0.07226562 | Total loss: 0.12818447
+1157871 | 2026-01-17 15:52:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 107/2500 | LLM loss: 0.08354881 | Diff loss: 0.06738281 | Total loss: 0.09029319
+1157871 | 2026-01-17 15:52:44 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 111/2500 | LLM loss: 0.10965057 | Diff loss: 0.06738281 | Total loss: 0.11639496
+1157871 | 2026-01-17 15:52:47 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 115/2500 | LLM loss: 0.11042485 | Diff loss: 0.07373047 | Total loss: 0.11781011
+1157871 | 2026-01-17 15:52:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 119/2500 | LLM loss: 0.11769137 | Diff loss: 0.07421875 | Total loss: 0.12510714
+1157871 | 2026-01-17 15:52:53 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 123/2500 | LLM loss: 0.12190219 | Diff loss: 0.07519531 | Total loss: 0.12940952
+1157871 | 2026-01-17 15:52:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 127/2500 | LLM loss: 0.09976747 | Diff loss: 0.07421875 | Total loss: 0.10718324
+1157871 | 2026-01-17 15:53:01 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11952222
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:53:01 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a white shirt and apron is cooking in a kitchen.
+1157871 | 2026-01-17 15:53:01 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit.
+1157871 | 2026-01-17 15:53:01 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: Two men standing on the sidewalk next to a street light.
+1157871 | 2026-01-17 15:53:01 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is skateboarding in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:53:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 131/2500 | LLM loss: 0.11609431 | Diff loss: 0.07275391 | Total loss: 0.12335749
+1157871 | 2026-01-17 15:53:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 135/2500 | LLM loss: 0.09677595 | Diff loss: 0.07324219 | Total loss: 0.10410017
+1157871 | 2026-01-17 15:53:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 139/2500 | LLM loss: 0.08042651 | Diff loss: 0.07714844 | Total loss: 0.08814746
+1157871 | 2026-01-17 15:53:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 143/2500 | LLM loss: 0.07501998 | Diff loss: 0.06982422 | Total loss: 0.08200850
+1157871 | 2026-01-17 15:53:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 147/2500 | LLM loss: 0.08602343 | Diff loss: 0.07031250 | Total loss: 0.09304247
+1157871 | 2026-01-17 15:53:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 151/2500 | LLM loss: 0.10369372 | Diff loss: 0.06835938 | Total loss: 0.11052966
+1157871 | 2026-01-17 15:53:21 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 155/2500 | LLM loss: 0.10413229 | Diff loss: 0.07666016 | Total loss: 0.11179221
+1157871 | 2026-01-17 15:53:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 159/2500 | LLM loss: 0.10776570 | Diff loss: 0.06933594 | Total loss: 0.11469319
+1157871 | 2026-01-17 15:53:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 163/2500 | LLM loss: 0.09391282 | Diff loss: 0.06835938 | Total loss: 0.10074876
+1157871 | 2026-01-17 15:53:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 167/2500 | LLM loss: 0.12562406 | Diff loss: 0.07421875 | Total loss: 0.13303983
+1157871 | 2026-01-17 15:53:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 171/2500 | LLM loss: 0.11890240 | Diff loss: 0.06835938 | Total loss: 0.12573834
+1157871 | 2026-01-17 15:53:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 175/2500 | LLM loss: 0.12841210 | Diff loss: 0.07324219 | Total loss: 0.13573632
+1157871 | 2026-01-17 15:53:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 179/2500 | LLM loss: 0.08441556 | Diff loss: 0.07177734 | Total loss: 0.09158719
+1157871 | 2026-01-17 15:53:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 183/2500 | LLM loss: 0.09868438 | Diff loss: 0.07128906 | Total loss: 0.10582549
+1157871 | 2026-01-17 15:53:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 187/2500 | LLM loss: 0.08647448 | Diff loss: 0.07324219 | Total loss: 0.09379870
+1157871 | 2026-01-17 15:53:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 191/2500 | LLM loss: 0.11745512 | Diff loss: 0.07421875 | Total loss: 0.12487089
+1157871 | 2026-01-17 15:53:51 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11796154
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:53:51 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a white shirt and apron is standing in a kitchen.
+1157871 | 2026-01-17 15:53:51 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table and a window.
+1157871 | 2026-01-17 15:53:51 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a traffic light and a cart full of clothes.
+1157871 | 2026-01-17 15:53:51 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man on a skateboard is performing a trick in front of a building.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:53:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 195/2500 | LLM loss: 0.10824271 | Diff loss: 0.07714844 | Total loss: 0.11596366
+1157871 | 2026-01-17 15:53:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 199/2500 | LLM loss: 0.08319121 | Diff loss: 0.07226562 | Total loss: 0.09042387
+1157871 | 2026-01-17 15:54:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 203/2500 | LLM loss: 0.09977287 | Diff loss: 0.07373047 | Total loss: 0.10715812
+1157871 | 2026-01-17 15:54:03 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 207/2500 | LLM loss: 0.10307352 | Diff loss: 0.07031250 | Total loss: 0.11009257
+1157871 | 2026-01-17 15:54:06 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 211/2500 | LLM loss: 0.09041204 | Diff loss: 0.07324219 | Total loss: 0.09773625
+1157871 | 2026-01-17 15:54:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 215/2500 | LLM loss: 0.11581779 | Diff loss: 0.07714844 | Total loss: 0.12353874
+1157871 | 2026-01-17 15:54:11 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 219/2500 | LLM loss: 0.08068144 | Diff loss: 0.07226562 | Total loss: 0.08791411
+1157871 | 2026-01-17 15:54:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 223/2500 | LLM loss: 0.10616172 | Diff loss: 0.07324219 | Total loss: 0.11348594
+1157871 | 2026-01-17 15:54:17 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 227/2500 | LLM loss: 0.09451111 | Diff loss: 0.06835938 | Total loss: 0.10134705
+1157871 | 2026-01-17 15:54:20 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 231/2500 | LLM loss: 0.09808150 | Diff loss: 0.07226562 | Total loss: 0.10531417
+1157871 | 2026-01-17 15:54:23 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 235/2500 | LLM loss: 0.12052910 | Diff loss: 0.07275391 | Total loss: 0.12779228
+1157871 | 2026-01-17 15:54:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 239/2500 | LLM loss: 0.08175064 | Diff loss: 0.07128906 | Total loss: 0.08889175
+1157871 | 2026-01-17 15:54:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 243/2500 | LLM loss: 0.09961835 | Diff loss: 0.07031250 | Total loss: 0.10663739
+1157871 | 2026-01-17 15:54:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 247/2500 | LLM loss: 0.14237714 | Diff loss: 0.07226562 | Total loss: 0.14960980
+1157871 | 2026-01-17 15:54:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 251/2500 | LLM loss: 0.07612652 | Diff loss: 0.07421875 | Total loss: 0.08354229
+1157871 | 2026-01-17 15:54:37 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 255/2500 | LLM loss: 0.08187690 | Diff loss: 0.06933594 | Total loss: 0.08880439
+1157871 | 2026-01-17 15:54:42 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11653809
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:54:42 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 15:54:42 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table and chairs.
+1157871 | 2026-01-17 15:54:42 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: Two men standing next to a traffic light and a cart full of clothes.
+1157871 | 2026-01-17 15:54:42 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man on a skateboard jumps over a rail in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:54:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 259/2500 | LLM loss: 0.09037874 | Diff loss: 0.07177734 | Total loss: 0.09755037
+1157871 | 2026-01-17 15:54:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 263/2500 | LLM loss: 0.09321547 | Diff loss: 0.07128906 | Total loss: 0.10035659
+1157871 | 2026-01-17 15:54:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 267/2500 | LLM loss: 0.09447384 | Diff loss: 0.07519531 | Total loss: 0.10198116
+1157871 | 2026-01-17 15:54:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 271/2500 | LLM loss: 0.10678174 | Diff loss: 0.07226562 | Total loss: 0.11401441
+1157871 | 2026-01-17 15:54:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 275/2500 | LLM loss: 0.13032305 | Diff loss: 0.07031250 | Total loss: 0.13734210
+1157871 | 2026-01-17 15:54:59 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 279/2500 | LLM loss: 0.10060354 | Diff loss: 0.07226562 | Total loss: 0.10783620
+1157871 | 2026-01-17 15:55:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 283/2500 | LLM loss: 0.09431720 | Diff loss: 0.06542969 | Total loss: 0.10084796
+1157871 | 2026-01-17 15:55:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 287/2500 | LLM loss: 0.10494100 | Diff loss: 0.07373047 | Total loss: 0.11232625
+1157871 | 2026-01-17 15:55:08 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 291/2500 | LLM loss: 0.09033573 | Diff loss: 0.06787109 | Total loss: 0.09711064
+1157871 | 2026-01-17 15:55:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 295/2500 | LLM loss: 0.10845501 | Diff loss: 0.07324219 | Total loss: 0.11577923
+1157871 | 2026-01-17 15:55:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 299/2500 | LLM loss: 0.13643777 | Diff loss: 0.06933594 | Total loss: 0.14336526
+1157871 | 2026-01-17 15:55:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 303/2500 | LLM loss: 0.09423957 | Diff loss: 0.06933594 | Total loss: 0.10116706
+1157871 | 2026-01-17 15:55:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 307/2500 | LLM loss: 0.07089133 | Diff loss: 0.06835938 | Total loss: 0.07772727
+1157871 | 2026-01-17 15:55:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 311/2500 | LLM loss: 0.07945888 | Diff loss: 0.07226562 | Total loss: 0.08669154
+1157871 | 2026-01-17 15:55:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 315/2500 | LLM loss: 0.07110585 | Diff loss: 0.07226562 | Total loss: 0.07833851
+1157871 | 2026-01-17 15:55:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 319/2500 | LLM loss: 0.09278377 | Diff loss: 0.06640625 | Total loss: 0.09943660
+1157871 | 2026-01-17 15:55:33 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11583433
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:55:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 15:55:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit.
+1157871 | 2026-01-17 15:55:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a traffic light and a cart full of items.
+1157871 | 2026-01-17 15:55:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is riding a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:55:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 323/2500 | LLM loss: 0.06603818 | Diff loss: 0.06591797 | Total loss: 0.07262997
+1157871 | 2026-01-17 15:55:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 327/2500 | LLM loss: 0.10158335 | Diff loss: 0.06494141 | Total loss: 0.10808360
+1157871 | 2026-01-17 15:55:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 331/2500 | LLM loss: 0.08441913 | Diff loss: 0.07031250 | Total loss: 0.09143817
+1157871 | 2026-01-17 15:55:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 335/2500 | LLM loss: 0.09961220 | Diff loss: 0.06835938 | Total loss: 0.10644814
+1157871 | 2026-01-17 15:55:47 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 339/2500 | LLM loss: 0.10111807 | Diff loss: 0.06933594 | Total loss: 0.10804556
+1157871 | 2026-01-17 15:55:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 343/2500 | LLM loss: 0.12064977 | Diff loss: 0.06835938 | Total loss: 0.12748571
+1157871 | 2026-01-17 15:55:53 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 347/2500 | LLM loss: 0.11711248 | Diff loss: 0.06542969 | Total loss: 0.12364324
+1157871 | 2026-01-17 15:55:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 351/2500 | LLM loss: 0.10277396 | Diff loss: 0.07421875 | Total loss: 0.11018973
+1157871 | 2026-01-17 15:55:59 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 355/2500 | LLM loss: 0.10199424 | Diff loss: 0.06445312 | Total loss: 0.10843345
+1157871 | 2026-01-17 15:56:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 359/2500 | LLM loss: 0.09578648 | Diff loss: 0.06591797 | Total loss: 0.10237828
+1157871 | 2026-01-17 15:56:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 363/2500 | LLM loss: 0.11241192 | Diff loss: 0.06787109 | Total loss: 0.11918682
+1157871 | 2026-01-17 15:56:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 367/2500 | LLM loss: 0.09088679 | Diff loss: 0.06298828 | Total loss: 0.09717341
+1157871 | 2026-01-17 15:56:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 371/2500 | LLM loss: 0.10056559 | Diff loss: 0.06591797 | Total loss: 0.10715739
+1157871 | 2026-01-17 15:56:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 375/2500 | LLM loss: 0.10888193 | Diff loss: 0.06250000 | Total loss: 0.11513803
+1157871 | 2026-01-17 15:56:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 379/2500 | LLM loss: 0.09787082 | Diff loss: 0.06835938 | Total loss: 0.10470676
+1157871 | 2026-01-17 15:56:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 383/2500 | LLM loss: 0.13402043 | Diff loss: 0.06640625 | Total loss: 0.14067326
+1157871 | 2026-01-17 15:56:25 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11555692
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:56:25 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 15:56:25 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table and a stove.
+1157871 | 2026-01-17 15:56:25 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a traffic light with a cart full of items.
+1157871 | 2026-01-17 15:56:25 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man on a skateboard doing a trick in front of a building.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:56:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 387/2500 | LLM loss: 0.10938647 | Diff loss: 0.06689453 | Total loss: 0.11606982
+1157871 | 2026-01-17 15:56:30 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 391/2500 | LLM loss: 0.11496759 | Diff loss: 0.06884766 | Total loss: 0.12186456
+1157871 | 2026-01-17 15:56:33 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 395/2500 | LLM loss: 0.09146265 | Diff loss: 0.06738281 | Total loss: 0.09820703
+1157871 | 2026-01-17 15:56:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 399/2500 | LLM loss: 0.08495577 | Diff loss: 0.06689453 | Total loss: 0.09163912
+1157871 | 2026-01-17 15:56:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 403/2500 | LLM loss: 0.10058007 | Diff loss: 0.06738281 | Total loss: 0.10732446
+1157871 | 2026-01-17 15:56:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 407/2500 | LLM loss: 0.08079144 | Diff loss: 0.07128906 | Total loss: 0.08793256
+1157871 | 2026-01-17 15:56:44 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 411/2500 | LLM loss: 0.10379677 | Diff loss: 0.07177734 | Total loss: 0.11096840
+1157871 | 2026-01-17 15:56:47 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 415/2500 | LLM loss: 0.10820719 | Diff loss: 0.06835938 | Total loss: 0.11504313
+1157871 | 2026-01-17 15:56:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 419/2500 | LLM loss: 0.11064938 | Diff loss: 0.06298828 | Total loss: 0.11693600
+1157871 | 2026-01-17 15:56:53 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 423/2500 | LLM loss: 0.08162137 | Diff loss: 0.07031250 | Total loss: 0.08864041
+1157871 | 2026-01-17 15:56:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 427/2500 | LLM loss: 0.08265964 | Diff loss: 0.06738281 | Total loss: 0.08940402
+1157871 | 2026-01-17 15:56:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 431/2500 | LLM loss: 0.10093731 | Diff loss: 0.07031250 | Total loss: 0.10795636
+1157871 | 2026-01-17 15:57:01 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 435/2500 | LLM loss: 0.10772216 | Diff loss: 0.06933594 | Total loss: 0.11464965
+1157871 | 2026-01-17 15:57:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 439/2500 | LLM loss: 0.10092741 | Diff loss: 0.06591797 | Total loss: 0.10751921
+1157871 | 2026-01-17 15:57:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 443/2500 | LLM loss: 0.10159742 | Diff loss: 0.06982422 | Total loss: 0.10858595
+1157871 | 2026-01-17 15:57:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 447/2500 | LLM loss: 0.07665578 | Diff loss: 0.06445312 | Total loss: 0.08309499
+1157871 | 2026-01-17 15:57:15 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11511126
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:57:15 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen with a stove and pots and pans.
+1157871 | 2026-01-17 15:57:15 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, oven, sink, and cabinets.
+1157871 | 2026-01-17 15:57:15 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: Two men are standing on a sidewalk next to a traffic light.
+1157871 | 2026-01-17 15:57:15 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:57:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 451/2500 | LLM loss: 0.09136190 | Diff loss: 0.06396484 | Total loss: 0.09777059
+1157871 | 2026-01-17 15:57:21 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 455/2500 | LLM loss: 0.13303275 | Diff loss: 0.06738281 | Total loss: 0.13977714
+1157871 | 2026-01-17 15:57:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 459/2500 | LLM loss: 0.09582204 | Diff loss: 0.06640625 | Total loss: 0.10247487
+1157871 | 2026-01-17 15:57:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 463/2500 | LLM loss: 0.10826501 | Diff loss: 0.06933594 | Total loss: 0.11519250
+1157871 | 2026-01-17 15:57:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 467/2500 | LLM loss: 0.08232621 | Diff loss: 0.06445312 | Total loss: 0.08876542
+1157871 | 2026-01-17 15:57:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 471/2500 | LLM loss: 0.10395814 | Diff loss: 0.06591797 | Total loss: 0.11054994
+1157871 | 2026-01-17 15:57:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 475/2500 | LLM loss: 0.08401727 | Diff loss: 0.06347656 | Total loss: 0.09036493
+1157871 | 2026-01-17 15:57:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 479/2500 | LLM loss: 0.12738931 | Diff loss: 0.07324219 | Total loss: 0.13471353
+1157871 | 2026-01-17 15:57:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 483/2500 | LLM loss: 0.07585765 | Diff loss: 0.06445312 | Total loss: 0.08229686
+1157871 | 2026-01-17 15:57:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 487/2500 | LLM loss: 0.08179244 | Diff loss: 0.06445312 | Total loss: 0.08823165
+1157871 | 2026-01-17 15:57:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 491/2500 | LLM loss: 0.09113111 | Diff loss: 0.06201172 | Total loss: 0.09732617
+1157871 | 2026-01-17 15:57:49 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 495/2500 | LLM loss: 0.10138750 | Diff loss: 0.06298828 | Total loss: 0.10767412
+1157871 | 2026-01-17 15:57:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 499/2500 | LLM loss: 0.10580707 | Diff loss: 0.07080078 | Total loss: 0.11288715
+1157871 | 2026-01-17 15:57:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 503/2500 | LLM loss: 0.10161960 | Diff loss: 0.06884766 | Total loss: 0.10851657
+1157871 | 2026-01-17 15:57:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 507/2500 | LLM loss: 0.10857225 | Diff loss: 0.06640625 | Total loss: 0.11522508
+1157871 | 2026-01-17 15:58:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 511/2500 | LLM loss: 0.11000963 | Diff loss: 0.06738281 | Total loss: 0.11675402
+1157871 | 2026-01-17 15:58:06 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11419115
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:58:06 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen with a pizza in the oven.
+1157871 | 2026-01-17 15:58:06 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and cabinets.
+1157871 | 2026-01-17 15:58:06 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: Two men standing on a street corner with a shopping cart.
+1157871 | 2026-01-17 15:58:06 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:58:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 515/2500 | LLM loss: 0.11914700 | Diff loss: 0.06835938 | Total loss: 0.12598294
+1157871 | 2026-01-17 15:58:11 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 519/2500 | LLM loss: 0.11070060 | Diff loss: 0.06396484 | Total loss: 0.11710929
+1157871 | 2026-01-17 15:58:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 523/2500 | LLM loss: 0.10151595 | Diff loss: 0.06201172 | Total loss: 0.10771102
+1157871 | 2026-01-17 15:58:17 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 527/2500 | LLM loss: 0.08732530 | Diff loss: 0.06494141 | Total loss: 0.09382554
+1157871 | 2026-01-17 15:58:20 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 531/2500 | LLM loss: 0.10100067 | Diff loss: 0.06542969 | Total loss: 0.10753144
+1157871 | 2026-01-17 15:58:23 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 535/2500 | LLM loss: 0.09506016 | Diff loss: 0.06640625 | Total loss: 0.10171299
+1157871 | 2026-01-17 15:58:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 539/2500 | LLM loss: 0.11422244 | Diff loss: 0.06738281 | Total loss: 0.12096682
+1157871 | 2026-01-17 15:58:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 543/2500 | LLM loss: 0.11239908 | Diff loss: 0.06738281 | Total loss: 0.11914346
+1157871 | 2026-01-17 15:58:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 547/2500 | LLM loss: 0.12222978 | Diff loss: 0.06445312 | Total loss: 0.12866899
+1157871 | 2026-01-17 15:58:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 551/2500 | LLM loss: 0.07924359 | Diff loss: 0.06835938 | Total loss: 0.08607952
+1157871 | 2026-01-17 15:58:37 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 555/2500 | LLM loss: 0.11107136 | Diff loss: 0.06250000 | Total loss: 0.11732747
+1157871 | 2026-01-17 15:58:40 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 559/2500 | LLM loss: 0.10969402 | Diff loss: 0.06542969 | Total loss: 0.11622478
+1157871 | 2026-01-17 15:58:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 563/2500 | LLM loss: 0.08910605 | Diff loss: 0.06591797 | Total loss: 0.09569784
+1157871 | 2026-01-17 15:58:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 567/2500 | LLM loss: 0.09202166 | Diff loss: 0.06640625 | Total loss: 0.09867449
+1157871 | 2026-01-17 15:58:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 571/2500 | LLM loss: 0.10875271 | Diff loss: 0.06542969 | Total loss: 0.11528347
+1157871 | 2026-01-17 15:58:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 575/2500 | LLM loss: 0.10409967 | Diff loss: 0.06640625 | Total loss: 0.11075250
+1157871 | 2026-01-17 15:58:56 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11284909
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:58:56 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a bunch of pots and pans.
+1157871 | 2026-01-17 15:58:56 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and cabinets.
+1157871 | 2026-01-17 15:58:56 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a cart full of clothes.
+1157871 | 2026-01-17 15:58:56 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:58:59 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 579/2500 | LLM loss: 0.12743774 | Diff loss: 0.06835938 | Total loss: 0.13427368
+1157871 | 2026-01-17 15:59:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 583/2500 | LLM loss: 0.10407688 | Diff loss: 0.06640625 | Total loss: 0.11072972
+1157871 | 2026-01-17 15:59:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 587/2500 | LLM loss: 0.09250971 | Diff loss: 0.06591797 | Total loss: 0.09910151
+1157871 | 2026-01-17 15:59:08 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 591/2500 | LLM loss: 0.09530353 | Diff loss: 0.06835938 | Total loss: 0.10213947
+1157871 | 2026-01-17 15:59:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 595/2500 | LLM loss: 0.10581585 | Diff loss: 0.06640625 | Total loss: 0.11246868
+1157871 | 2026-01-17 15:59:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 599/2500 | LLM loss: 0.08165633 | Diff loss: 0.06005859 | Total loss: 0.08766829
+1157871 | 2026-01-17 15:59:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 603/2500 | LLM loss: 0.09584871 | Diff loss: 0.06250000 | Total loss: 0.10210481
+1157871 | 2026-01-17 15:59:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 607/2500 | LLM loss: 0.10892648 | Diff loss: 0.07177734 | Total loss: 0.11609811
+1157871 | 2026-01-17 15:59:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 611/2500 | LLM loss: 0.11858470 | Diff loss: 0.06738281 | Total loss: 0.12532908
+1157871 | 2026-01-17 15:59:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 615/2500 | LLM loss: 0.08521746 | Diff loss: 0.06542969 | Total loss: 0.09174822
+1157871 | 2026-01-17 15:59:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 619/2500 | LLM loss: 0.07289597 | Diff loss: 0.06250000 | Total loss: 0.07915207
+1157871 | 2026-01-17 15:59:30 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 623/2500 | LLM loss: 0.11254036 | Diff loss: 0.06738281 | Total loss: 0.11928475
+1157871 | 2026-01-17 15:59:33 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 627/2500 | LLM loss: 0.17086913 | Diff loss: 0.06298828 | Total loss: 0.17715575
+1157871 | 2026-01-17 15:59:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 631/2500 | LLM loss: 0.08754924 | Diff loss: 0.06738281 | Total loss: 0.09429362
+1157871 | 2026-01-17 15:59:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 635/2500 | LLM loss: 0.10212086 | Diff loss: 0.06738281 | Total loss: 0.10886525
+1157871 | 2026-01-17 15:59:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 639/2500 | LLM loss: 0.07948320 | Diff loss: 0.06542969 | Total loss: 0.08601396
+1157871 | 2026-01-17 15:59:47 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11169087
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:59:47 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a bunch of pots and pans.
+1157871 | 2026-01-17 15:59:47 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and cabinets.
+1157871 | 2026-01-17 15:59:47 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 15:59:47 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 15:59:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 643/2500 | LLM loss: 0.09651553 | Diff loss: 0.06396484 | Total loss: 0.10292422
+1157871 | 2026-01-17 15:59:53 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 647/2500 | LLM loss: 0.05936829 | Diff loss: 0.05957031 | Total loss: 0.06531922
+1157871 | 2026-01-17 15:59:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 651/2500 | LLM loss: 0.09275845 | Diff loss: 0.06640625 | Total loss: 0.09941129
+1157871 | 2026-01-17 15:59:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 655/2500 | LLM loss: 0.12628746 | Diff loss: 0.07128906 | Total loss: 0.13342857
+1157871 | 2026-01-17 16:00:01 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 659/2500 | LLM loss: 0.10213559 | Diff loss: 0.06347656 | Total loss: 0.10848325
+1157871 | 2026-01-17 16:00:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 663/2500 | LLM loss: 0.07565848 | Diff loss: 0.06347656 | Total loss: 0.08200613
+1157871 | 2026-01-17 16:00:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 667/2500 | LLM loss: 0.07796388 | Diff loss: 0.05712891 | Total loss: 0.08367067
+1157871 | 2026-01-17 16:00:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 671/2500 | LLM loss: 0.10349369 | Diff loss: 0.06835938 | Total loss: 0.11032963
+1157871 | 2026-01-17 16:00:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 675/2500 | LLM loss: 0.12813057 | Diff loss: 0.06103516 | Total loss: 0.13423409
+1157871 | 2026-01-17 16:00:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 679/2500 | LLM loss: 0.11557163 | Diff loss: 0.06787109 | Total loss: 0.12234654
+1157871 | 2026-01-17 16:00:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 683/2500 | LLM loss: 0.06767648 | Diff loss: 0.06347656 | Total loss: 0.07402414
+1157871 | 2026-01-17 16:00:21 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 687/2500 | LLM loss: 0.09723309 | Diff loss: 0.06250000 | Total loss: 0.10348920
+1157871 | 2026-01-17 16:00:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 691/2500 | LLM loss: 0.11170719 | Diff loss: 0.06445312 | Total loss: 0.11814640
+1157871 | 2026-01-17 16:00:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 695/2500 | LLM loss: 0.09530475 | Diff loss: 0.06347656 | Total loss: 0.10165241
+1157871 | 2026-01-17 16:00:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 699/2500 | LLM loss: 0.10546996 | Diff loss: 0.06494141 | Total loss: 0.11197021
+1157871 | 2026-01-17 16:00:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 703/2500 | LLM loss: 0.10549232 | Diff loss: 0.06445312 | Total loss: 0.11193153
+1157871 | 2026-01-17 16:00:37 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11095151
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:00:37 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food.
+1157871 | 2026-01-17 16:00:37 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and cabinets.
+1157871 | 2026-01-17 16:00:37 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a traffic light and a cart full of clothes.
+1157871 | 2026-01-17 16:00:37 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:00:40 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 707/2500 | LLM loss: 0.10218231 | Diff loss: 0.06201172 | Total loss: 0.10837738
+1157871 | 2026-01-17 16:00:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 711/2500 | LLM loss: 0.12414913 | Diff loss: 0.06640625 | Total loss: 0.13080196
+1157871 | 2026-01-17 16:00:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 715/2500 | LLM loss: 0.11954325 | Diff loss: 0.06396484 | Total loss: 0.12595195
+1157871 | 2026-01-17 16:00:49 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 719/2500 | LLM loss: 0.10049698 | Diff loss: 0.06152344 | Total loss: 0.10666153
+1157871 | 2026-01-17 16:00:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 723/2500 | LLM loss: 0.07842844 | Diff loss: 0.06103516 | Total loss: 0.08453196
+1157871 | 2026-01-17 16:00:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 727/2500 | LLM loss: 0.10595320 | Diff loss: 0.06445312 | Total loss: 0.11239241
+1157871 | 2026-01-17 16:00:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 731/2500 | LLM loss: 0.09864817 | Diff loss: 0.06396484 | Total loss: 0.10505686
+1157871 | 2026-01-17 16:01:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 735/2500 | LLM loss: 0.07906607 | Diff loss: 0.06250000 | Total loss: 0.08532217
+1157871 | 2026-01-17 16:01:03 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 739/2500 | LLM loss: 0.09941302 | Diff loss: 0.06347656 | Total loss: 0.10576068
+1157871 | 2026-01-17 16:01:06 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 743/2500 | LLM loss: 0.09223790 | Diff loss: 0.06542969 | Total loss: 0.09876867
+1157871 | 2026-01-17 16:01:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 747/2500 | LLM loss: 0.08594804 | Diff loss: 0.06347656 | Total loss: 0.09229570
+1157871 | 2026-01-17 16:01:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 751/2500 | LLM loss: 0.08887736 | Diff loss: 0.06542969 | Total loss: 0.09540813
+1157871 | 2026-01-17 16:01:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 755/2500 | LLM loss: 0.09362421 | Diff loss: 0.06347656 | Total loss: 0.09997187
+1157871 | 2026-01-17 16:01:17 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 759/2500 | LLM loss: 0.11732132 | Diff loss: 0.06640625 | Total loss: 0.12397415
+1157871 | 2026-01-17 16:01:20 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 763/2500 | LLM loss: 0.09304368 | Diff loss: 0.06201172 | Total loss: 0.09923875
+1157871 | 2026-01-17 16:01:23 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 767/2500 | LLM loss: 0.09070712 | Diff loss: 0.06640625 | Total loss: 0.09735996
+1157871 | 2026-01-17 16:01:29 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11028542
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:01:29 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food with a variety of pots and pans.
+1157871 | 2026-01-17 16:01:29 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and cabinets.
+1157871 | 2026-01-17 16:01:29 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a traffic light and a cart full of clothes.
+1157871 | 2026-01-17 16:01:29 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:01:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 771/2500 | LLM loss: 0.09338839 | Diff loss: 0.06542969 | Total loss: 0.09991915
+1157871 | 2026-01-17 16:01:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 775/2500 | LLM loss: 0.11900405 | Diff loss: 0.06689453 | Total loss: 0.12568739
+1157871 | 2026-01-17 16:01:37 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 779/2500 | LLM loss: 0.09542013 | Diff loss: 0.06250000 | Total loss: 0.10167623
+1157871 | 2026-01-17 16:01:40 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 783/2500 | LLM loss: 0.08885464 | Diff loss: 0.06103516 | Total loss: 0.09495816
+1157871 | 2026-01-17 16:01:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 787/2500 | LLM loss: 0.06113841 | Diff loss: 0.06445312 | Total loss: 0.06757762
+1157871 | 2026-01-17 16:01:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 791/2500 | LLM loss: 0.10352569 | Diff loss: 0.06103516 | Total loss: 0.10962921
+1157871 | 2026-01-17 16:01:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 795/2500 | LLM loss: 0.07908971 | Diff loss: 0.06103516 | Total loss: 0.08519322
+1157871 | 2026-01-17 16:01:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 799/2500 | LLM loss: 0.08304778 | Diff loss: 0.06347656 | Total loss: 0.08939544
+1157871 | 2026-01-17 16:01:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 803/2500 | LLM loss: 0.13920814 | Diff loss: 0.06640625 | Total loss: 0.14586097
+1157871 | 2026-01-17 16:01:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 807/2500 | LLM loss: 0.12096526 | Diff loss: 0.06445312 | Total loss: 0.12740447
+1157871 | 2026-01-17 16:02:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 811/2500 | LLM loss: 0.06654317 | Diff loss: 0.06298828 | Total loss: 0.07282979
+1157871 | 2026-01-17 16:02:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 815/2500 | LLM loss: 0.08721453 | Diff loss: 0.06298828 | Total loss: 0.09350115
+1157871 | 2026-01-17 16:02:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 819/2500 | LLM loss: 0.07724208 | Diff loss: 0.06201172 | Total loss: 0.08343715
+1157871 | 2026-01-17 16:02:08 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 823/2500 | LLM loss: 0.09100896 | Diff loss: 0.06738281 | Total loss: 0.09775335
+1157871 | 2026-01-17 16:02:11 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 827/2500 | LLM loss: 0.12703589 | Diff loss: 0.06445312 | Total loss: 0.13347510
+1157871 | 2026-01-17 16:02:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 831/2500 | LLM loss: 0.10193997 | Diff loss: 0.06250000 | Total loss: 0.10819607
+1157871 | 2026-01-17 16:02:19 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11072695
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:02:19 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food.
+1157871 | 2026-01-17 16:02:19 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and cabinets.
+1157871 | 2026-01-17 16:02:19 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a traffic light and a cart full of clothes.
+1157871 | 2026-01-17 16:02:19 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:02:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 835/2500 | LLM loss: 0.09877398 | Diff loss: 0.06054688 | Total loss: 0.10481646
+1157871 | 2026-01-17 16:02:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 839/2500 | LLM loss: 0.11159935 | Diff loss: 0.06250000 | Total loss: 0.11785545
+1157871 | 2026-01-17 16:02:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 843/2500 | LLM loss: 0.11712618 | Diff loss: 0.06103516 | Total loss: 0.12322970
+1157871 | 2026-01-17 16:02:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 847/2500 | LLM loss: 0.11333502 | Diff loss: 0.06738281 | Total loss: 0.12007941
+1157871 | 2026-01-17 16:02:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 851/2500 | LLM loss: 0.08384851 | Diff loss: 0.06933594 | Total loss: 0.09077600
+1157871 | 2026-01-17 16:02:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 855/2500 | LLM loss: 0.08262337 | Diff loss: 0.05957031 | Total loss: 0.08857430
+1157871 | 2026-01-17 16:02:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 859/2500 | LLM loss: 0.08540347 | Diff loss: 0.06542969 | Total loss: 0.09193423
+1157871 | 2026-01-17 16:02:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 863/2500 | LLM loss: 0.08720309 | Diff loss: 0.06201172 | Total loss: 0.09339816
+1157871 | 2026-01-17 16:02:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 867/2500 | LLM loss: 0.06078625 | Diff loss: 0.06347656 | Total loss: 0.06713391
+1157871 | 2026-01-17 16:02:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 871/2500 | LLM loss: 0.11132241 | Diff loss: 0.06250000 | Total loss: 0.11757851
+1157871 | 2026-01-17 16:02:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 875/2500 | LLM loss: 0.09447292 | Diff loss: 0.05859375 | Total loss: 0.10033230
+1157871 | 2026-01-17 16:02:53 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 879/2500 | LLM loss: 0.10058881 | Diff loss: 0.05566406 | Total loss: 0.10614301
+1157871 | 2026-01-17 16:02:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 883/2500 | LLM loss: 0.08146397 | Diff loss: 0.06054688 | Total loss: 0.08750645
+1157871 | 2026-01-17 16:02:59 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 887/2500 | LLM loss: 0.09032908 | Diff loss: 0.06787109 | Total loss: 0.09710398
+1157871 | 2026-01-17 16:03:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 891/2500 | LLM loss: 0.10155331 | Diff loss: 0.06250000 | Total loss: 0.10780941
+1157871 | 2026-01-17 16:03:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 895/2500 | LLM loss: 0.09277072 | Diff loss: 0.06054688 | Total loss: 0.09881320
+1157871 | 2026-01-17 16:03:10 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11109232
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:03:10 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food with a variety of pots and pans.
+1157871 | 2026-01-17 16:03:10 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and cabinets.
+1157871 | 2026-01-17 16:03:10 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a traffic light and a cart full of clothes.
+1157871 | 2026-01-17 16:03:10 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:03:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 899/2500 | LLM loss: 0.09642863 | Diff loss: 0.05566406 | Total loss: 0.10198283
+1157871 | 2026-01-17 16:03:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 903/2500 | LLM loss: 0.06074327 | Diff loss: 0.05859375 | Total loss: 0.06660265
+1157871 | 2026-01-17 16:03:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 907/2500 | LLM loss: 0.09625898 | Diff loss: 0.06445312 | Total loss: 0.10269818
+1157871 | 2026-01-17 16:03:21 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 911/2500 | LLM loss: 0.10024142 | Diff loss: 0.06347656 | Total loss: 0.10658908
+1157871 | 2026-01-17 16:03:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 915/2500 | LLM loss: 0.09391288 | Diff loss: 0.06005859 | Total loss: 0.09992484
+1157871 | 2026-01-17 16:03:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 919/2500 | LLM loss: 0.07963327 | Diff loss: 0.06250000 | Total loss: 0.08588937
+1157871 | 2026-01-17 16:03:30 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 923/2500 | LLM loss: 0.08397859 | Diff loss: 0.05957031 | Total loss: 0.08992951
+1157871 | 2026-01-17 16:03:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 927/2500 | LLM loss: 0.13876630 | Diff loss: 0.06152344 | Total loss: 0.14493085
+1157871 | 2026-01-17 16:03:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 931/2500 | LLM loss: 0.08146156 | Diff loss: 0.06054688 | Total loss: 0.08750404
+1157871 | 2026-01-17 16:03:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 935/2500 | LLM loss: 0.10427658 | Diff loss: 0.06298828 | Total loss: 0.11056320
+1157871 | 2026-01-17 16:03:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 939/2500 | LLM loss: 0.07389138 | Diff loss: 0.06298828 | Total loss: 0.08017800
+1157871 | 2026-01-17 16:03:44 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 943/2500 | LLM loss: 0.12650648 | Diff loss: 0.06103516 | Total loss: 0.13260999
+1157871 | 2026-01-17 16:03:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 947/2500 | LLM loss: 0.09760478 | Diff loss: 0.05419922 | Total loss: 0.10303691
+1157871 | 2026-01-17 16:03:49 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 951/2500 | LLM loss: 0.11932992 | Diff loss: 0.05957031 | Total loss: 0.12528086
+1157871 | 2026-01-17 16:03:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 955/2500 | LLM loss: 0.06633334 | Diff loss: 0.06005859 | Total loss: 0.07234530
+1157871 | 2026-01-17 16:03:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 959/2500 | LLM loss: 0.08485702 | Diff loss: 0.05957031 | Total loss: 0.09080795
+1157871 | 2026-01-17 16:04:00 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11145279
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:04:00 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:04:00 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and cabinets.
+1157871 | 2026-01-17 16:04:00 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a cart full of clothes.
+1157871 | 2026-01-17 16:04:00 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:04:03 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 963/2500 | LLM loss: 0.05972968 | Diff loss: 0.06445312 | Total loss: 0.06616889
+1157871 | 2026-01-17 16:04:06 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 967/2500 | LLM loss: 0.09457546 | Diff loss: 0.05859375 | Total loss: 0.10043484
+1157871 | 2026-01-17 16:04:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 971/2500 | LLM loss: 0.10524292 | Diff loss: 0.05664062 | Total loss: 0.11091919
+1157871 | 2026-01-17 16:04:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 975/2500 | LLM loss: 0.09968903 | Diff loss: 0.05761719 | Total loss: 0.10545685
+1157871 | 2026-01-17 16:04:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 979/2500 | LLM loss: 0.08112918 | Diff loss: 0.05859375 | Total loss: 0.08698855
+1157871 | 2026-01-17 16:04:17 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 983/2500 | LLM loss: 0.10473059 | Diff loss: 0.05859375 | Total loss: 0.11058997
+1157871 | 2026-01-17 16:04:20 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 987/2500 | LLM loss: 0.08005738 | Diff loss: 0.06103516 | Total loss: 0.08616090
+1157871 | 2026-01-17 16:04:23 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 991/2500 | LLM loss: 0.08256422 | Diff loss: 0.05761719 | Total loss: 0.08833204
+1157871 | 2026-01-17 16:04:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 995/2500 | LLM loss: 0.07585169 | Diff loss: 0.05712891 | Total loss: 0.08155848
+1157871 | 2026-01-17 16:04:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 999/2500 | LLM loss: 0.08943249 | Diff loss: 0.06005859 | Total loss: 0.09544445
+1157871 | 2026-01-17 16:04:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1003/2500 | LLM loss: 0.07155075 | Diff loss: 0.05712891 | Total loss: 0.07725754
+1157871 | 2026-01-17 16:04:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1007/2500 | LLM loss: 0.11363800 | Diff loss: 0.05859375 | Total loss: 0.11949737
+1157871 | 2026-01-17 16:04:37 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1011/2500 | LLM loss: 0.09523477 | Diff loss: 0.06103516 | Total loss: 0.10133828
+1157871 | 2026-01-17 16:04:40 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1015/2500 | LLM loss: 0.07398970 | Diff loss: 0.06298828 | Total loss: 0.08027632
+1157871 | 2026-01-17 16:04:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1019/2500 | LLM loss: 0.06819828 | Diff loss: 0.05566406 | Total loss: 0.07375248
+1157871 | 2026-01-17 16:04:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1023/2500 | LLM loss: 0.09639496 | Diff loss: 0.06005859 | Total loss: 0.10240693
+1157871 | 2026-01-17 16:04:51 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11194902
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:04:51 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen with a bunch of pots and pans.
+1157871 | 2026-01-17 16:04:51 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and cabinets.
+1157871 | 2026-01-17 16:04:51 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a cart full of clothes.
+1157871 | 2026-01-17 16:04:51 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is performing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:04:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1027/2500 | LLM loss: 0.07877702 | Diff loss: 0.06201172 | Total loss: 0.08497209
+1157871 | 2026-01-17 16:04:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1031/2500 | LLM loss: 0.09841830 | Diff loss: 0.05908203 | Total loss: 0.10433871
+1157871 | 2026-01-17 16:05:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1035/2500 | LLM loss: 0.09613028 | Diff loss: 0.05371094 | Total loss: 0.10150138
+1157871 | 2026-01-17 16:05:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1039/2500 | LLM loss: 0.11361276 | Diff loss: 0.06640625 | Total loss: 0.12026560
+1157871 | 2026-01-17 16:05:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1043/2500 | LLM loss: 0.08463067 | Diff loss: 0.05957031 | Total loss: 0.09058160
+1157871 | 2026-01-17 16:05:08 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1047/2500 | LLM loss: 0.07706469 | Diff loss: 0.05761719 | Total loss: 0.08283252
+1157871 | 2026-01-17 16:05:11 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1051/2500 | LLM loss: 0.07588918 | Diff loss: 0.05517578 | Total loss: 0.08141286
+1157871 | 2026-01-17 16:05:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1055/2500 | LLM loss: 0.11454729 | Diff loss: 0.05664062 | Total loss: 0.12022356
+1157871 | 2026-01-17 16:05:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1059/2500 | LLM loss: 0.11830419 | Diff loss: 0.06738281 | Total loss: 0.12504858
+1157871 | 2026-01-17 16:05:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1063/2500 | LLM loss: 0.13592580 | Diff loss: 0.06347656 | Total loss: 0.14227346
+1157871 | 2026-01-17 16:05:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1067/2500 | LLM loss: 0.08466060 | Diff loss: 0.06347656 | Total loss: 0.09100826
+1157871 | 2026-01-17 16:05:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1071/2500 | LLM loss: 0.08657243 | Diff loss: 0.05761719 | Total loss: 0.09234025
+1157871 | 2026-01-17 16:05:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1075/2500 | LLM loss: 0.07992405 | Diff loss: 0.05957031 | Total loss: 0.08587498
+1157871 | 2026-01-17 16:05:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1079/2500 | LLM loss: 0.10716631 | Diff loss: 0.06250000 | Total loss: 0.11342242
+1157871 | 2026-01-17 16:05:33 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1083/2500 | LLM loss: 0.10625516 | Diff loss: 0.06250000 | Total loss: 0.11251126
+1157871 | 2026-01-17 16:05:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1087/2500 | LLM loss: 0.08726960 | Diff loss: 0.05712891 | Total loss: 0.09297639
+1157871 | 2026-01-17 16:05:42 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11039011
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:05:42 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:05:42 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, sink, and a table with fruit on it.
+1157871 | 2026-01-17 16:05:42 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:05:42 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is performing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:05:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1091/2500 | LLM loss: 0.11985287 | Diff loss: 0.06005859 | Total loss: 0.12586483
+1157871 | 2026-01-17 16:05:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1095/2500 | LLM loss: 0.11054345 | Diff loss: 0.06347656 | Total loss: 0.11689111
+1157871 | 2026-01-17 16:05:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1099/2500 | LLM loss: 0.11341324 | Diff loss: 0.06250000 | Total loss: 0.11966935
+1157871 | 2026-01-17 16:05:53 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1103/2500 | LLM loss: 0.07513760 | Diff loss: 0.06298828 | Total loss: 0.08142422
+1157871 | 2026-01-17 16:05:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1107/2500 | LLM loss: 0.08489420 | Diff loss: 0.05908203 | Total loss: 0.09081461
+1157871 | 2026-01-17 16:05:59 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1111/2500 | LLM loss: 0.10390921 | Diff loss: 0.06103516 | Total loss: 0.11001272
+1157871 | 2026-01-17 16:06:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1115/2500 | LLM loss: 0.08493626 | Diff loss: 0.05419922 | Total loss: 0.09036839
+1157871 | 2026-01-17 16:06:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1119/2500 | LLM loss: 0.10829604 | Diff loss: 0.05615234 | Total loss: 0.11391127
+1157871 | 2026-01-17 16:06:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1123/2500 | LLM loss: 0.08731372 | Diff loss: 0.05664062 | Total loss: 0.09298999
+1157871 | 2026-01-17 16:06:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1127/2500 | LLM loss: 0.09517655 | Diff loss: 0.05419922 | Total loss: 0.10060868
+1157871 | 2026-01-17 16:06:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1131/2500 | LLM loss: 0.11106162 | Diff loss: 0.05517578 | Total loss: 0.11658530
+1157871 | 2026-01-17 16:06:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1135/2500 | LLM loss: 0.06832656 | Diff loss: 0.05517578 | Total loss: 0.07385024
+1157871 | 2026-01-17 16:06:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1139/2500 | LLM loss: 0.09729964 | Diff loss: 0.06005859 | Total loss: 0.10331161
+1157871 | 2026-01-17 16:06:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1143/2500 | LLM loss: 0.10386667 | Diff loss: 0.06201172 | Total loss: 0.11006174
+1157871 | 2026-01-17 16:06:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1147/2500 | LLM loss: 0.10282169 | Diff loss: 0.06396484 | Total loss: 0.10923038
+1157871 | 2026-01-17 16:06:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1151/2500 | LLM loss: 0.06195276 | Diff loss: 0.06494141 | Total loss: 0.06845301
+1157871 | 2026-01-17 16:06:33 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11031285
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:06:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food with a variety of pots and pans.
+1157871 | 2026-01-17 16:06:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table and a stove top oven.
+1157871 | 2026-01-17 16:06:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:06:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:06:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1155/2500 | LLM loss: 0.07752228 | Diff loss: 0.06103516 | Total loss: 0.08362579
+1157871 | 2026-01-17 16:06:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1159/2500 | LLM loss: 0.08968958 | Diff loss: 0.05957031 | Total loss: 0.09564050
+1157871 | 2026-01-17 16:06:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1163/2500 | LLM loss: 0.11818249 | Diff loss: 0.06054688 | Total loss: 0.12422497
+1157871 | 2026-01-17 16:06:44 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1167/2500 | LLM loss: 0.09109613 | Diff loss: 0.05615234 | Total loss: 0.09671137
+1157871 | 2026-01-17 16:06:47 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1171/2500 | LLM loss: 0.09131388 | Diff loss: 0.06103516 | Total loss: 0.09741739
+1157871 | 2026-01-17 16:06:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1175/2500 | LLM loss: 0.09062505 | Diff loss: 0.05664062 | Total loss: 0.09630132
+1157871 | 2026-01-17 16:06:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1179/2500 | LLM loss: 0.10777698 | Diff loss: 0.05761719 | Total loss: 0.11354481
+1157871 | 2026-01-17 16:06:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1183/2500 | LLM loss: 0.08226966 | Diff loss: 0.05664062 | Total loss: 0.08794593
+1157871 | 2026-01-17 16:06:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1187/2500 | LLM loss: 0.09943912 | Diff loss: 0.05273438 | Total loss: 0.10471866
+1157871 | 2026-01-17 16:07:01 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1191/2500 | LLM loss: 0.11249364 | Diff loss: 0.05810547 | Total loss: 0.11829198
+1157871 | 2026-01-17 16:07:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1195/2500 | LLM loss: 0.08793175 | Diff loss: 0.06103516 | Total loss: 0.09403527
+1157871 | 2026-01-17 16:07:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1199/2500 | LLM loss: 0.08757323 | Diff loss: 0.05810547 | Total loss: 0.09337157
+1157871 | 2026-01-17 16:07:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1203/2500 | LLM loss: 0.08427192 | Diff loss: 0.05712891 | Total loss: 0.08997870
+1157871 | 2026-01-17 16:07:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1207/2500 | LLM loss: 0.07968818 | Diff loss: 0.05810547 | Total loss: 0.08548652
+1157871 | 2026-01-17 16:07:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1211/2500 | LLM loss: 0.13275300 | Diff loss: 0.06347656 | Total loss: 0.13910066
+1157871 | 2026-01-17 16:07:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1215/2500 | LLM loss: 0.10405368 | Diff loss: 0.06005859 | Total loss: 0.11006564
+1157871 | 2026-01-17 16:07:24 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11101552
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:07:24 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food with a variety of pots and pans.
+1157871 | 2026-01-17 16:07:24 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table and a stove top oven.
+1157871 | 2026-01-17 16:07:24 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes.
+1157871 | 2026-01-17 16:07:24 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:07:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1219/2500 | LLM loss: 0.07059629 | Diff loss: 0.05810547 | Total loss: 0.07639463
+1157871 | 2026-01-17 16:07:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1223/2500 | LLM loss: 0.07733938 | Diff loss: 0.05859375 | Total loss: 0.08319876
+1157871 | 2026-01-17 16:07:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1227/2500 | LLM loss: 0.09054380 | Diff loss: 0.06152344 | Total loss: 0.09670835
+1157871 | 2026-01-17 16:07:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1231/2500 | LLM loss: 0.09721385 | Diff loss: 0.05175781 | Total loss: 0.10240184
+1157871 | 2026-01-17 16:07:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1235/2500 | LLM loss: 0.09373817 | Diff loss: 0.05957031 | Total loss: 0.09968910
+1157871 | 2026-01-17 16:07:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1239/2500 | LLM loss: 0.07882578 | Diff loss: 0.05615234 | Total loss: 0.08444101
+1157871 | 2026-01-17 16:07:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1243/2500 | LLM loss: 0.10697344 | Diff loss: 0.05957031 | Total loss: 0.11292437
+1157871 | 2026-01-17 16:07:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1247/2500 | LLM loss: 0.11266284 | Diff loss: 0.05957031 | Total loss: 0.11861377
+1157871 | 2026-01-17 16:07:49 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1251/2500 | LLM loss: 0.11437310 | Diff loss: 0.05664062 | Total loss: 0.12004937
+1157871 | 2026-01-17 16:07:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1255/2500 | LLM loss: 0.07033771 | Diff loss: 0.05175781 | Total loss: 0.07552570
+1157871 | 2026-01-17 16:07:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1259/2500 | LLM loss: 0.08121862 | Diff loss: 0.05859375 | Total loss: 0.08707799
+1157871 | 2026-01-17 16:07:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1263/2500 | LLM loss: 0.06910592 | Diff loss: 0.06103516 | Total loss: 0.07520944
+1157871 | 2026-01-17 16:08:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1267/2500 | LLM loss: 0.09241730 | Diff loss: 0.05224609 | Total loss: 0.09763581
+1157871 | 2026-01-17 16:08:03 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1271/2500 | LLM loss: 0.09965394 | Diff loss: 0.05712891 | Total loss: 0.10536073
+1157871 | 2026-01-17 16:08:06 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1275/2500 | LLM loss: 0.10798801 | Diff loss: 0.05322266 | Total loss: 0.11329807
+1157871 | 2026-01-17 16:08:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1279/2500 | LLM loss: 0.11199383 | Diff loss: 0.06250000 | Total loss: 0.11824993
+1157871 | 2026-01-17 16:08:14 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11119746
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:08:14 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:08:14 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:08:14 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:08:14 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:08:17 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1283/2500 | LLM loss: 0.07317360 | Diff loss: 0.05908203 | Total loss: 0.07909401
+1157871 | 2026-01-17 16:08:20 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1287/2500 | LLM loss: 0.09853545 | Diff loss: 0.05664062 | Total loss: 0.10421172
+1157871 | 2026-01-17 16:08:23 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1291/2500 | LLM loss: 0.10548689 | Diff loss: 0.05957031 | Total loss: 0.11143782
+1157871 | 2026-01-17 16:08:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1295/2500 | LLM loss: 0.09335498 | Diff loss: 0.05908203 | Total loss: 0.09927539
+1157871 | 2026-01-17 16:08:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1299/2500 | LLM loss: 0.07502351 | Diff loss: 0.06005859 | Total loss: 0.08103547
+1157871 | 2026-01-17 16:08:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1303/2500 | LLM loss: 0.10488295 | Diff loss: 0.05224609 | Total loss: 0.11010145
+1157871 | 2026-01-17 16:08:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1307/2500 | LLM loss: 0.10554863 | Diff loss: 0.05566406 | Total loss: 0.11110283
+1157871 | 2026-01-17 16:08:37 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1311/2500 | LLM loss: 0.10892157 | Diff loss: 0.05761719 | Total loss: 0.11468939
+1157871 | 2026-01-17 16:08:40 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1315/2500 | LLM loss: 0.09312885 | Diff loss: 0.05664062 | Total loss: 0.09880511
+1157871 | 2026-01-17 16:08:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1319/2500 | LLM loss: 0.11449230 | Diff loss: 0.05957031 | Total loss: 0.12044322
+1157871 | 2026-01-17 16:08:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1323/2500 | LLM loss: 0.09489262 | Diff loss: 0.05322266 | Total loss: 0.10020268
+1157871 | 2026-01-17 16:08:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1327/2500 | LLM loss: 0.10378624 | Diff loss: 0.05859375 | Total loss: 0.10964562
+1157871 | 2026-01-17 16:08:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1331/2500 | LLM loss: 0.05668120 | Diff loss: 0.05615234 | Total loss: 0.06229644
+1157871 | 2026-01-17 16:08:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1335/2500 | LLM loss: 0.09375384 | Diff loss: 0.05712891 | Total loss: 0.09946063
+1157871 | 2026-01-17 16:08:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1339/2500 | LLM loss: 0.13993478 | Diff loss: 0.05859375 | Total loss: 0.14579415
+1157871 | 2026-01-17 16:09:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1343/2500 | LLM loss: 0.10173570 | Diff loss: 0.05615234 | Total loss: 0.10735094
+1157871 | 2026-01-17 16:09:05 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11105387
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:09:05 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:09:05 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:09:05 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:09:05 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:09:08 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1347/2500 | LLM loss: 0.11811312 | Diff loss: 0.05761719 | Total loss: 0.12388095
+1157871 | 2026-01-17 16:09:11 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1351/2500 | LLM loss: 0.10833119 | Diff loss: 0.06005859 | Total loss: 0.11434315
+1157871 | 2026-01-17 16:09:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1355/2500 | LLM loss: 0.07640186 | Diff loss: 0.05566406 | Total loss: 0.08195606
+1157871 | 2026-01-17 16:09:17 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1359/2500 | LLM loss: 0.08605501 | Diff loss: 0.05566406 | Total loss: 0.09160921
+1157871 | 2026-01-17 16:09:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1363/2500 | LLM loss: 0.08549159 | Diff loss: 0.05468750 | Total loss: 0.09095424
+1157871 | 2026-01-17 16:09:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1367/2500 | LLM loss: 0.08531986 | Diff loss: 0.05273438 | Total loss: 0.09059940
+1157871 | 2026-01-17 16:09:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1371/2500 | LLM loss: 0.08937021 | Diff loss: 0.05664062 | Total loss: 0.09504648
+1157871 | 2026-01-17 16:09:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1375/2500 | LLM loss: 0.09864343 | Diff loss: 0.05664062 | Total loss: 0.10431970
+1157871 | 2026-01-17 16:09:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1379/2500 | LLM loss: 0.08965831 | Diff loss: 0.05664062 | Total loss: 0.09533457
+1157871 | 2026-01-17 16:09:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1383/2500 | LLM loss: 0.08916384 | Diff loss: 0.06054688 | Total loss: 0.09520632
+1157871 | 2026-01-17 16:09:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1387/2500 | LLM loss: 0.12018792 | Diff loss: 0.05810547 | Total loss: 0.12598626
+1157871 | 2026-01-17 16:09:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1391/2500 | LLM loss: 0.10522480 | Diff loss: 0.05712891 | Total loss: 0.11093159
+1157871 | 2026-01-17 16:09:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1395/2500 | LLM loss: 0.09543343 | Diff loss: 0.05957031 | Total loss: 0.10138436
+1157871 | 2026-01-17 16:09:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1399/2500 | LLM loss: 0.09407205 | Diff loss: 0.05957031 | Total loss: 0.10002298
+1157871 | 2026-01-17 16:09:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1403/2500 | LLM loss: 0.08680224 | Diff loss: 0.04980469 | Total loss: 0.09177661
+1157871 | 2026-01-17 16:09:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1407/2500 | LLM loss: 0.10142355 | Diff loss: 0.05175781 | Total loss: 0.10661153
+1157871 | 2026-01-17 16:09:56 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11079894
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:09:56 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:09:56 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table and a stove top oven.
+1157871 | 2026-01-17 16:09:56 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a cart full of clothes.
+1157871 | 2026-01-17 16:09:56 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:09:59 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1411/2500 | LLM loss: 0.08868087 | Diff loss: 0.05664062 | Total loss: 0.09435714
+1157871 | 2026-01-17 16:10:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1415/2500 | LLM loss: 0.08783016 | Diff loss: 0.06396484 | Total loss: 0.09423885
+1157871 | 2026-01-17 16:10:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1419/2500 | LLM loss: 0.09051933 | Diff loss: 0.05957031 | Total loss: 0.09647026
+1157871 | 2026-01-17 16:10:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1423/2500 | LLM loss: 0.09259296 | Diff loss: 0.05761719 | Total loss: 0.09836078
+1157871 | 2026-01-17 16:10:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1427/2500 | LLM loss: 0.07082790 | Diff loss: 0.05664062 | Total loss: 0.07650417
+1157871 | 2026-01-17 16:10:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1431/2500 | LLM loss: 0.09620818 | Diff loss: 0.05566406 | Total loss: 0.10176238
+1157871 | 2026-01-17 16:10:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1435/2500 | LLM loss: 0.08769780 | Diff loss: 0.05566406 | Total loss: 0.09325200
+1157871 | 2026-01-17 16:10:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1439/2500 | LLM loss: 0.08146267 | Diff loss: 0.05859375 | Total loss: 0.08732204
+1157871 | 2026-01-17 16:10:21 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1443/2500 | LLM loss: 0.07500538 | Diff loss: 0.05908203 | Total loss: 0.08092579
+1157871 | 2026-01-17 16:10:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1447/2500 | LLM loss: 0.09275088 | Diff loss: 0.06005859 | Total loss: 0.09876285
+1157871 | 2026-01-17 16:10:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1451/2500 | LLM loss: 0.09348297 | Diff loss: 0.05712891 | Total loss: 0.09918976
+1157871 | 2026-01-17 16:10:30 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1455/2500 | LLM loss: 0.09874854 | Diff loss: 0.06054688 | Total loss: 0.10479102
+1157871 | 2026-01-17 16:10:33 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1459/2500 | LLM loss: 0.13415080 | Diff loss: 0.05566406 | Total loss: 0.13970500
+1157871 | 2026-01-17 16:10:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1463/2500 | LLM loss: 0.06816460 | Diff loss: 0.05712891 | Total loss: 0.07387139
+1157871 | 2026-01-17 16:10:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1467/2500 | LLM loss: 0.09328084 | Diff loss: 0.05468750 | Total loss: 0.09874348
+1157871 | 2026-01-17 16:10:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1471/2500 | LLM loss: 0.09061047 | Diff loss: 0.05957031 | Total loss: 0.09656139
+1157871 | 2026-01-17 16:10:47 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11082367
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:10:47 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen with a bunch of pots and pans.
+1157871 | 2026-01-17 16:10:47 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:10:47 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a cart full of clothes.
+1157871 | 2026-01-17 16:10:47 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:10:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1475/2500 | LLM loss: 0.05169955 | Diff loss: 0.06054688 | Total loss: 0.05774203
+1157871 | 2026-01-17 16:10:53 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1479/2500 | LLM loss: 0.07945492 | Diff loss: 0.05419922 | Total loss: 0.08488705
+1157871 | 2026-01-17 16:10:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1483/2500 | LLM loss: 0.13605748 | Diff loss: 0.05175781 | Total loss: 0.14124547
+1157871 | 2026-01-17 16:10:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1487/2500 | LLM loss: 0.08067535 | Diff loss: 0.05712891 | Total loss: 0.08638214
+1157871 | 2026-01-17 16:11:01 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1491/2500 | LLM loss: 0.09565067 | Diff loss: 0.05615234 | Total loss: 0.10126590
+1157871 | 2026-01-17 16:11:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1495/2500 | LLM loss: 0.12140356 | Diff loss: 0.05957031 | Total loss: 0.12735449
+1157871 | 2026-01-17 16:11:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1499/2500 | LLM loss: 0.05784235 | Diff loss: 0.05224609 | Total loss: 0.06306085
+1157871 | 2026-01-17 16:11:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1503/2500 | LLM loss: 0.11414453 | Diff loss: 0.05517578 | Total loss: 0.11966822
+1157871 | 2026-01-17 16:11:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1507/2500 | LLM loss: 0.08061559 | Diff loss: 0.05517578 | Total loss: 0.08613927
+1157871 | 2026-01-17 16:11:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1511/2500 | LLM loss: 0.10240982 | Diff loss: 0.05419922 | Total loss: 0.10784195
+1157871 | 2026-01-17 16:11:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1515/2500 | LLM loss: 0.10576865 | Diff loss: 0.05859375 | Total loss: 0.11162803
+1157871 | 2026-01-17 16:11:21 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1519/2500 | LLM loss: 0.08624211 | Diff loss: 0.05908203 | Total loss: 0.09216252
+1157871 | 2026-01-17 16:11:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1523/2500 | LLM loss: 0.08894286 | Diff loss: 0.05517578 | Total loss: 0.09446654
+1157871 | 2026-01-17 16:11:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1527/2500 | LLM loss: 0.10836729 | Diff loss: 0.05566406 | Total loss: 0.11392149
+1157871 | 2026-01-17 16:11:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1531/2500 | LLM loss: 0.10324190 | Diff loss: 0.06005859 | Total loss: 0.10925386
+1157871 | 2026-01-17 16:11:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1535/2500 | LLM loss: 0.10350671 | Diff loss: 0.06201172 | Total loss: 0.10970178
+1157871 | 2026-01-17 16:11:38 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11035842
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:11:38 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen with a bunch of pots and pans.
+1157871 | 2026-01-17 16:11:38 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:11:38 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a cart full of clothes.
+1157871 | 2026-01-17 16:11:38 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:11:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1539/2500 | LLM loss: 0.07843673 | Diff loss: 0.05664062 | Total loss: 0.08411300
+1157871 | 2026-01-17 16:11:44 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1543/2500 | LLM loss: 0.13920924 | Diff loss: 0.06005859 | Total loss: 0.14522120
+1157871 | 2026-01-17 16:11:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1547/2500 | LLM loss: 0.13691632 | Diff loss: 0.05908203 | Total loss: 0.14283673
+1157871 | 2026-01-17 16:11:49 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1551/2500 | LLM loss: 0.10102922 | Diff loss: 0.05761719 | Total loss: 0.10679704
+1157871 | 2026-01-17 16:11:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1555/2500 | LLM loss: 0.11400653 | Diff loss: 0.05712891 | Total loss: 0.11971331
+1157871 | 2026-01-17 16:11:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1559/2500 | LLM loss: 0.08072839 | Diff loss: 0.05957031 | Total loss: 0.08667932
+1157871 | 2026-01-17 16:11:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1563/2500 | LLM loss: 0.06893481 | Diff loss: 0.05126953 | Total loss: 0.07406176
+1157871 | 2026-01-17 16:12:01 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1567/2500 | LLM loss: 0.06500056 | Diff loss: 0.05859375 | Total loss: 0.07085993
+1157871 | 2026-01-17 16:12:03 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1571/2500 | LLM loss: 0.09523092 | Diff loss: 0.05810547 | Total loss: 0.10102926
+1157871 | 2026-01-17 16:12:06 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1575/2500 | LLM loss: 0.13197210 | Diff loss: 0.06298828 | Total loss: 0.13825873
+1157871 | 2026-01-17 16:12:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1579/2500 | LLM loss: 0.06712186 | Diff loss: 0.05517578 | Total loss: 0.07264554
+1157871 | 2026-01-17 16:12:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1583/2500 | LLM loss: 0.06725516 | Diff loss: 0.05664062 | Total loss: 0.07293143
+1157871 | 2026-01-17 16:12:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1587/2500 | LLM loss: 0.06795492 | Diff loss: 0.05810547 | Total loss: 0.07375326
+1157871 | 2026-01-17 16:12:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1591/2500 | LLM loss: 0.12064149 | Diff loss: 0.05566406 | Total loss: 0.12619570
+1157871 | 2026-01-17 16:12:20 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1595/2500 | LLM loss: 0.11085962 | Diff loss: 0.06152344 | Total loss: 0.11702417
+1157871 | 2026-01-17 16:12:23 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1599/2500 | LLM loss: 0.09518245 | Diff loss: 0.06201172 | Total loss: 0.10137752
+1157871 | 2026-01-17 16:12:29 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11055212
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:12:29 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food with a woman standing behind him.
+1157871 | 2026-01-17 16:12:29 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:12:29 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes.
+1157871 | 2026-01-17 16:12:29 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:12:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1603/2500 | LLM loss: 0.09769034 | Diff loss: 0.05664062 | Total loss: 0.10336661
+1157871 | 2026-01-17 16:12:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1607/2500 | LLM loss: 0.06016979 | Diff loss: 0.05957031 | Total loss: 0.06612072
+1157871 | 2026-01-17 16:12:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1611/2500 | LLM loss: 0.10742816 | Diff loss: 0.05224609 | Total loss: 0.11264666
+1157871 | 2026-01-17 16:12:40 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1615/2500 | LLM loss: 0.07344532 | Diff loss: 0.05273438 | Total loss: 0.07872486
+1157871 | 2026-01-17 16:12:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1619/2500 | LLM loss: 0.12360349 | Diff loss: 0.05566406 | Total loss: 0.12915769
+1157871 | 2026-01-17 16:12:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1623/2500 | LLM loss: 0.10188790 | Diff loss: 0.05810547 | Total loss: 0.10768624
+1157871 | 2026-01-17 16:12:49 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1627/2500 | LLM loss: 0.10452720 | Diff loss: 0.05664062 | Total loss: 0.11020347
+1157871 | 2026-01-17 16:12:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1631/2500 | LLM loss: 0.08154660 | Diff loss: 0.05419922 | Total loss: 0.08697873
+1157871 | 2026-01-17 16:12:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1635/2500 | LLM loss: 0.09817148 | Diff loss: 0.05468750 | Total loss: 0.10363413
+1157871 | 2026-01-17 16:12:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1639/2500 | LLM loss: 0.11843728 | Diff loss: 0.05712891 | Total loss: 0.12414407
+1157871 | 2026-01-17 16:13:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1643/2500 | LLM loss: 0.07138040 | Diff loss: 0.05419922 | Total loss: 0.07681253
+1157871 | 2026-01-17 16:13:03 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1647/2500 | LLM loss: 0.10877758 | Diff loss: 0.05908203 | Total loss: 0.11469799
+1157871 | 2026-01-17 16:13:06 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1651/2500 | LLM loss: 0.09862822 | Diff loss: 0.05615234 | Total loss: 0.10424346
+1157871 | 2026-01-17 16:13:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1655/2500 | LLM loss: 0.10140968 | Diff loss: 0.06005859 | Total loss: 0.10742164
+1157871 | 2026-01-17 16:13:11 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1659/2500 | LLM loss: 0.07316507 | Diff loss: 0.05566406 | Total loss: 0.07871927
+1157871 | 2026-01-17 16:13:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1663/2500 | LLM loss: 0.11298159 | Diff loss: 0.05419922 | Total loss: 0.11841372
+1157871 | 2026-01-17 16:13:20 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11042348
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:13:20 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food with a woman standing behind him.
+1157871 | 2026-01-17 16:13:20 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:13:20 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a woman walking by.
+1157871 | 2026-01-17 16:13:20 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:13:23 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1667/2500 | LLM loss: 0.07275771 | Diff loss: 0.05664062 | Total loss: 0.07843398
+1157871 | 2026-01-17 16:13:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1671/2500 | LLM loss: 0.06583758 | Diff loss: 0.05712891 | Total loss: 0.07154437
+1157871 | 2026-01-17 16:13:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1675/2500 | LLM loss: 0.05368784 | Diff loss: 0.05468750 | Total loss: 0.05915049
+1157871 | 2026-01-17 16:13:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1679/2500 | LLM loss: 0.10545404 | Diff loss: 0.05224609 | Total loss: 0.11067255
+1157871 | 2026-01-17 16:13:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1683/2500 | LLM loss: 0.11146741 | Diff loss: 0.05371094 | Total loss: 0.11683851
+1157871 | 2026-01-17 16:13:37 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1687/2500 | LLM loss: 0.09426814 | Diff loss: 0.05615234 | Total loss: 0.09988338
+1157871 | 2026-01-17 16:13:40 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1691/2500 | LLM loss: 0.08044389 | Diff loss: 0.05615234 | Total loss: 0.08605912
+1157871 | 2026-01-17 16:13:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1695/2500 | LLM loss: 0.07177223 | Diff loss: 0.05029297 | Total loss: 0.07680763
+1157871 | 2026-01-17 16:13:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1699/2500 | LLM loss: 0.06660669 | Diff loss: 0.04980469 | Total loss: 0.07158106
+1157871 | 2026-01-17 16:13:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1703/2500 | LLM loss: 0.10485504 | Diff loss: 0.05078125 | Total loss: 0.10992096
+1157871 | 2026-01-17 16:13:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1707/2500 | LLM loss: 0.11231061 | Diff loss: 0.06054688 | Total loss: 0.11835309
+1157871 | 2026-01-17 16:13:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1711/2500 | LLM loss: 0.11861471 | Diff loss: 0.05566406 | Total loss: 0.12416891
+1157871 | 2026-01-17 16:13:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1715/2500 | LLM loss: 0.12622467 | Diff loss: 0.06250000 | Total loss: 0.13248077
+1157871 | 2026-01-17 16:14:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1719/2500 | LLM loss: 0.08920214 | Diff loss: 0.05371094 | Total loss: 0.09457324
+1157871 | 2026-01-17 16:14:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1723/2500 | LLM loss: 0.07297239 | Diff loss: 0.05810547 | Total loss: 0.07877073
+1157871 | 2026-01-17 16:14:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1727/2500 | LLM loss: 0.08441082 | Diff loss: 0.05224609 | Total loss: 0.08962932
+1157871 | 2026-01-17 16:14:11 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11008298
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:14:11 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:14:11 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove top oven and a table with fruit on it.
+1157871 | 2026-01-17 16:14:11 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:14:11 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man on a skateboard is jumping over another man on a bike.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:14:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1731/2500 | LLM loss: 0.08871605 | Diff loss: 0.05810547 | Total loss: 0.09451439
+1157871 | 2026-01-17 16:14:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1735/2500 | LLM loss: 0.08212727 | Diff loss: 0.05566406 | Total loss: 0.08768146
+1157871 | 2026-01-17 16:14:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1739/2500 | LLM loss: 0.08710457 | Diff loss: 0.05517578 | Total loss: 0.09262826
+1157871 | 2026-01-17 16:14:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1743/2500 | LLM loss: 0.12058454 | Diff loss: 0.05908203 | Total loss: 0.12650496
+1157871 | 2026-01-17 16:14:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1747/2500 | LLM loss: 0.10992704 | Diff loss: 0.05664062 | Total loss: 0.11560331
+1157871 | 2026-01-17 16:14:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1751/2500 | LLM loss: 0.11271733 | Diff loss: 0.06103516 | Total loss: 0.11882085
+1157871 | 2026-01-17 16:14:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1755/2500 | LLM loss: 0.12050693 | Diff loss: 0.05029297 | Total loss: 0.12554233
+1157871 | 2026-01-17 16:14:33 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1759/2500 | LLM loss: 0.06887581 | Diff loss: 0.05224609 | Total loss: 0.07409432
+1157871 | 2026-01-17 16:14:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1763/2500 | LLM loss: 0.08990565 | Diff loss: 0.05615234 | Total loss: 0.09552088
+1157871 | 2026-01-17 16:14:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1767/2500 | LLM loss: 0.08705264 | Diff loss: 0.05712891 | Total loss: 0.09275943
+1157871 | 2026-01-17 16:14:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1771/2500 | LLM loss: 0.07727650 | Diff loss: 0.05566406 | Total loss: 0.08283070
+1157871 | 2026-01-17 16:14:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1775/2500 | LLM loss: 0.09832210 | Diff loss: 0.05761719 | Total loss: 0.10408992
+1157871 | 2026-01-17 16:14:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1779/2500 | LLM loss: 0.07415608 | Diff loss: 0.05468750 | Total loss: 0.07961872
+1157871 | 2026-01-17 16:14:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1783/2500 | LLM loss: 0.11228340 | Diff loss: 0.05761719 | Total loss: 0.11805122
+1157871 | 2026-01-17 16:14:53 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1787/2500 | LLM loss: 0.11663189 | Diff loss: 0.05468750 | Total loss: 0.12209453
+1157871 | 2026-01-17 16:14:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1791/2500 | LLM loss: 0.07370684 | Diff loss: 0.05664062 | Total loss: 0.07938311
+1157871 | 2026-01-17 16:15:02 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11010366
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:15:02 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:15:02 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove top oven and a table with fruit on it.
+1157871 | 2026-01-17 16:15:02 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a woman walking by.
+1157871 | 2026-01-17 16:15:02 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:15:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1795/2500 | LLM loss: 0.09287348 | Diff loss: 0.05712891 | Total loss: 0.09858027
+1157871 | 2026-01-17 16:15:08 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1799/2500 | LLM loss: 0.09173333 | Diff loss: 0.05078125 | Total loss: 0.09679925
+1157871 | 2026-01-17 16:15:11 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1803/2500 | LLM loss: 0.09717381 | Diff loss: 0.05468750 | Total loss: 0.10263646
+1157871 | 2026-01-17 16:15:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1807/2500 | LLM loss: 0.09724461 | Diff loss: 0.06005859 | Total loss: 0.10325658
+1157871 | 2026-01-17 16:15:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1811/2500 | LLM loss: 0.09650561 | Diff loss: 0.05615234 | Total loss: 0.10212085
+1157871 | 2026-01-17 16:15:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1815/2500 | LLM loss: 0.10658279 | Diff loss: 0.06005859 | Total loss: 0.11259475
+1157871 | 2026-01-17 16:15:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1819/2500 | LLM loss: 0.10317602 | Diff loss: 0.05175781 | Total loss: 0.10836401
+1157871 | 2026-01-17 16:15:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1823/2500 | LLM loss: 0.08545845 | Diff loss: 0.05322266 | Total loss: 0.09076851
+1157871 | 2026-01-17 16:15:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1827/2500 | LLM loss: 0.09011623 | Diff loss: 0.05810547 | Total loss: 0.09591457
+1157871 | 2026-01-17 16:15:30 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1831/2500 | LLM loss: 0.08026254 | Diff loss: 0.06103516 | Total loss: 0.08636606
+1157871 | 2026-01-17 16:15:33 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1835/2500 | LLM loss: 0.08877221 | Diff loss: 0.05566406 | Total loss: 0.09432641
+1157871 | 2026-01-17 16:15:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1839/2500 | LLM loss: 0.07325699 | Diff loss: 0.06005859 | Total loss: 0.07926895
+1157871 | 2026-01-17 16:15:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1843/2500 | LLM loss: 0.12061953 | Diff loss: 0.05810547 | Total loss: 0.12641788
+1157871 | 2026-01-17 16:15:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1847/2500 | LLM loss: 0.07575802 | Diff loss: 0.05322266 | Total loss: 0.08106808
+1157871 | 2026-01-17 16:15:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1851/2500 | LLM loss: 0.09580339 | Diff loss: 0.05566406 | Total loss: 0.10135759
+1157871 | 2026-01-17 16:15:47 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1855/2500 | LLM loss: 0.08054958 | Diff loss: 0.05664062 | Total loss: 0.08622584
+1157871 | 2026-01-17 16:15:53 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11001623
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:15:53 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:15:53 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove top oven and a table with fruit on it.
+1157871 | 2026-01-17 16:15:53 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a woman walking by.
+1157871 | 2026-01-17 16:15:53 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:15:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1859/2500 | LLM loss: 0.07718411 | Diff loss: 0.05664062 | Total loss: 0.08286038
+1157871 | 2026-01-17 16:15:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1863/2500 | LLM loss: 0.09322945 | Diff loss: 0.05175781 | Total loss: 0.09841744
+1157871 | 2026-01-17 16:16:01 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1867/2500 | LLM loss: 0.09598684 | Diff loss: 0.05566406 | Total loss: 0.10154104
+1157871 | 2026-01-17 16:16:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1871/2500 | LLM loss: 0.07073865 | Diff loss: 0.05712891 | Total loss: 0.07644544
+1157871 | 2026-01-17 16:16:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1875/2500 | LLM loss: 0.07718795 | Diff loss: 0.05615234 | Total loss: 0.08280318
+1157871 | 2026-01-17 16:16:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1879/2500 | LLM loss: 0.07805496 | Diff loss: 0.05761719 | Total loss: 0.08382279
+1157871 | 2026-01-17 16:16:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1883/2500 | LLM loss: 0.08199989 | Diff loss: 0.05761719 | Total loss: 0.08776771
+1157871 | 2026-01-17 16:16:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1887/2500 | LLM loss: 0.09593287 | Diff loss: 0.05468750 | Total loss: 0.10139552
+1157871 | 2026-01-17 16:16:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1891/2500 | LLM loss: 0.08997320 | Diff loss: 0.05859375 | Total loss: 0.09583257
+1157871 | 2026-01-17 16:16:21 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1895/2500 | LLM loss: 0.06705270 | Diff loss: 0.05761719 | Total loss: 0.07282052
+1157871 | 2026-01-17 16:16:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1899/2500 | LLM loss: 0.07696705 | Diff loss: 0.06152344 | Total loss: 0.08313160
+1157871 | 2026-01-17 16:16:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1903/2500 | LLM loss: 0.08435939 | Diff loss: 0.05126953 | Total loss: 0.08948635
+1157871 | 2026-01-17 16:16:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1907/2500 | LLM loss: 0.06897310 | Diff loss: 0.05566406 | Total loss: 0.07452730
+1157871 | 2026-01-17 16:16:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1911/2500 | LLM loss: 0.09748895 | Diff loss: 0.05566406 | Total loss: 0.10304315
+1157871 | 2026-01-17 16:16:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1915/2500 | LLM loss: 0.13508344 | Diff loss: 0.05761719 | Total loss: 0.14085126
+1157871 | 2026-01-17 16:16:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1919/2500 | LLM loss: 0.07610577 | Diff loss: 0.06103516 | Total loss: 0.08220928
+1157871 | 2026-01-17 16:16:43 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11032678
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:16:43 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food with a woman standing behind him.
+1157871 | 2026-01-17 16:16:43 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove top oven and a table with fruit on it.
+1157871 | 2026-01-17 16:16:43 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a woman walking by.
+1157871 | 2026-01-17 16:16:43 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:16:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1923/2500 | LLM loss: 0.13268411 | Diff loss: 0.05712891 | Total loss: 0.13839090
+1157871 | 2026-01-17 16:16:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1927/2500 | LLM loss: 0.10131777 | Diff loss: 0.05175781 | Total loss: 0.10650576
+1157871 | 2026-01-17 16:16:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1931/2500 | LLM loss: 0.10379203 | Diff loss: 0.05078125 | Total loss: 0.10885794
+1157871 | 2026-01-17 16:16:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1935/2500 | LLM loss: 0.08890900 | Diff loss: 0.05566406 | Total loss: 0.09446320
+1157871 | 2026-01-17 16:16:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1939/2500 | LLM loss: 0.07855818 | Diff loss: 0.05761719 | Total loss: 0.08432600
+1157871 | 2026-01-17 16:17:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1943/2500 | LLM loss: 0.10487404 | Diff loss: 0.05322266 | Total loss: 0.11018410
+1157871 | 2026-01-17 16:17:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1947/2500 | LLM loss: 0.07776365 | Diff loss: 0.05859375 | Total loss: 0.08362302
+1157871 | 2026-01-17 16:17:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1951/2500 | LLM loss: 0.11696075 | Diff loss: 0.05371094 | Total loss: 0.12233184
+1157871 | 2026-01-17 16:17:08 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1955/2500 | LLM loss: 0.07967225 | Diff loss: 0.05029297 | Total loss: 0.08470766
+1157871 | 2026-01-17 16:17:11 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1959/2500 | LLM loss: 0.07951834 | Diff loss: 0.05566406 | Total loss: 0.08507254
+1157871 | 2026-01-17 16:17:14 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1963/2500 | LLM loss: 0.09774368 | Diff loss: 0.05810547 | Total loss: 0.10354201
+1157871 | 2026-01-17 16:17:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1967/2500 | LLM loss: 0.12293996 | Diff loss: 0.05566406 | Total loss: 0.12849416
+1157871 | 2026-01-17 16:17:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1971/2500 | LLM loss: 0.06844382 | Diff loss: 0.05566406 | Total loss: 0.07399802
+1157871 | 2026-01-17 16:17:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1975/2500 | LLM loss: 0.08599051 | Diff loss: 0.05322266 | Total loss: 0.09130057
+1157871 | 2026-01-17 16:17:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1979/2500 | LLM loss: 0.07860459 | Diff loss: 0.05712891 | Total loss: 0.08431138
+1157871 | 2026-01-17 16:17:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1983/2500 | LLM loss: 0.09088382 | Diff loss: 0.05615234 | Total loss: 0.09649906
+1157871 | 2026-01-17 16:17:33 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11036738
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:17:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen preparing food with a woman standing behind him.
+1157871 | 2026-01-17 16:17:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove top oven and a table with fruit on it.
+1157871 | 2026-01-17 16:17:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a cart full of clothes.
+1157871 | 2026-01-17 16:17:33 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:17:36 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1987/2500 | LLM loss: 0.10961591 | Diff loss: 0.05859375 | Total loss: 0.11547529
+1157871 | 2026-01-17 16:17:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1991/2500 | LLM loss: 0.10849825 | Diff loss: 0.05908203 | Total loss: 0.11441866
+1157871 | 2026-01-17 16:17:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1995/2500 | LLM loss: 0.12199030 | Diff loss: 0.05859375 | Total loss: 0.12784967
+1157871 | 2026-01-17 16:17:44 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 1999/2500 | LLM loss: 0.07232609 | Diff loss: 0.05810547 | Total loss: 0.07812443
+1157871 | 2026-01-17 16:17:47 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2003/2500 | LLM loss: 0.06989536 | Diff loss: 0.05322266 | Total loss: 0.07520542
+1157871 | 2026-01-17 16:17:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2007/2500 | LLM loss: 0.07941578 | Diff loss: 0.05371094 | Total loss: 0.08478687
+1157871 | 2026-01-17 16:17:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2011/2500 | LLM loss: 0.07463732 | Diff loss: 0.05517578 | Total loss: 0.08016101
+1157871 | 2026-01-17 16:17:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2015/2500 | LLM loss: 0.13093162 | Diff loss: 0.05615234 | Total loss: 0.13654685
+1157871 | 2026-01-17 16:17:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2019/2500 | LLM loss: 0.11673257 | Diff loss: 0.05908203 | Total loss: 0.12265298
+1157871 | 2026-01-17 16:18:01 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2023/2500 | LLM loss: 0.07496864 | Diff loss: 0.05957031 | Total loss: 0.08091956
+1157871 | 2026-01-17 16:18:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2027/2500 | LLM loss: 0.09626387 | Diff loss: 0.05419922 | Total loss: 0.10169600
+1157871 | 2026-01-17 16:18:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2031/2500 | LLM loss: 0.08176310 | Diff loss: 0.05761719 | Total loss: 0.08753093
+1157871 | 2026-01-17 16:18:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2035/2500 | LLM loss: 0.07961293 | Diff loss: 0.05468750 | Total loss: 0.08507557
+1157871 | 2026-01-17 16:18:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2039/2500 | LLM loss: 0.11455987 | Diff loss: 0.05712891 | Total loss: 0.12026665
+1157871 | 2026-01-17 16:18:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2043/2500 | LLM loss: 0.11173896 | Diff loss: 0.05908203 | Total loss: 0.11765938
+1157871 | 2026-01-17 16:18:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2047/2500 | LLM loss: 0.09387986 | Diff loss: 0.05761719 | Total loss: 0.09964769
+1157871 | 2026-01-17 16:18:24 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.11012088
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:18:24 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen with a bunch of pots and pans hanging on the wall.
+1157871 | 2026-01-17 16:18:24 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:18:24 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:18:24 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:18:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2051/2500 | LLM loss: 0.09034680 | Diff loss: 0.05859375 | Total loss: 0.09620617
+1157871 | 2026-01-17 16:18:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2055/2500 | LLM loss: 0.10719456 | Diff loss: 0.05957031 | Total loss: 0.11314549
+1157871 | 2026-01-17 16:18:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2059/2500 | LLM loss: 0.09843265 | Diff loss: 0.05615234 | Total loss: 0.10404789
+1157871 | 2026-01-17 16:18:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2063/2500 | LLM loss: 0.09598450 | Diff loss: 0.05761719 | Total loss: 0.10175232
+1157871 | 2026-01-17 16:18:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2067/2500 | LLM loss: 0.09197368 | Diff loss: 0.05224609 | Total loss: 0.09719219
+1157871 | 2026-01-17 16:18:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2071/2500 | LLM loss: 0.11741479 | Diff loss: 0.05957031 | Total loss: 0.12336572
+1157871 | 2026-01-17 16:18:43 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2075/2500 | LLM loss: 0.07091430 | Diff loss: 0.05322266 | Total loss: 0.07622436
+1157871 | 2026-01-17 16:18:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2079/2500 | LLM loss: 0.08298244 | Diff loss: 0.05517578 | Total loss: 0.08850612
+1157871 | 2026-01-17 16:18:49 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2083/2500 | LLM loss: 0.08592492 | Diff loss: 0.05859375 | Total loss: 0.09178430
+1157871 | 2026-01-17 16:18:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2087/2500 | LLM loss: 0.11334765 | Diff loss: 0.05761719 | Total loss: 0.11911547
+1157871 | 2026-01-17 16:18:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2091/2500 | LLM loss: 0.09657847 | Diff loss: 0.05761719 | Total loss: 0.10234629
+1157871 | 2026-01-17 16:18:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2095/2500 | LLM loss: 0.07159154 | Diff loss: 0.05224609 | Total loss: 0.07681005
+1157871 | 2026-01-17 16:19:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2099/2500 | LLM loss: 0.10067391 | Diff loss: 0.05322266 | Total loss: 0.10598397
+1157871 | 2026-01-17 16:19:03 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2103/2500 | LLM loss: 0.09916411 | Diff loss: 0.05468750 | Total loss: 0.10462676
+1157871 | 2026-01-17 16:19:06 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2107/2500 | LLM loss: 0.06471347 | Diff loss: 0.05908203 | Total loss: 0.07063388
+1157871 | 2026-01-17 16:19:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2111/2500 | LLM loss: 0.09956168 | Diff loss: 0.05664062 | Total loss: 0.10523795
+1157871 | 2026-01-17 16:19:14 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.10993482
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:19:14 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a bunch of pots and pans hanging on the wall.
+1157871 | 2026-01-17 16:19:14 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:19:14 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:19:14 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:19:17 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2115/2500 | LLM loss: 0.08484310 | Diff loss: 0.05615234 | Total loss: 0.09045833
+1157871 | 2026-01-17 16:19:20 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2119/2500 | LLM loss: 0.06017509 | Diff loss: 0.05517578 | Total loss: 0.06569877
+1157871 | 2026-01-17 16:19:23 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2123/2500 | LLM loss: 0.09293781 | Diff loss: 0.05761719 | Total loss: 0.09870563
+1157871 | 2026-01-17 16:19:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2127/2500 | LLM loss: 0.10338023 | Diff loss: 0.05908203 | Total loss: 0.10930064
+1157871 | 2026-01-17 16:19:28 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2131/2500 | LLM loss: 0.13820858 | Diff loss: 0.05908203 | Total loss: 0.14412899
+1157871 | 2026-01-17 16:19:31 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2135/2500 | LLM loss: 0.10126267 | Diff loss: 0.05664062 | Total loss: 0.10693894
+1157871 | 2026-01-17 16:19:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2139/2500 | LLM loss: 0.09105404 | Diff loss: 0.05859375 | Total loss: 0.09691341
+1157871 | 2026-01-17 16:19:37 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2143/2500 | LLM loss: 0.10360961 | Diff loss: 0.05664062 | Total loss: 0.10928588
+1157871 | 2026-01-17 16:19:40 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2147/2500 | LLM loss: 0.10386608 | Diff loss: 0.05517578 | Total loss: 0.10938976
+1157871 | 2026-01-17 16:19:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2151/2500 | LLM loss: 0.10430310 | Diff loss: 0.05957031 | Total loss: 0.11025403
+1157871 | 2026-01-17 16:19:45 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2155/2500 | LLM loss: 0.13127109 | Diff loss: 0.05761719 | Total loss: 0.13703892
+1157871 | 2026-01-17 16:19:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2159/2500 | LLM loss: 0.09294751 | Diff loss: 0.05468750 | Total loss: 0.09841016
+1157871 | 2026-01-17 16:19:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2163/2500 | LLM loss: 0.07262108 | Diff loss: 0.05712891 | Total loss: 0.07832786
+1157871 | 2026-01-17 16:19:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2167/2500 | LLM loss: 0.08930367 | Diff loss: 0.05566406 | Total loss: 0.09485787
+1157871 | 2026-01-17 16:19:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2171/2500 | LLM loss: 0.10059444 | Diff loss: 0.05712891 | Total loss: 0.10630123
+1157871 | 2026-01-17 16:19:59 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2175/2500 | LLM loss: 0.10945993 | Diff loss: 0.05615234 | Total loss: 0.11507516
+1157871 | 2026-01-17 16:20:05 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.10984556
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:20:05 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:20:05 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:20:05 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:20:05 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:20:08 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2179/2500 | LLM loss: 0.10877242 | Diff loss: 0.05664062 | Total loss: 0.11444869
+1157871 | 2026-01-17 16:20:10 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2183/2500 | LLM loss: 0.09470222 | Diff loss: 0.05517578 | Total loss: 0.10022590
+1157871 | 2026-01-17 16:20:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2187/2500 | LLM loss: 0.07995164 | Diff loss: 0.05761719 | Total loss: 0.08571947
+1157871 | 2026-01-17 16:20:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2191/2500 | LLM loss: 0.09120748 | Diff loss: 0.05859375 | Total loss: 0.09706686
+1157871 | 2026-01-17 16:20:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2195/2500 | LLM loss: 0.09259461 | Diff loss: 0.05175781 | Total loss: 0.09778260
+1157871 | 2026-01-17 16:20:21 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2199/2500 | LLM loss: 0.08125882 | Diff loss: 0.05322266 | Total loss: 0.08656888
+1157871 | 2026-01-17 16:20:24 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2203/2500 | LLM loss: 0.09160224 | Diff loss: 0.05517578 | Total loss: 0.09712593
+1157871 | 2026-01-17 16:20:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2207/2500 | LLM loss: 0.12814237 | Diff loss: 0.05566406 | Total loss: 0.13369657
+1157871 | 2026-01-17 16:20:30 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2211/2500 | LLM loss: 0.08135977 | Diff loss: 0.05273438 | Total loss: 0.08663931
+1157871 | 2026-01-17 16:20:33 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2215/2500 | LLM loss: 0.10994344 | Diff loss: 0.06152344 | Total loss: 0.11610799
+1157871 | 2026-01-17 16:20:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2219/2500 | LLM loss: 0.08562337 | Diff loss: 0.05126953 | Total loss: 0.09075032
+1157871 | 2026-01-17 16:20:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2223/2500 | LLM loss: 0.08893690 | Diff loss: 0.06005859 | Total loss: 0.09494887
+1157871 | 2026-01-17 16:20:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2227/2500 | LLM loss: 0.09291031 | Diff loss: 0.05517578 | Total loss: 0.09843399
+1157871 | 2026-01-17 16:20:44 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2231/2500 | LLM loss: 0.09504636 | Diff loss: 0.05664062 | Total loss: 0.10072263
+1157871 | 2026-01-17 16:20:47 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2235/2500 | LLM loss: 0.08016347 | Diff loss: 0.05468750 | Total loss: 0.08562612
+1157871 | 2026-01-17 16:20:49 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2239/2500 | LLM loss: 0.09654395 | Diff loss: 0.05517578 | Total loss: 0.10206763
+1157871 | 2026-01-17 16:20:55 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.10977476
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:20:55 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen with a bunch of pots and pans hanging on the wall.
+1157871 | 2026-01-17 16:20:55 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:20:55 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:20:55 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:20:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2243/2500 | LLM loss: 0.09223265 | Diff loss: 0.05517578 | Total loss: 0.09775633
+1157871 | 2026-01-17 16:21:01 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2247/2500 | LLM loss: 0.08719410 | Diff loss: 0.05371094 | Total loss: 0.09256519
+1157871 | 2026-01-17 16:21:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2251/2500 | LLM loss: 0.10104674 | Diff loss: 0.05810547 | Total loss: 0.10684508
+1157871 | 2026-01-17 16:21:06 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2255/2500 | LLM loss: 0.07925294 | Diff loss: 0.05371094 | Total loss: 0.08462403
+1157871 | 2026-01-17 16:21:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2259/2500 | LLM loss: 0.09540293 | Diff loss: 0.05371094 | Total loss: 0.10077402
+1157871 | 2026-01-17 16:21:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2263/2500 | LLM loss: 0.10051023 | Diff loss: 0.05712891 | Total loss: 0.10621702
+1157871 | 2026-01-17 16:21:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2267/2500 | LLM loss: 0.07665548 | Diff loss: 0.05712891 | Total loss: 0.08236227
+1157871 | 2026-01-17 16:21:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2271/2500 | LLM loss: 0.09259684 | Diff loss: 0.05761719 | Total loss: 0.09836466
+1157871 | 2026-01-17 16:21:20 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2275/2500 | LLM loss: 0.13811371 | Diff loss: 0.05712891 | Total loss: 0.14382049
+1157871 | 2026-01-17 16:21:23 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2279/2500 | LLM loss: 0.07435830 | Diff loss: 0.05419922 | Total loss: 0.07979043
+1157871 | 2026-01-17 16:21:26 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2283/2500 | LLM loss: 0.11965443 | Diff loss: 0.05761719 | Total loss: 0.12542225
+1157871 | 2026-01-17 16:21:29 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2287/2500 | LLM loss: 0.10489051 | Diff loss: 0.05957031 | Total loss: 0.11084144
+1157871 | 2026-01-17 16:21:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2291/2500 | LLM loss: 0.08942856 | Diff loss: 0.06152344 | Total loss: 0.09559311
+1157871 | 2026-01-17 16:21:34 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2295/2500 | LLM loss: 0.06587279 | Diff loss: 0.05468750 | Total loss: 0.07133543
+1157871 | 2026-01-17 16:21:37 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2299/2500 | LLM loss: 0.11744515 | Diff loss: 0.05664062 | Total loss: 0.12312142
+1157871 | 2026-01-17 16:21:40 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2303/2500 | LLM loss: 0.11958522 | Diff loss: 0.06005859 | Total loss: 0.12559718
+1157871 | 2026-01-17 16:21:45 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.10975849
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:21:45 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a table full of pots and pans.
+1157871 | 2026-01-17 16:21:45 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:21:45 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:21:45 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:21:48 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2307/2500 | LLM loss: 0.06050476 | Diff loss: 0.05371094 | Total loss: 0.06587586
+1157871 | 2026-01-17 16:21:51 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2311/2500 | LLM loss: 0.09661207 | Diff loss: 0.05029297 | Total loss: 0.10164747
+1157871 | 2026-01-17 16:21:54 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2315/2500 | LLM loss: 0.08638730 | Diff loss: 0.05322266 | Total loss: 0.09169736
+1157871 | 2026-01-17 16:21:57 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2319/2500 | LLM loss: 0.11153964 | Diff loss: 0.05957031 | Total loss: 0.11749057
+1157871 | 2026-01-17 16:22:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2323/2500 | LLM loss: 0.10017056 | Diff loss: 0.05224609 | Total loss: 0.10538907
+1157871 | 2026-01-17 16:22:02 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2327/2500 | LLM loss: 0.10295621 | Diff loss: 0.05517578 | Total loss: 0.10847989
+1157871 | 2026-01-17 16:22:05 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2331/2500 | LLM loss: 0.07937693 | Diff loss: 0.05175781 | Total loss: 0.08456492
+1157871 | 2026-01-17 16:22:08 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2335/2500 | LLM loss: 0.08533657 | Diff loss: 0.05419922 | Total loss: 0.09076870
+1157871 | 2026-01-17 16:22:11 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2339/2500 | LLM loss: 0.07244191 | Diff loss: 0.05566406 | Total loss: 0.07799611
+1157871 | 2026-01-17 16:22:13 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2343/2500 | LLM loss: 0.12853324 | Diff loss: 0.05859375 | Total loss: 0.13439262
+1157871 | 2026-01-17 16:22:16 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2347/2500 | LLM loss: 0.06822012 | Diff loss: 0.05273438 | Total loss: 0.07349966
+1157871 | 2026-01-17 16:22:19 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2351/2500 | LLM loss: 0.11519290 | Diff loss: 0.05761719 | Total loss: 0.12096072
+1157871 | 2026-01-17 16:22:22 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2355/2500 | LLM loss: 0.06404577 | Diff loss: 0.05419922 | Total loss: 0.06947790
+1157871 | 2026-01-17 16:22:25 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2359/2500 | LLM loss: 0.09134802 | Diff loss: 0.05566406 | Total loss: 0.09690222
+1157871 | 2026-01-17 16:22:27 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2363/2500 | LLM loss: 0.11388563 | Diff loss: 0.05615234 | Total loss: 0.11950087
+1157871 | 2026-01-17 16:22:30 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2367/2500 | LLM loss: 0.07121566 | Diff loss: 0.05664062 | Total loss: 0.07689193
+1157871 | 2026-01-17 16:22:36 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.10978287
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:22:36 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen with a bunch of pots and pans hanging on the wall.
+1157871 | 2026-01-17 16:22:36 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:22:36 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:22:36 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:22:39 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2371/2500 | LLM loss: 0.07427061 | Diff loss: 0.05566406 | Total loss: 0.07982481
+1157871 | 2026-01-17 16:22:42 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2375/2500 | LLM loss: 0.08384472 | Diff loss: 0.05468750 | Total loss: 0.08930737
+1157871 | 2026-01-17 16:22:44 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2379/2500 | LLM loss: 0.08550120 | Diff loss: 0.05810547 | Total loss: 0.09129954
+1157871 | 2026-01-17 16:22:47 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2383/2500 | LLM loss: 0.10452186 | Diff loss: 0.05517578 | Total loss: 0.11004554
+1157871 | 2026-01-17 16:22:50 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2387/2500 | LLM loss: 0.05344915 | Diff loss: 0.05517578 | Total loss: 0.05897284
+1157871 | 2026-01-17 16:22:53 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2391/2500 | LLM loss: 0.11195803 | Diff loss: 0.05761719 | Total loss: 0.11772586
+1157871 | 2026-01-17 16:22:56 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2395/2500 | LLM loss: 0.11589002 | Diff loss: 0.05712891 | Total loss: 0.12159681
+1157871 | 2026-01-17 16:22:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2399/2500 | LLM loss: 0.06658991 | Diff loss: 0.05761719 | Total loss: 0.07235773
+1157871 | 2026-01-17 16:23:01 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2403/2500 | LLM loss: 0.08022881 | Diff loss: 0.05224609 | Total loss: 0.08544732
+1157871 | 2026-01-17 16:23:04 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2407/2500 | LLM loss: 0.12165463 | Diff loss: 0.05712891 | Total loss: 0.12736142
+1157871 | 2026-01-17 16:23:07 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2411/2500 | LLM loss: 0.11113848 | Diff loss: 0.05224609 | Total loss: 0.11635698
+1157871 | 2026-01-17 16:23:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2415/2500 | LLM loss: 0.09959679 | Diff loss: 0.06152344 | Total loss: 0.10576134
+1157871 | 2026-01-17 16:23:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2419/2500 | LLM loss: 0.09737473 | Diff loss: 0.06201172 | Total loss: 0.10356980
+1157871 | 2026-01-17 16:23:15 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2423/2500 | LLM loss: 0.07202639 | Diff loss: 0.05078125 | Total loss: 0.07709230
+1157871 | 2026-01-17 16:23:18 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2427/2500 | LLM loss: 0.12587684 | Diff loss: 0.04931641 | Total loss: 0.13082069
+1157871 | 2026-01-17 16:23:21 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2431/2500 | LLM loss: 0.09332723 | Diff loss: 0.05859375 | Total loss: 0.09918661
+1157871 | 2026-01-17 16:23:27 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.10971984
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:23:27 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing in a kitchen with a bunch of pots and pans hanging on the wall.
+1157871 | 2026-01-17 16:23:27 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:23:27 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:23:27 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:23:30 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2435/2500 | LLM loss: 0.06770573 | Diff loss: 0.05664062 | Total loss: 0.07338200
+1157871 | 2026-01-17 16:23:32 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2439/2500 | LLM loss: 0.09173747 | Diff loss: 0.05859375 | Total loss: 0.09759685
+1157871 | 2026-01-17 16:23:35 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2443/2500 | LLM loss: 0.11089154 | Diff loss: 0.05664062 | Total loss: 0.11656781
+1157871 | 2026-01-17 16:23:38 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2447/2500 | LLM loss: 0.10037090 | Diff loss: 0.05566406 | Total loss: 0.10592510
+1157871 | 2026-01-17 16:23:41 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2451/2500 | LLM loss: 0.06669052 | Diff loss: 0.05371094 | Total loss: 0.07206161
+1157871 | 2026-01-17 16:23:44 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2455/2500 | LLM loss: 0.10995001 | Diff loss: 0.05419922 | Total loss: 0.11538214
+1157871 | 2026-01-17 16:23:46 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2459/2500 | LLM loss: 0.12536831 | Diff loss: 0.05810547 | Total loss: 0.13116665
+1157871 | 2026-01-17 16:23:49 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2463/2500 | LLM loss: 0.07793677 | Diff loss: 0.05029297 | Total loss: 0.08297217
+1157871 | 2026-01-17 16:23:52 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2467/2500 | LLM loss: 0.09155779 | Diff loss: 0.05664062 | Total loss: 0.09723406
+1157871 | 2026-01-17 16:23:55 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2471/2500 | LLM loss: 0.10311361 | Diff loss: 0.05566406 | Total loss: 0.10866781
+1157871 | 2026-01-17 16:23:58 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2475/2500 | LLM loss: 0.07408191 | Diff loss: 0.05664062 | Total loss: 0.07975817
+1157871 | 2026-01-17 16:24:00 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2479/2500 | LLM loss: 0.09977295 | Diff loss: 0.05664062 | Total loss: 0.10544921
+1157871 | 2026-01-17 16:24:03 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2483/2500 | LLM loss: 0.09991950 | Diff loss: 0.05810547 | Total loss: 0.10571784
+1157871 | 2026-01-17 16:24:06 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2487/2500 | LLM loss: 0.09466389 | Diff loss: 0.05566406 | Total loss: 0.10021809
+1157871 | 2026-01-17 16:24:09 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2491/2500 | LLM loss: 0.07778432 | Diff loss: 0.05126953 | Total loss: 0.08291128
+1157871 | 2026-01-17 16:24:12 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2495/2500 | LLM loss: 0.09493646 | Diff loss: 0.05419922 | Total loss: 0.10036859
+1157871 | 2026-01-17 16:24:17 | INFO     | func/train_llava_fabric.py:311 | run_train_llava | Validation LLM loss: 0.10966796
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:24:17 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man in a kitchen with a bunch of pots and pans hanging on the wall.
+1157871 | 2026-01-17 16:24:17 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a table full of fruit and a stove top oven.
+1157871 | 2026-01-17 16:24:17 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man standing next to a cart full of clothes and a traffic light.
+1157871 | 2026-01-17 16:24:17 | INFO     | func/train_llava_fabric.py:313 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is doing a trick on a skateboard in a parking lot.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:24:20 | INFO     | func/train_llava_fabric.py:290 | run_train_llava | Batch: 2499/2500 | LLM loss: 0.09632973 | Diff loss: 0.05810547 | Total loss: 0.10212807
+1157871 | 2026-01-17 16:24:20 | INFO     | func/train_llava_fabric.py:318 | run_train_llava | Epoch 1/1 | Epoch llm loss: 0.09703885 | Epoch diff loss: 0.06084746 | Epoch total loss: 0.15788631
+1157871 | 2026-01-17 16:24:20 | INFO     | func/train_llava_fabric.py:321 | run_train_llava | Saving checkpoint...
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in llava-hf/llava-1.5-7b-hf - will assume that the vocabulary was not modified.
+  warnings.warn(
+1157871 | 2026-01-17 16:24:20 | INFO     | func/train_llava_fabric.py:325 | run_train_llava | Finish training
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1157871 | 2026-01-17 16:24:20 | INFO     |                      logab:0   | log_wrap        | Execution time 33 minutes 19.0840 seconds

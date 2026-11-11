@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/scratchdata1/users/a1956473/projects/vlm-diff/func/benchmark_caption.py", line 31, in <module>
+    Fire(run_benchmark)
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratchdata1/users/a1956473/projects/vlm-diff/func/benchmark_caption.py", line 18, in run_benchmark
+    coco_result = coco.loadRes(results_file)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/pycocotools/coco.py", line 320, in loadRes
+    with open(resFile) as f:
+         ^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/hpcfs/users/a1956473/projects/vlm-diff/results/coco-karpathy-llava-one-enc-proj-03-epoch_0.json'
+------------------------------------------------------------------------
+result_file: coco-karpathy-llava-one-enc-proj-03-epoch_0
+annotation_file: coco-karpathy
+------------------------------------------------------------------------
+loading annotations into memory...
+Done (t=0.04s)
+creating index...
+index created!
+Loading and preparing results...

@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/__main__.py", line 71, in <module>
+    cli.main()
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/server/cli.py", line 508, in main
+    run()
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/server/cli.py", line 358, in run_file
+    runpy.run_path(target, run_name="__main__")
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_runpy.py", line 310, in run_path
+    return _run_module_code(code, init_globals, run_name, pkg_name=pkg_name, script_name=fname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_runpy.py", line 127, in _run_module_code
+    _run_code(code, mod_globals, init_globals, mod_name, mod_spec, pkg_name, script_name)
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_runpy.py", line 118, in _run_code
+    exec(code, run_globals)
+  File "/hpcfs/users/a1956473/projects/mm_difs/z_test.py", line 3, in <module>
+    debugpy.listen(("0.0.0.0", 5678))
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/public_api.py", line 47, in wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/server/api.py", line 133, in debug
+    log.reraise_exception("{0}() failed:", func.__name__, level="info")
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/server/api.py", line 131, in debug
+    return func(address, settrace_kwargs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/debugpy/server/api.py", line 145, in listen
+    raise RuntimeError("debugpy.listen() has already been called on this process")
+RuntimeError: debugpy.listen() has already been called on this process

@@ -1,0 +1,55 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+2010598 | 2026-01-25 14:30:35 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+2010598 | 2026-01-25 14:30:35 | INFO     | func/test.py:50 | run_test_llava | model_name: llava-flickr30k-cls-range-12-enc-12-input--2
+2010598 | 2026-01-25 14:30:35 | INFO     | func/test.py:50 | run_test_llava | epoch: epoch_0
+2010598 | 2026-01-25 14:30:35 | INFO     | func/test.py:50 | run_test_llava | batch_size: 32
+2010598 | 2026-01-25 14:30:35 | INFO     | func/test.py:50 | run_test_llava | dataset: flickr30k-karpathy
+2010598 | 2026-01-25 14:30:35 | INFO     | func/test.py:50 | run_test_llava | devices: [0]
+2010598 | 2026-01-25 14:30:35 | INFO     | func/test.py:50 | run_test_llava | model_id: llava-hf/llava-1.5-7b-hf
+[rank: 0] Seed set to 42
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:05<00:10,  5.35s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:11<00:05,  5.55s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:14<00:00,  4.43s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:14<00:00,  4.71s/it]
+Using the latest cached version of the dataset since namkha1032/flickr30k-karpathy couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/flickr30k-karpathy couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___flickr30k-karpathy/default/0.0.0/bdcbbe6830a225abd5cb9fc7e2c413999edb3a46 (last modified on Wed Jan 21 13:53:22 2026).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___flickr30k-karpathy/default/0.0.0/bdcbbe6830a225abd5cb9fc7e2c413999edb3a46 (last modified on Wed Jan 21 13:53:22 2026).
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+2010598 | 2026-01-25 14:31:05 | INFO     | func/test.py:114 | run_test_llava | 7.0010 0/32: A man with glasses and a beard wearing a knitted orange hat with a beer logo on it.
+2010598 | 2026-01-25 14:31:10 | INFO     | func/test.py:114 | run_test_llava | 4.5789 1/32: A young boy is splashing in the water with his mouth open and his eyes closed.
+2010598 | 2026-01-25 14:31:15 | INFO     | func/test.py:114 | run_test_llava | 4.6499 2/32: A man in a red shirt and a child in a red shirt are playing in the sand.
+2010598 | 2026-01-25 14:31:20 | INFO     | func/test.py:114 | run_test_llava | 5.0324 3/32: Three men in yellow vests are working on a brick wall.
+2010598 | 2026-01-25 14:31:24 | INFO     | func/test.py:114 | run_test_llava | 4.0973 4/32: A woman in a black shirt is sitting on a bench and weaving a striped cloth.
+2010598 | 2026-01-25 14:31:28 | INFO     | func/test.py:114 | run_test_llava | 3.9157 5/32: A little girl is laying on a couch with her feet in the air.
+2010598 | 2026-01-25 14:31:31 | INFO     | func/test.py:114 | run_test_llava | 3.8051 6/32: Two boys in yellow shirts are playing a game of tug of war with a rope.
+2010598 | 2026-01-25 14:31:36 | INFO     | func/test.py:114 | run_test_llava | 4.3830 7/32: A man in a red shirt and a boy in a green life vest are sitting on a rock by the water.
+2010598 | 2026-01-25 14:31:39 | INFO     | func/test.py:114 | run_test_llava | 3.6633 8/32: A young man in a white hat and gray shirt is looking at a coffee maker in a store.
+2010598 | 2026-01-25 14:31:44 | INFO     | func/test.py:114 | run_test_llava | 4.8153 9/32: Three children are running in a yard with a red house in the background.
+2010598 | 2026-01-25 14:31:49 | INFO     | func/test.py:114 | run_test_llava | 5.1209 10/32: A young boy in a blue shirt and purple shorts is jumping over another young boy in a red shirt and red shorts.
+2010598 | 2026-01-25 14:31:54 | INFO     | func/test.py:114 | run_test_llava | 4.2618 11/32: A man in a white apron is holding a chicken in a kitchen.
+2010598 | 2026-01-25 14:31:58 | INFO     | func/test.py:114 | run_test_llava | 4.5637 12/32: A group of people are gathered around a man sitting at a table.
+2010598 | 2026-01-25 14:32:03 | INFO     | func/test.py:114 | run_test_llava | 4.5307 13/32: A young boy in a striped shirt and blue jeans is running in a field with a mountain in the background.
+2010598 | 2026-01-25 14:32:07 | INFO     | func/test.py:114 | run_test_llava | 4.1668 14/32: A woman in a blue dress and a green scarf is sitting on the ground next to a bull.
+2010598 | 2026-01-25 14:32:11 | INFO     | func/test.py:114 | run_test_llava | 4.1688 15/32: Two dogs are running through a wooded area, one is black and the other is white.
+2010598 | 2026-01-25 14:32:16 | INFO     | func/test.py:114 | run_test_llava | 4.4755 16/32: A man in a blue and white uniform is riding a bike through a wooded area.
+2010598 | 2026-01-25 14:32:20 | INFO     | func/test.py:114 | run_test_llava | 4.2889 17/32: A man in a black jacket and glasses is standing inside a green structure that looks like a giant shovel.
+2010598 | 2026-01-25 14:32:24 | INFO     | func/test.py:114 | run_test_llava | 3.9872 18/32: A woman in a blue shirt and a white skirt is standing in front of a building in a village.
+2010598 | 2026-01-25 14:32:29 | INFO     | func/test.py:114 | run_test_llava | 4.6454 19/32: A black dog is running with a ball in its mouth while two brown and white dogs run behind him.
+2010598 | 2026-01-25 14:32:33 | INFO     | func/test.py:114 | run_test_llava | 4.5441 20/32: A man in a blue shirt and a woman in a black shirt are walking with a group of children.
+2010598 | 2026-01-25 14:32:38 | INFO     | func/test.py:114 | run_test_llava | 4.5340 21/32: A group of girls in green uniforms are standing in a circle on a grassy field.
+2010598 | 2026-01-25 14:32:42 | INFO     | func/test.py:114 | run_test_llava | 4.1208 22/32: A man and a woman are sitting at a table with a dog on a leash.
+2010598 | 2026-01-25 14:32:46 | INFO     | func/test.py:114 | run_test_llava | 4.3977 23/32: A man rides a bicycle on a boardwalk with a large building in the background.
+2010598 | 2026-01-25 14:32:51 | INFO     | func/test.py:114 | run_test_llava | 4.9179 24/32: A woman in a gray shirt and white shorts is walking her dog on a leash in a crowded outdoor area.
+2010598 | 2026-01-25 14:32:55 | INFO     | func/test.py:114 | run_test_llava | 4.2239 25/32: A man in a black jacket rides a bicycle down a street with a brick wall and a building in the background.
+2010598 | 2026-01-25 14:32:59 | INFO     | func/test.py:114 | run_test_llava | 3.6347 26/32: Three men are standing in a kitchen, one of them is cooking, the other two are watching.
+2010598 | 2026-01-25 14:33:03 | INFO     | func/test.py:114 | run_test_llava | 4.3399 27/32: A man in a clown suit is standing over a group of children and shaking their hands.
+2010598 | 2026-01-25 14:33:07 | INFO     | func/test.py:114 | run_test_llava | 4.0040 28/32: A man in a yellow shirt and black cap is holding a bottle of soda and a bag of chips.
+2010598 | 2026-01-25 14:33:12 | INFO     | func/test.py:114 | run_test_llava | 4.6804 29/32: A group of people are sitting at a table with papers and coffee cups in front of them.
+2010598 | 2026-01-25 14:33:16 | INFO     | func/test.py:114 | run_test_llava | 3.9809 30/32: A man in a white shirt and white pants is jumping over a bull in a ring.
+2010598 | 2026-01-25 14:33:17 | INFO     | func/test.py:114 | run_test_llava | 1.2020 31/32: A man in a yellow shirt is pulling a horse by a rope while a crowd watches.
+2010598 | 2026-01-25 14:33:17 | INFO     | func/test.py:118 | run_test_llava | finish testing
+--------+---------------------+----------+------------------+----------------+---------------------------------------------------
+2010598 | 2026-01-25 14:33:17 | INFO     |        logab:0   | log_wrap       | Execution time 2 minutes 42.7002 seconds

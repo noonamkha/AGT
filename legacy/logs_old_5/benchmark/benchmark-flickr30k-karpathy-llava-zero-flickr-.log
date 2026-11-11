@@ -1,0 +1,54 @@
+PTBTokenizer tokenized 72436 tokens at 482458.32 tokens per second.
+PTBTokenizer tokenized 13408 tokens at 150361.88 tokens per second.
+Parsing reference captions
+Parsing test captions
+Initiating Stanford parsing pipeline
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator tokenize
+[main] INFO edu.stanford.nlp.pipeline.TokenizerAnnotator - TokenizerAnnotator: No tokenizer type provided. Defaulting to PTBTokenizer.
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ssplit
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator parse
+[main] INFO edu.stanford.nlp.parser.common.ParserGrammar - Loading parser from serialized file edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz ... 
+done [0.4 sec].
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator lemma
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ner
+Loading classifier from edu/stanford/nlp/models/ner/english.all.3class.distsim.crf.ser.gz ... done [1.2 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.muc.7class.distsim.crf.ser.gz ... done [0.7 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.conll.4class.distsim.crf.ser.gz ... done [0.6 sec].
+Threads( StanfordCoreNLP ) [7.285 seconds]
+SPICE evaluation took: 13.73 s
+model:  flickr30k-karpathy-llava-zero-flickr-
+loading annotations into memory...
+Done (t=0.04s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.00s)
+creating index...
+index created!
+tokenization...
+setting up scorers...
+computing Bleu score...
+{'testlen': 11290, 'reflen': 11139, 'guess': [11290, 10290, 9290, 8290], 'correct': [8346, 4385, 2074, 926]}
+ratio: 1.013555974503904
+Bleu_1: 0.739
+Bleu_2: 0.561
+Bleu_3: 0.413
+Bleu_4: 0.298
+computing METEOR score...
+METEOR: 0.255
+computing Rouge score...
+ROUGE_L: 0.532
+computing CIDEr score...
+CIDEr: 0.811
+computing SPICE score...
+SPICE: 0.196
+
+Evaluation Scores:
+Bleu_1: 0.739
+Bleu_2: 0.561
+Bleu_3: 0.413
+Bleu_4: 0.298
+METEOR: 0.255
+ROUGE_L: 0.532
+CIDEr: 0.811
+SPICE: 0.196

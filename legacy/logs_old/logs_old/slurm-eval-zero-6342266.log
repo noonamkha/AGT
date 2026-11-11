@@ -1,0 +1,328 @@
+297295 | 2025-10-27 07:31:00,878 | 🔵 info | run_eval | func/eval.py:29 | model_name deepseek-zero | lora_path None
+297295 | 2025-10-27 07:31:02,654 | 🔵 info | get_balanced_memory | lib/accelerate/utils/modeling.py:1004 | We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+300-07-31-00-6563
+start importing transformers
+start importing evaluate
+done importing everything
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.39s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.24s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.18s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.21s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using the latest cached version of the dataset since namkha1032/coco-mini couldn't be found on the Hugging Face Hub (offline mode is enabled).
+297295 | 2025-10-27 07:31:09,906 | 🟡 warning | get_module          |             lib/datasets/load.py:817  | Using the latest cached version of the dataset since namkha1032/coco-mini couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini/default/0.0.0/a50e98101bebefd8c922267433e91a3d2e95a2fc (last modified on Fri Oct 24 21:05:29 2025).
+297295 | 2025-10-27 07:31:09,907 | 🟡 warning | _find_hash_in_cache | lib/datasets/packaged_modules/cache/cache.py:94   | Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini/default/0.0.0/a50e98101bebefd8c922267433e91a3d2e95a2fc (last modified on Fri Oct 24 21:05:29 2025).
+297295 | 2025-10-27 07:31:09,927 | 🔵 info    | run_eval            |                                 func/eval.py:45   | start importing metrics
+297295 | 2025-10-27 07:31:09,928 | 🟡 warning | get_module          |                      lib/evaluate/loading.py:546  | Using the latest cached version of the module from /hpcfs/users/a1956473/.cache/huggingface/modules/evaluate_modules/metrics/evaluate-metric--bleu/9e0985c1200e367cce45605ce0ecb5ede079894e0f24f54613fca08eeb8aff76 (last modified on Mon Oct 27 01:08:38 2025) since it couldn't be found locally at evaluate-metric--bleu, or remotely on the Hugging Face Hub.
+297295 | 2025-10-27 07:31:09,933 | 🟡 warning | get_module          |                      lib/evaluate/loading.py:546  | Using the latest cached version of the module from /hpcfs/users/a1956473/.cache/huggingface/modules/evaluate_modules/metrics/evaluate-metric--meteor/e7ed321a1b44c34fa4679192809db2cee7e3bd4bba0fe8b76061d807706c2374 (last modified on Mon Oct 27 01:08:44 2025) since it couldn't be found locally at evaluate-metric--meteor, or remotely on the Hugging Face Hub.
+297295 | 2025-10-27 07:39:52,909 | 🔵 info    | show                |                       lib/nltk/downloader.py:766  | [nltk_data] Error loading wordnet: <urlopen error [Errno 101] Network
+[nltk_data]     is unreachable>
+297295 | 2025-10-27 07:48:37,126 | 🔵 info    | show                |                       lib/nltk/downloader.py:766  | [nltk_data] Error loading punkt_tab: <urlopen error [Errno 101]
+[nltk_data]     Network is unreachable>
+297295 | 2025-10-27 07:57:21,414 | 🔵 info    | show                |                       lib/nltk/downloader.py:766  | [nltk_data] Error loading omw-1.4: <urlopen error [Errno 101] Network
+[nltk_data]     is unreachable>
+297295 | 2025-10-27 07:57:21,419 | 🟡 warning | get_module          |                      lib/evaluate/loading.py:546  | Using the latest cached version of the module from /hpcfs/users/a1956473/.cache/huggingface/modules/evaluate_modules/metrics/evaluate-metric--rouge/b01e0accf3bd6dd24839b769a5fda24e14995071570870922c71970b3a6ed886 (last modified on Mon Oct 27 01:08:50 2025) since it couldn't be found locally at evaluate-metric--rouge, or remotely on the Hugging Face Hub.
+297295 | 2025-10-27 07:57:21,608 | 🔵 info    | run_eval            |                                 func/eval.py:49   | done importing metrics
+297295 | 2025-10-27 07:57:51,332 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 9 / 2500
+297295 | 2025-10-27 07:58:12,458 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 19 / 2500
+297295 | 2025-10-27 07:58:36,697 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 29 / 2500
+297295 | 2025-10-27 07:58:51,454 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 39 / 2500
+297295 | 2025-10-27 07:59:14,516 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 49 / 2500
+297295 | 2025-10-27 07:59:35,120 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 59 / 2500
+297295 | 2025-10-27 07:59:59,478 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 69 / 2500
+297295 | 2025-10-27 08:00:18,920 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 79 / 2500
+297295 | 2025-10-27 08:00:33,443 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 89 / 2500
+297295 | 2025-10-27 08:00:50,013 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 99 / 2500
+297295 | 2025-10-27 08:00:53,070 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:00:53,250 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.01949461954971226, 'precisions': [0.15025961640351806, 0.03529284399696871, 0.009627088635609163, 0.0028290143713930065], 'brevity_penalty': 1.0, 'length_ratio': 3.365549215406562, 'translation_length': 9437, 'reference_length': 2804} | METEOR: {'meteor': np.float64(0.29257822341002054)} | ROUGE: {'rouge1': np.float64(0.29190953331720626), 'rouge2': np.float64(0.0891336337379145), 'rougeL': np.float64(0.24086636689339724), 'rougeLsum': np.float64(0.2409760255254615)}
+297295 | 2025-10-27 08:01:13,534 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 109 / 2500
+297295 | 2025-10-27 08:01:30,450 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 119 / 2500
+297295 | 2025-10-27 08:01:51,670 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 129 / 2500
+297295 | 2025-10-27 08:02:11,368 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 139 / 2500
+297295 | 2025-10-27 08:02:29,556 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 149 / 2500
+297295 | 2025-10-27 08:02:52,065 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 159 / 2500
+297295 | 2025-10-27 08:03:12,316 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 169 / 2500
+297295 | 2025-10-27 08:03:32,566 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 179 / 2500
+297295 | 2025-10-27 08:03:56,636 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 189 / 2500
+297295 | 2025-10-27 08:04:14,125 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 199 / 2500
+297295 | 2025-10-27 08:04:14,844 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:04:15,128 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.024033059533963775, 'precisions': [0.15758637682746537, 0.04075463248054638, 0.012483536620282884, 0.004161050225634413], 'brevity_penalty': 1.0, 'length_ratio': 3.268253400143164, 'translation_length': 18263, 'reference_length': 5588} | METEOR: {'meteor': np.float64(0.3089032363222075)} | ROUGE: {'rouge1': np.float64(0.3062822806835451), 'rouge2': np.float64(0.1001127482051318), 'rougeL': np.float64(0.2569610077231709), 'rougeLsum': np.float64(0.2581429918043427)}
+297295 | 2025-10-27 08:04:33,887 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 209 / 2500
+297295 | 2025-10-27 08:04:48,417 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 219 / 2500
+297295 | 2025-10-27 08:05:01,744 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 229 / 2500
+297295 | 2025-10-27 08:05:19,225 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 239 / 2500
+297295 | 2025-10-27 08:05:49,403 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 249 / 2500
+297295 | 2025-10-27 08:06:11,947 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 259 / 2500
+297295 | 2025-10-27 08:06:27,509 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 269 / 2500
+297295 | 2025-10-27 08:06:41,089 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 279 / 2500
+297295 | 2025-10-27 08:06:58,563 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 289 / 2500
+297295 | 2025-10-27 08:07:16,082 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 299 / 2500
+297295 | 2025-10-27 08:07:17,032 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:07:17,428 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025360564271821668, 'precisions': [0.16140966474693924, 0.041492642179632305, 0.013229945241616371, 0.0046684958434006305], 'brevity_penalty': 1.0, 'length_ratio': 3.144141983451253, 'translation_length': 26219, 'reference_length': 8339} | METEOR: {'meteor': np.float64(0.31123792030314484)} | ROUGE: {'rouge1': np.float64(0.3085095122571888), 'rouge2': np.float64(0.10012172398495442), 'rougeL': np.float64(0.2599214983893012), 'rougeLsum': np.float64(0.2602095749322718)}
+297295 | 2025-10-27 08:07:36,967 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 309 / 2500
+297295 | 2025-10-27 08:08:03,316 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 319 / 2500
+297295 | 2025-10-27 08:08:17,014 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 329 / 2500
+297295 | 2025-10-27 08:08:30,968 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 339 / 2500
+297295 | 2025-10-27 08:08:43,837 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 349 / 2500
+297295 | 2025-10-27 08:09:05,457 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 359 / 2500
+297295 | 2025-10-27 08:09:29,505 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 369 / 2500
+297295 | 2025-10-27 08:09:55,766 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 379 / 2500
+297295 | 2025-10-27 08:10:13,044 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 389 / 2500
+297295 | 2025-10-27 08:10:34,270 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 399 / 2500
+297295 | 2025-10-27 08:10:35,517 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:10:36,001 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02501377053338209, 'precisions': [0.1598073305591974, 0.040512162398646676, 0.012751597682613629, 0.004742091415284831], 'brevity_penalty': 1.0, 'length_ratio': 3.1357583340781123, 'translation_length': 35086, 'reference_length': 11189} | METEOR: {'meteor': np.float64(0.3078778778635511)} | ROUGE: {'rouge1': np.float64(0.3038983645269778), 'rouge2': np.float64(0.09702629823017393), 'rougeL': np.float64(0.25577570037924047), 'rougeLsum': np.float64(0.25609605606583774)}
+297295 | 2025-10-27 08:10:48,231 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 409 / 2500
+297295 | 2025-10-27 08:10:58,907 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 419 / 2500
+297295 | 2025-10-27 08:11:17,680 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 429 / 2500
+297295 | 2025-10-27 08:11:43,342 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 439 / 2500
+297295 | 2025-10-27 08:11:59,809 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 449 / 2500
+297295 | 2025-10-27 08:12:22,859 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 459 / 2500
+297295 | 2025-10-27 08:12:39,370 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 469 / 2500
+297295 | 2025-10-27 08:12:56,278 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 479 / 2500
+297295 | 2025-10-27 08:13:17,156 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 489 / 2500
+297295 | 2025-10-27 08:13:37,973 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 499 / 2500
+297295 | 2025-10-27 08:13:39,463 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:13:40,027 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.026100723273264598, 'precisions': [0.16177458589134716, 0.04221510731649472, 0.013579497145633427, 0.005004357027262542], 'brevity_penalty': 1.0, 'length_ratio': 3.0845362298127768, 'translation_length': 43165, 'reference_length': 13994} | METEOR: {'meteor': np.float64(0.3085718022524558)} | ROUGE: {'rouge1': np.float64(0.30466159340184296), 'rouge2': np.float64(0.10007088701499989), 'rougeL': np.float64(0.25761412583031656), 'rougeLsum': np.float64(0.2578625903247631)}
+297295 | 2025-10-27 08:14:00,106 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 509 / 2500
+297295 | 2025-10-27 08:14:25,693 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 519 / 2500
+297295 | 2025-10-27 08:14:48,109 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 529 / 2500
+297295 | 2025-10-27 08:15:00,888 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 539 / 2500
+297295 | 2025-10-27 08:15:13,659 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 549 / 2500
+297295 | 2025-10-27 08:15:35,611 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 559 / 2500
+297295 | 2025-10-27 08:15:58,528 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 569 / 2500
+297295 | 2025-10-27 08:16:19,571 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 579 / 2500
+297295 | 2025-10-27 08:16:45,814 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 589 / 2500
+297295 | 2025-10-27 08:16:59,246 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 599 / 2500
+297295 | 2025-10-27 08:17:01,019 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:17:01,730 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02510293492325365, 'precisions': [0.1603357655801775, 0.04107132299324018, 0.012898407379746069, 0.004675120498127883], 'brevity_penalty': 1.0, 'length_ratio': 3.099289933766931, 'translation_length': 51941, 'reference_length': 16759} | METEOR: {'meteor': np.float64(0.30517864174546977)} | ROUGE: {'rouge1': np.float64(0.30211424052953517), 'rouge2': np.float64(0.09619472570878743), 'rougeL': np.float64(0.2542871109973228), 'rougeLsum': np.float64(0.2541971562582699)}
+297295 | 2025-10-27 08:17:21,828 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 609 / 2500
+297295 | 2025-10-27 08:17:38,785 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 619 / 2500
+297295 | 2025-10-27 08:18:01,539 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 629 / 2500
+297295 | 2025-10-27 08:18:26,940 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 639 / 2500
+297295 | 2025-10-27 08:18:52,772 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 649 / 2500
+297295 | 2025-10-27 08:19:15,026 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 659 / 2500
+297295 | 2025-10-27 08:19:32,522 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 669 / 2500
+297295 | 2025-10-27 08:19:52,065 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 679 / 2500
+297295 | 2025-10-27 08:20:16,571 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 689 / 2500
+297295 | 2025-10-27 08:20:42,246 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 699 / 2500
+297295 | 2025-10-27 08:20:44,342 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:20:45,148 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.024816000633919484, 'precisions': [0.15868890801890623, 0.040985922515664734, 0.012915411710653938, 0.00451479073334844], 'brevity_penalty': 1.0, 'length_ratio': 3.147114450748863, 'translation_length': 61567, 'reference_length': 19563} | METEOR: {'meteor': np.float64(0.30535157750456304)} | ROUGE: {'rouge1': np.float64(0.3003942330482513), 'rouge2': np.float64(0.09619530102849042), 'rougeL': np.float64(0.2527724475525354), 'rougeLsum': np.float64(0.2529134346300953)}
+297295 | 2025-10-27 08:21:05,442 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 709 / 2500
+297295 | 2025-10-27 08:21:25,443 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 719 / 2500
+297295 | 2025-10-27 08:21:37,866 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 729 / 2500
+297295 | 2025-10-27 08:21:49,436 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 739 / 2500
+297295 | 2025-10-27 08:22:04,766 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 749 / 2500
+297295 | 2025-10-27 08:22:22,864 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 759 / 2500
+297295 | 2025-10-27 08:22:49,591 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 769 / 2500
+297295 | 2025-10-27 08:23:12,183 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 779 / 2500
+297295 | 2025-10-27 08:23:30,530 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 789 / 2500
+297295 | 2025-10-27 08:23:54,805 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 799 / 2500
+297295 | 2025-10-27 08:23:57,158 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:23:58,038 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02502826344351221, 'precisions': [0.1582884500299222, 0.0410894987022834, 0.013018422859872801, 0.00463430301917959], 'brevity_penalty': 1.0, 'length_ratio': 3.1505656311725625, 'translation_length': 70182, 'reference_length': 22276} | METEOR: {'meteor': np.float64(0.30659775056266875)} | ROUGE: {'rouge1': np.float64(0.30030448218879013), 'rouge2': np.float64(0.09676846119561602), 'rougeL': np.float64(0.25415162825665116), 'rougeLsum': np.float64(0.25411472663163576)}
+297295 | 2025-10-27 08:24:14,101 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 809 / 2500
+297295 | 2025-10-27 08:24:28,248 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 819 / 2500
+297295 | 2025-10-27 08:24:48,044 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 829 / 2500
+297295 | 2025-10-27 08:25:19,899 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 839 / 2500
+297295 | 2025-10-27 08:25:38,927 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 849 / 2500
+297295 | 2025-10-27 08:25:57,884 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 859 / 2500
+297295 | 2025-10-27 08:26:17,223 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 869 / 2500
+297295 | 2025-10-27 08:26:40,459 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 879 / 2500
+297295 | 2025-10-27 08:27:03,113 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 889 / 2500
+297295 | 2025-10-27 08:27:22,752 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 899 / 2500
+297295 | 2025-10-27 08:27:25,402 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:27:26,379 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02489495275027306, 'precisions': [0.15825939901813546, 0.040962330668801734, 0.01294340071658051, 0.004577650771293525], 'brevity_penalty': 1.0, 'length_ratio': 3.1567268236325248, 'translation_length': 79237, 'reference_length': 25101} | METEOR: {'meteor': np.float64(0.306639369745111)} | ROUGE: {'rouge1': np.float64(0.30094876592407227), 'rouge2': np.float64(0.09695284957702474), 'rougeL': np.float64(0.25490780647303446), 'rougeLsum': np.float64(0.2551408382996249)}
+297295 | 2025-10-27 08:27:43,690 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 909 / 2500
+297295 | 2025-10-27 08:28:02,636 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 919 / 2500
+297295 | 2025-10-27 08:28:17,481 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 929 / 2500
+297295 | 2025-10-27 08:28:31,222 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 939 / 2500
+297295 | 2025-10-27 08:28:47,494 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 949 / 2500
+297295 | 2025-10-27 08:29:14,302 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 959 / 2500
+297295 | 2025-10-27 08:29:30,704 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 969 / 2500
+297295 | 2025-10-27 08:29:52,430 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 979 / 2500
+297295 | 2025-10-27 08:30:09,815 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 989 / 2500
+297295 | 2025-10-27 08:30:24,083 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 999 / 2500
+297295 | 2025-10-27 08:30:26,998 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:30:28,045 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025139693768022726, 'precisions': [0.15918184840806687, 0.04124570235035965, 0.013037574650629049, 0.004666280887947698], 'brevity_penalty': 1.0, 'length_ratio': 3.1381233359717924, 'translation_length': 87221, 'reference_length': 27794} | METEOR: {'meteor': np.float64(0.3075264331765783)} | ROUGE: {'rouge1': np.float64(0.3015812597336768), 'rouge2': np.float64(0.097068441726286), 'rougeL': np.float64(0.25601372098915987), 'rougeLsum': np.float64(0.2563057468074801)}
+297295 | 2025-10-27 08:30:49,268 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1009 / 2500
+297295 | 2025-10-27 08:31:12,477 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1019 / 2500
+297295 | 2025-10-27 08:31:32,254 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1029 / 2500
+297295 | 2025-10-27 08:31:57,351 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1039 / 2500
+297295 | 2025-10-27 08:32:11,033 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1049 / 2500
+297295 | 2025-10-27 08:32:32,110 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1059 / 2500
+297295 | 2025-10-27 08:32:48,524 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1069 / 2500
+297295 | 2025-10-27 08:33:09,985 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1079 / 2500
+297295 | 2025-10-27 08:33:27,461 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1089 / 2500
+297295 | 2025-10-27 08:33:46,465 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1099 / 2500
+297295 | 2025-10-27 08:33:49,667 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:33:50,935 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02536583120530027, 'precisions': [0.15958367661935402, 0.041574604801093, 0.013171270235115372, 0.004737531779542375], 'brevity_penalty': 1.0, 'length_ratio': 3.137047700058889, 'translation_length': 95887, 'reference_length': 30566} | METEOR: {'meteor': np.float64(0.3094015713290943)} | ROUGE: {'rouge1': np.float64(0.3031931390346556), 'rouge2': np.float64(0.09816063898731045), 'rougeL': np.float64(0.2575727685278727), 'rougeLsum': np.float64(0.2580235437309142)}
+297295 | 2025-10-27 08:34:10,173 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1109 / 2500
+297295 | 2025-10-27 08:34:24,499 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1119 / 2500
+297295 | 2025-10-27 08:34:45,547 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1129 / 2500
+297295 | 2025-10-27 08:35:10,661 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1139 / 2500
+297295 | 2025-10-27 08:35:35,231 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1149 / 2500
+297295 | 2025-10-27 08:35:56,731 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1159 / 2500
+297295 | 2025-10-27 08:36:07,181 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1169 / 2500
+297295 | 2025-10-27 08:36:23,963 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1179 / 2500
+297295 | 2025-10-27 08:36:40,280 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1189 / 2500
+297295 | 2025-10-27 08:37:03,282 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1199 / 2500
+297295 | 2025-10-27 08:37:06,754 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:37:08,101 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02526344746224848, 'precisions': [0.15991150611986898, 0.04157272531221205, 0.013120645692372559, 0.004670109243524595], 'brevity_penalty': 1.0, 'length_ratio': 3.1305729619524483, 'translation_length': 104414, 'reference_length': 33353} | METEOR: {'meteor': np.float64(0.30932226093880355)} | ROUGE: {'rouge1': np.float64(0.30351919285187245), 'rouge2': np.float64(0.09776906047522094), 'rougeL': np.float64(0.25720483794817595), 'rougeLsum': np.float64(0.25762064399228435)}
+297295 | 2025-10-27 08:37:32,824 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1209 / 2500
+297295 | 2025-10-27 08:37:57,278 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1219 / 2500
+297295 | 2025-10-27 08:38:14,103 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1229 / 2500
+297295 | 2025-10-27 08:38:25,438 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1239 / 2500
+297295 | 2025-10-27 08:38:41,277 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1249 / 2500
+297295 | 2025-10-27 08:39:01,200 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1259 / 2500
+297295 | 2025-10-27 08:39:26,364 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1269 / 2500
+297295 | 2025-10-27 08:39:51,249 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1279 / 2500
+297295 | 2025-10-27 08:40:19,386 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1289 / 2500
+297295 | 2025-10-27 08:40:36,462 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1299 / 2500
+297295 | 2025-10-27 08:40:40,221 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:40:41,643 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02519144862842417, 'precisions': [0.15871215119295745, 0.041373786101935935, 0.013095687915288133, 0.00468326582254577], 'brevity_penalty': 1.0, 'length_ratio': 3.1533277870216305, 'translation_length': 113709, 'reference_length': 36060} | METEOR: {'meteor': np.float64(0.3091030510759025)} | ROUGE: {'rouge1': np.float64(0.3026775523565702), 'rouge2': np.float64(0.09768061090898016), 'rougeL': np.float64(0.25688850240880656), 'rougeLsum': np.float64(0.2572447532999861)}
+297295 | 2025-10-27 08:40:55,699 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1309 / 2500
+297295 | 2025-10-27 08:41:14,870 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1319 / 2500
+297295 | 2025-10-27 08:41:40,123 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1329 / 2500
+297295 | 2025-10-27 08:42:03,582 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1339 / 2500
+297295 | 2025-10-27 08:42:29,713 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1349 / 2500
+297295 | 2025-10-27 08:42:44,701 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1359 / 2500
+297295 | 2025-10-27 08:43:03,276 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1369 / 2500
+297295 | 2025-10-27 08:43:19,948 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1379 / 2500
+297295 | 2025-10-27 08:43:36,577 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1389 / 2500
+297295 | 2025-10-27 08:43:58,112 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1399 / 2500
+297295 | 2025-10-27 08:44:02,184 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:44:03,688 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025210224828062927, 'precisions': [0.15881454622665392, 0.04148732563873265, 0.013093597829714764, 0.004682115895520425], 'brevity_penalty': 1.0, 'length_ratio': 3.1535153232037083, 'translation_length': 122451, 'reference_length': 38830} | METEOR: {'meteor': np.float64(0.30845914959997256)} | ROUGE: {'rouge1': np.float64(0.30245033421957407), 'rouge2': np.float64(0.09781644696376947), 'rougeL': np.float64(0.2569795443491601), 'rougeLsum': np.float64(0.25747205908192355)}
+297295 | 2025-10-27 08:44:19,895 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1409 / 2500
+297295 | 2025-10-27 08:44:37,878 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1419 / 2500
+297295 | 2025-10-27 08:44:51,910 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1429 / 2500
+297295 | 2025-10-27 08:45:12,744 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1439 / 2500
+297295 | 2025-10-27 08:45:29,578 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1449 / 2500
+297295 | 2025-10-27 08:45:49,484 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1459 / 2500
+297295 | 2025-10-27 08:46:12,193 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1469 / 2500
+297295 | 2025-10-27 08:46:33,916 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1479 / 2500
+297295 | 2025-10-27 08:46:53,618 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1489 / 2500
+297295 | 2025-10-27 08:47:12,673 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1499 / 2500
+297295 | 2025-10-27 08:47:17,029 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:47:18,628 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02548082193650452, 'precisions': [0.15899964883887813, 0.0416816413269372, 0.013264636702561722, 0.004795317802514878], 'brevity_penalty': 1.0, 'length_ratio': 3.149272749128501, 'translation_length': 130994, 'reference_length': 41595} | METEOR: {'meteor': np.float64(0.30841627910158015)} | ROUGE: {'rouge1': np.float64(0.3024949802577356), 'rouge2': np.float64(0.09820037847716151), 'rougeL': np.float64(0.2569399425152564), 'rougeLsum': np.float64(0.25730454264350167)}
+297295 | 2025-10-27 08:47:31,782 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1509 / 2500
+297295 | 2025-10-27 08:47:47,844 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1519 / 2500
+297295 | 2025-10-27 08:48:08,888 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1529 / 2500
+297295 | 2025-10-27 08:48:31,029 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1539 / 2500
+297295 | 2025-10-27 08:48:55,901 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1549 / 2500
+297295 | 2025-10-27 08:49:12,870 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1559 / 2500
+297295 | 2025-10-27 08:49:28,772 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1569 / 2500
+297295 | 2025-10-27 08:49:40,422 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1579 / 2500
+297295 | 2025-10-27 08:49:54,461 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1589 / 2500
+297295 | 2025-10-27 08:50:22,658 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1599 / 2500
+297295 | 2025-10-27 08:50:27,237 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:50:28,903 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025645282350941576, 'precisions': [0.15989140427487933, 0.04215184662432369, 0.013332630691399663, 0.004813626265119724], 'brevity_penalty': 1.0, 'length_ratio': 3.1375518298179195, 'translation_length': 139232, 'reference_length': 44376} | METEOR: {'meteor': np.float64(0.3093458815386179)} | ROUGE: {'rouge1': np.float64(0.30363585227759693), 'rouge2': np.float64(0.09904120070174077), 'rougeL': np.float64(0.25805213647021963), 'rougeLsum': np.float64(0.2584318344334221)}
+297295 | 2025-10-27 08:50:47,559 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1609 / 2500
+297295 | 2025-10-27 08:51:11,677 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1619 / 2500
+297295 | 2025-10-27 08:51:37,573 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1629 / 2500
+297295 | 2025-10-27 08:51:51,704 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1639 / 2500
+297295 | 2025-10-27 08:52:05,717 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1649 / 2500
+297295 | 2025-10-27 08:52:28,707 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1659 / 2500
+297295 | 2025-10-27 08:52:52,254 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1669 / 2500
+297295 | 2025-10-27 08:53:09,760 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1679 / 2500
+297295 | 2025-10-27 08:53:32,565 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1689 / 2500
+297295 | 2025-10-27 08:53:49,900 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1699 / 2500
+297295 | 2025-10-27 08:53:55,239 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:53:56,974 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02570512277078244, 'precisions': [0.15948689528392426, 0.04204424399219712, 0.01336762018106856, 0.0048707190662156475], 'brevity_penalty': 1.0, 'length_ratio': 3.141510435465721, 'translation_length': 147962, 'reference_length': 47099} | METEOR: {'meteor': np.float64(0.309047086154227)} | ROUGE: {'rouge1': np.float64(0.3030659781027252), 'rouge2': np.float64(0.09884350726725671), 'rougeL': np.float64(0.25803636033054833), 'rougeLsum': np.float64(0.25837236014407594)}
+297295 | 2025-10-27 08:54:17,352 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1709 / 2500
+297295 | 2025-10-27 08:54:34,802 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1719 / 2500
+297295 | 2025-10-27 08:54:58,656 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1729 / 2500
+297295 | 2025-10-27 08:55:19,123 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1739 / 2500
+297295 | 2025-10-27 08:55:47,303 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1749 / 2500
+297295 | 2025-10-27 08:56:04,772 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1759 / 2500
+297295 | 2025-10-27 08:56:18,932 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1769 / 2500
+297295 | 2025-10-27 08:56:36,762 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1779 / 2500
+297295 | 2025-10-27 08:56:56,702 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1789 / 2500
+297295 | 2025-10-27 08:57:22,125 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1799 / 2500
+297295 | 2025-10-27 08:57:27,498 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 08:57:29,359 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025966022969885056, 'precisions': [0.1591940507214136, 0.04200871658101867, 0.013514953706787451, 0.005029686753565823], 'brevity_penalty': 1.0, 'length_ratio': 3.1531585698252367, 'translation_length': 157330, 'reference_length': 49896} | METEOR: {'meteor': np.float64(0.309513480521699)} | ROUGE: {'rouge1': np.float64(0.30301069563385497), 'rouge2': np.float64(0.09902647580996887), 'rougeL': np.float64(0.257895055099475), 'rougeLsum': np.float64(0.2582103745073404)}
+297295 | 2025-10-27 08:57:48,611 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1809 / 2500
+297295 | 2025-10-27 08:58:11,695 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1819 / 2500
+297295 | 2025-10-27 08:58:25,228 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1829 / 2500
+297295 | 2025-10-27 08:58:48,820 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1839 / 2500
+297295 | 2025-10-27 08:59:10,752 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1849 / 2500
+297295 | 2025-10-27 08:59:28,627 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1859 / 2500
+297295 | 2025-10-27 08:59:53,284 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1869 / 2500
+297295 | 2025-10-27 09:00:15,252 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1879 / 2500
+297295 | 2025-10-27 09:00:31,410 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1889 / 2500
+297295 | 2025-10-27 09:00:52,191 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1899 / 2500
+297295 | 2025-10-27 09:00:57,666 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 09:00:59,596 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02568175216386479, 'precisions': [0.15870185235221712, 0.04172171188054932, 0.01330648966623675, 0.0049373167037287695], 'brevity_penalty': 1.0, 'length_ratio': 3.1656529176962556, 'translation_length': 166545, 'reference_length': 52610} | METEOR: {'meteor': np.float64(0.30948441223595385)} | ROUGE: {'rouge1': np.float64(0.3028347162027506), 'rouge2': np.float64(0.09841573468422438), 'rougeL': np.float64(0.2571460812954871), 'rougeLsum': np.float64(0.2573917251332166)}
+297295 | 2025-10-27 09:01:20,258 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1909 / 2500
+297295 | 2025-10-27 09:01:43,352 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1919 / 2500
+297295 | 2025-10-27 09:02:03,467 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1929 / 2500
+297295 | 2025-10-27 09:02:24,190 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1939 / 2500
+297295 | 2025-10-27 09:02:39,839 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1949 / 2500
+297295 | 2025-10-27 09:02:54,579 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1959 / 2500
+297295 | 2025-10-27 09:03:19,301 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1969 / 2500
+297295 | 2025-10-27 09:03:38,545 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1979 / 2500
+297295 | 2025-10-27 09:03:54,285 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1989 / 2500
+297295 | 2025-10-27 09:04:11,814 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 1999 / 2500
+297295 | 2025-10-27 09:04:17,606 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 09:04:19,631 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025887063909831542, 'precisions': [0.1589856884337198, 0.041893289245383325, 0.013417238429650721, 0.0050253412022822404], 'brevity_penalty': 1.0, 'length_ratio': 3.1604272286069968, 'translation_length': 175173, 'reference_length': 55427} | METEOR: {'meteor': np.float64(0.30977028270620044)} | ROUGE: {'rouge1': np.float64(0.30328582843541907), 'rouge2': np.float64(0.09883560268700686), 'rougeL': np.float64(0.2579381441065757), 'rougeLsum': np.float64(0.2581418592558936)}
+297295 | 2025-10-27 09:04:40,233 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2009 / 2500
+297295 | 2025-10-27 09:05:01,944 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2019 / 2500
+297295 | 2025-10-27 09:05:26,822 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2029 / 2500
+297295 | 2025-10-27 09:05:47,100 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2039 / 2500
+297295 | 2025-10-27 09:06:21,864 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2049 / 2500
+297295 | 2025-10-27 09:06:35,421 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2059 / 2500
+297295 | 2025-10-27 09:06:53,205 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2069 / 2500
+297295 | 2025-10-27 09:07:10,487 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2079 / 2500
+297295 | 2025-10-27 09:07:34,833 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2089 / 2500
+297295 | 2025-10-27 09:07:59,251 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2099 / 2500
+297295 | 2025-10-27 09:08:05,296 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 09:08:07,708 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025692254158628018, 'precisions': [0.15825387720646328, 0.041628367977496986, 0.013305139514053448, 0.004971021730798267], 'brevity_penalty': 1.0, 'length_ratio': 3.177734979537091, 'translation_length': 184798, 'reference_length': 58154} | METEOR: {'meteor': np.float64(0.30872376222761694)} | ROUGE: {'rouge1': np.float64(0.30195128284048145), 'rouge2': np.float64(0.09837778679135104), 'rougeL': np.float64(0.2568135244076909), 'rougeLsum': np.float64(0.2571722589469683)}
+297295 | 2025-10-27 09:08:31,315 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2109 / 2500
+297295 | 2025-10-27 09:08:55,137 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2119 / 2500
+297295 | 2025-10-27 09:09:10,072 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2129 / 2500
+297295 | 2025-10-27 09:09:26,994 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2139 / 2500
+297295 | 2025-10-27 09:09:43,201 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2149 / 2500
+297295 | 2025-10-27 09:10:10,026 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2159 / 2500
+297295 | 2025-10-27 09:10:34,885 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2169 / 2500
+297295 | 2025-10-27 09:10:53,031 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2179 / 2500
+297295 | 2025-10-27 09:11:06,789 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2189 / 2500
+297295 | 2025-10-27 09:11:26,966 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2199 / 2500
+297295 | 2025-10-27 09:11:33,349 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 09:11:35,810 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025744382370954475, 'precisions': [0.15841712047781922, 0.04168208685354171, 0.013315579227696404, 0.004995952225167179], 'brevity_penalty': 1.0, 'length_ratio': 3.174342321065407, 'translation_length': 193546, 'reference_length': 60972} | METEOR: {'meteor': np.float64(0.30874995877111927)} | ROUGE: {'rouge1': np.float64(0.3022102905826303), 'rouge2': np.float64(0.09869817326072328), 'rougeL': np.float64(0.2570080148179752), 'rougeLsum': np.float64(0.2573833239552869)}
+297295 | 2025-10-27 09:12:00,056 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2209 / 2500
+297295 | 2025-10-27 09:12:19,287 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2219 / 2500
+297295 | 2025-10-27 09:12:42,643 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2229 / 2500
+297295 | 2025-10-27 09:12:59,109 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2239 / 2500
+297295 | 2025-10-27 09:13:12,628 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2249 / 2500
+297295 | 2025-10-27 09:13:34,541 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2259 / 2500
+297295 | 2025-10-27 09:14:01,146 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2269 / 2500
+297295 | 2025-10-27 09:14:22,154 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2279 / 2500
+297295 | 2025-10-27 09:14:47,133 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2289 / 2500
+297295 | 2025-10-27 09:14:57,017 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2299 / 2500
+297295 | 2025-10-27 09:15:03,681 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 09:15:06,226 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025725343027303685, 'precisions': [0.15848377231922658, 0.04173311799737559, 0.013309910096104164, 0.004975124378109453], 'brevity_penalty': 1.0, 'length_ratio': 3.1781414597441686, 'translation_length': 202740, 'reference_length': 63792} | METEOR: {'meteor': np.float64(0.30901381981879117)} | ROUGE: {'rouge1': np.float64(0.3024272483450895), 'rouge2': np.float64(0.09870530928216054), 'rougeL': np.float64(0.2567788723296748), 'rougeLsum': np.float64(0.2571839813785647)}
+297295 | 2025-10-27 09:15:20,015 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2309 / 2500
+297295 | 2025-10-27 09:15:37,210 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2319 / 2500
+297295 | 2025-10-27 09:15:54,588 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2329 / 2500
+297295 | 2025-10-27 09:16:18,587 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2339 / 2500
+297295 | 2025-10-27 09:16:40,104 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2349 / 2500
+297295 | 2025-10-27 09:16:56,054 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2359 / 2500
+297295 | 2025-10-27 09:17:18,137 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2369 / 2500
+297295 | 2025-10-27 09:17:38,403 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2379 / 2500
+297295 | 2025-10-27 09:18:04,195 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2389 / 2500
+297295 | 2025-10-27 09:18:29,149 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2399 / 2500
+297295 | 2025-10-27 09:18:36,130 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 09:18:38,752 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.025584384360637556, 'precisions': [0.15819998866491602, 0.04151605358281948, 0.013189400985494627, 0.004945979364725437], 'brevity_penalty': 1.0, 'length_ratio': 3.182886864495956, 'translation_length': 211732, 'reference_length': 66522} | METEOR: {'meteor': np.float64(0.3088184197005475)} | ROUGE: {'rouge1': np.float64(0.302039169548745), 'rouge2': np.float64(0.09811792154782414), 'rougeL': np.float64(0.25647505937314474), 'rougeLsum': np.float64(0.256890015622554)}
+297295 | 2025-10-27 09:19:06,537 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2409 / 2500
+297295 | 2025-10-27 09:19:28,854 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2419 / 2500
+297295 | 2025-10-27 09:19:44,703 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2429 / 2500
+297295 | 2025-10-27 09:20:06,515 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2439 / 2500
+297295 | 2025-10-27 09:20:22,945 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2449 / 2500
+297295 | 2025-10-27 09:20:48,182 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2459 / 2500
+297295 | 2025-10-27 09:21:07,222 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2469 / 2500
+297295 | 2025-10-27 09:21:27,539 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2479 / 2500
+297295 | 2025-10-27 09:21:39,926 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2489 / 2500
+297295 | 2025-10-27 09:21:57,532 | 🔵 info    | run_eval            |                                 func/eval.py:67   | Finish 2499 / 2500
+297295 | 2025-10-27 09:22:04,875 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 09:22:07,581 | 🔵 info    | run_eval            |                                 func/eval.py:80   | BLEU: {'bleu': 0.02551474416110195, 'precisions': [0.15832291496802015, 0.04151294933353108, 0.013123683361484884, 0.004913395929317082], 'brevity_penalty': 1.0, 'length_ratio': 3.1824131468934698, 'translation_length': 220764, 'reference_length': 69370} | METEOR: {'meteor': np.float64(0.3088137286892889)} | ROUGE: {'rouge1': np.float64(0.30203659246361964), 'rouge2': np.float64(0.09803763621263512), 'rougeL': np.float64(0.25640313590533215), 'rougeLsum': np.float64(0.25685148389862955)}
+297295 | 2025-10-27 09:22:07,583 | 🔵 info    | run_eval            |                                 func/eval.py:84   | final evaluation
+297295 | 2025-10-27 09:22:15,002 | 🔵 info    | __init__            |              lib/rouge_score/rouge_scorer.py:83   | Using default tokenizer.
+297295 | 2025-10-27 09:22:17,699 | 🔵 info    | run_eval            |                                 func/eval.py:88   | BLEU: {'bleu': 0.02551474416110195, 'precisions': [0.15832291496802015, 0.04151294933353108, 0.013123683361484884, 0.004913395929317082], 'brevity_penalty': 1.0, 'length_ratio': 3.1824131468934698, 'translation_length': 220764, 'reference_length': 69370} | METEOR: {'meteor': np.float64(0.3088137286892889)} | ROUGE: {'rouge1': np.float64(0.30203659246361964), 'rouge2': np.float64(0.09803763621263512), 'rougeL': np.float64(0.25640313590533215), 'rougeLsum': np.float64(0.25685148389862955)}
+297295 | 2025-10-27 09:22:17,700 | 🔵 info    | log_wrap            |                                        logab:0    | Execution time 1 hour 51 minutes 16.8233 seconds
+-------+-------------------------+------------+---------------------+---------------------------------------------------+-----------------------------------------

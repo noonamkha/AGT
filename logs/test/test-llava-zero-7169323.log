@@ -1,0 +1,208 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+1445918 | 2026-02-05 11:43:50 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | is_diff: False
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | model_id: llava-hf/llava-1.5-7b-hf
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | pretrained_enc:
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | model_name:
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | diff_scale: 1
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | llm_scale: 1
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | training_mode: ema
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | feature_mode: full
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | finetune_mode: lora
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | target_layers: ('enc',)
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | is_avg: False
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | norm: True
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | loss_fn: mse
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | dataset: coco-karpathy
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | encoder_range: (0, 24)
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | enc_layer: 24
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | input_layer: -1
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | is_stop: False
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | is_test: False
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | devices: [0]
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | epochs: epoch_0
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | batch_size: 32
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | effective_batch_size: 32
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | learning_rate: 0.0002
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | weight_decay: 0.01
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | lora_rank: 64
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | lora_alpha: 128
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | lora_dropout: 0.05
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | accumulated_steps: 1
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:90 | __post_init__ | model: None
+1445918 | 2026-02-05 11:43:50 | INFO     | func/nam.py:91 | __post_init__ | ------------------------------------------
+* Trackio project initialized: vlm-diff
+* Trackio metrics logged to: /hpcfs/users/a1956473/.cache/huggingface/trackio
+* View dashboard by running in your terminal:
+[1m[38;5;208mtrackio show --project "vlm-diff"[0m
+* or by running in Python: trackio.show(project="vlm-diff")
+* GPU detected, enabling automatic GPU metrics logging
+* Created new run: train-
+[rank: 0] Seed set to 42
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:05<00:11,  5.64s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:10<00:04,  4.96s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.51s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:11<00:00,  3.97s/it]
+Using the latest cached version of the dataset since namkha1032/coco-karpathy couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-karpathy couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-karpathy/default/0.0.0/ee0c319bcd42f26db9c200c8e65e08d70f281c6d (last modified on Wed Jan 21 17:07:07 2026).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-karpathy/default/0.0.0/ee0c319bcd42f26db9c200c8e65e08d70f281c6d (last modified on Wed Jan 21 17:07:07 2026).
+1445918 | 2026-02-05 11:44:15 | INFO     | func/nam.py:751 | test_image_cap | 6.4148 0/157: A man wearing a red shirt is sitting on a motorcycle.
+1445918 | 2026-02-05 11:44:18 | INFO     | func/nam.py:751 | test_image_cap | 2.5607 1/157: A large clock tower with a sign that says Pennsylvania.
+1445918 | 2026-02-05 11:44:21 | INFO     | func/nam.py:751 | test_image_cap | 2.6222 2/157: A woman is petting a horse.
+1445918 | 2026-02-05 11:44:23 | INFO     | func/nam.py:751 | test_image_cap | 2.5624 3/157: A boy is laying on a bed with a red pillow.
+1445918 | 2026-02-05 11:44:26 | INFO     | func/nam.py:751 | test_image_cap | 2.3857 4/157: A yellow building with a clock tower.
+1445918 | 2026-02-05 11:44:28 | INFO     | func/nam.py:751 | test_image_cap | 2.6251 5/157: A giraffe with a white spot on its head.
+1445918 | 2026-02-05 11:44:31 | INFO     | func/nam.py:751 | test_image_cap | 2.8043 6/157: A man and a woman are standing together.
+1445918 | 2026-02-05 11:44:34 | INFO     | func/nam.py:751 | test_image_cap | 2.7368 7/157: A group of people on skis in the snow.
+1445918 | 2026-02-05 11:44:37 | INFO     | func/nam.py:751 | test_image_cap | 2.9243 8/157: A person holding a black cell phone.
+1445918 | 2026-02-05 11:44:39 | INFO     | func/nam.py:751 | test_image_cap | 2.4379 9/157: A yellow traffic light is shown in the foreground with a car driving by.
+1445918 | 2026-02-05 11:44:42 | INFO     | func/nam.py:751 | test_image_cap | 2.6246 10/157: A polar bear is standing on a frozen lake and looking at its reflection.
+1445918 | 2026-02-05 11:44:44 | INFO     | func/nam.py:751 | test_image_cap | 2.6852 11/157: A soccer player in a black and yellow jersey is about to kick a soccer ball.
+1445918 | 2026-02-05 11:44:47 | INFO     | func/nam.py:751 | test_image_cap | 2.5076 12/157: A man wearing glasses is talking on a cell phone.
+1445918 | 2026-02-05 11:44:50 | INFO     | func/nam.py:751 | test_image_cap | 3.0434 13/157: A bathroom with a mirror and four sinks.
+1445918 | 2026-02-05 11:44:53 | INFO     | func/nam.py:751 | test_image_cap | 3.2809 14/157: A blue umbrella with a picture of a giraffe on it.
+1445918 | 2026-02-05 11:44:56 | INFO     | func/nam.py:751 | test_image_cap | 2.5640 15/157: A man with a blue shirt and no shirt is laying on a bed.
+1445918 | 2026-02-05 11:44:58 | INFO     | func/nam.py:751 | test_image_cap | 2.5634 16/157: A teddy bear is sitting on top of a book.
+1445918 | 2026-02-05 11:45:01 | INFO     | func/nam.py:751 | test_image_cap | 2.5075 17/157: A giraffe with a bird on its back.
+1445918 | 2026-02-05 11:45:04 | INFO     | func/nam.py:751 | test_image_cap | 2.6300 18/157: A group of people riding on an elephant.
+1445918 | 2026-02-05 11:45:06 | INFO     | func/nam.py:751 | test_image_cap | 2.5666 19/157: A plate of doughnuts with sprinkles.
+1445918 | 2026-02-05 11:45:09 | INFO     | func/nam.py:751 | test_image_cap | 2.8062 20/157: A pair of scissors with the words "your bosses are now dicks" written on them.
+1445918 | 2026-02-05 11:45:12 | INFO     | func/nam.py:751 | test_image_cap | 2.5631 21/157: A man is standing next to a bus.
+1445918 | 2026-02-05 11:45:14 | INFO     | func/nam.py:751 | test_image_cap | 2.7441 22/157: A man holding a colorful umbrella.
+1445918 | 2026-02-05 11:45:17 | INFO     | func/nam.py:751 | test_image_cap | 2.3823 23/157: Four people standing on a snowy hill with snowboards.
+1445918 | 2026-02-05 11:45:19 | INFO     | func/nam.py:751 | test_image_cap | 2.8054 24/157: A person holding a cell phone with a picture of a UFO on it.
+1445918 | 2026-02-05 11:45:22 | INFO     | func/nam.py:751 | test_image_cap | 2.6858 25/157: A man rides on the back of an elephant.
+1445918 | 2026-02-05 11:45:25 | INFO     | func/nam.py:751 | test_image_cap | 2.3890 26/157: Two men playing frisbee in a field.
+1445918 | 2026-02-05 11:45:27 | INFO     | func/nam.py:751 | test_image_cap | 2.4468 27/157: A man is cutting a pizza with a fork and knife.
+1445918 | 2026-02-05 11:45:30 | INFO     | func/nam.py:751 | test_image_cap | 2.5079 28/157: A pair of blue scissors with a coin on top of them.
+1445918 | 2026-02-05 11:45:32 | INFO     | func/nam.py:751 | test_image_cap | 2.6780 29/157: A girl with a ponytail and a brown headband is standing in front of a school bus.
+1445918 | 2026-02-05 11:45:35 | INFO     | func/nam.py:751 | test_image_cap | 2.6878 30/157: A plate with a fork and a piece of cake on it.
+1445918 | 2026-02-05 11:45:38 | INFO     | func/nam.py:751 | test_image_cap | 2.6874 31/157: A collection of drinks and a blender on a counter.
+1445918 | 2026-02-05 11:45:40 | INFO     | func/nam.py:751 | test_image_cap | 2.5680 32/157: A traffic light with a bicycle symbol on it.
+1445918 | 2026-02-05 11:45:43 | INFO     | func/nam.py:751 | test_image_cap | 2.5087 33/157: A herd of cattle grazing in a field.
+1445918 | 2026-02-05 11:45:45 | INFO     | func/nam.py:751 | test_image_cap | 2.5206 34/157: A woman in a red jacket is standing on a snowy hill.
+1445918 | 2026-02-05 11:45:48 | INFO     | func/nam.py:751 | test_image_cap | 2.9854 35/157: A cell phone with a picture of food on the screen.
+1445918 | 2026-02-05 11:45:51 | INFO     | func/nam.py:751 | test_image_cap | 2.7367 36/157: Three sheep grazing on a grassy field.
+1445918 | 2026-02-05 11:45:53 | INFO     | func/nam.py:751 | test_image_cap | 2.4508 37/157: A man holding a yellow umbrella.
+1445918 | 2026-02-05 11:45:56 | INFO     | func/nam.py:751 | test_image_cap | 2.5062 38/157: A woman holding a doughnut.
+1445918 | 2026-02-05 11:45:59 | INFO     | func/nam.py:751 | test_image_cap | 2.8674 39/157: A red fire hydrant is on the sidewalk.
+1445918 | 2026-02-05 11:46:02 | INFO     | func/nam.py:751 | test_image_cap | 2.8091 40/157: A large bull with a white horn is standing next to a smaller bull.
+1445918 | 2026-02-05 11:46:04 | INFO     | func/nam.py:751 | test_image_cap | 2.8657 41/157: A display of donuts with a sign that says "6 for $5".
+1445918 | 2026-02-05 11:46:07 | INFO     | func/nam.py:751 | test_image_cap | 2.6272 42/157: A stainless steel refrigerator with a digital clock on top.
+1445918 | 2026-02-05 11:46:10 | INFO     | func/nam.py:751 | test_image_cap | 3.1602 43/157: A man is sitting on a bench with a piece of paper in his hand.
+1445918 | 2026-02-05 11:46:13 | INFO     | func/nam.py:751 | test_image_cap | 2.5654 44/157: A dog is laying on a brown couch with a teddy bear.
+1445918 | 2026-02-05 11:46:15 | INFO     | func/nam.py:751 | test_image_cap | 2.5123 45/157: A person is eating a hot dog with sauce on it.
+1445918 | 2026-02-05 11:46:18 | INFO     | func/nam.py:751 | test_image_cap | 2.5698 46/157: A person is holding a tray with food on it.
+1445918 | 2026-02-05 11:46:20 | INFO     | func/nam.py:751 | test_image_cap | 2.5718 47/157: A handwritten note on a picture of a train wreck.
+1445918 | 2026-02-05 11:46:23 | INFO     | func/nam.py:751 | test_image_cap | 2.6868 48/157: A black bear walking on a dirt path.
+1445918 | 2026-02-05 11:46:26 | INFO     | func/nam.py:751 | test_image_cap | 2.6924 49/157: A chocolate cake with chocolate frosting and chocolate sprinkles.
+1445918 | 2026-02-05 11:46:29 | INFO     | func/nam.py:751 | test_image_cap | 3.2235 50/157: A knife is hanging on a cabinet door.
+1445918 | 2026-02-05 11:46:31 | INFO     | func/nam.py:751 | test_image_cap | 2.3896 51/157: A truck is carrying a load of cars.
+1445918 | 2026-02-05 11:46:34 | INFO     | func/nam.py:751 | test_image_cap | 2.5704 52/157: A baseball player is pitching a ball.
+1445918 | 2026-02-05 11:46:37 | INFO     | func/nam.py:751 | test_image_cap | 2.6903 53/157: A man holding a tennis racket and ball.
+1445918 | 2026-02-05 11:46:39 | INFO     | func/nam.py:751 | test_image_cap | 2.6886 54/157: A clock tower is visible in the background.
+1445918 | 2026-02-05 11:46:42 | INFO     | func/nam.py:751 | test_image_cap | 2.5088 55/157: A red stop sign with white letters.
+1445918 | 2026-02-05 11:46:45 | INFO     | func/nam.py:751 | test_image_cap | 2.6851 56/157: A baseball player wearing a blue hat and a blue shirt is pitching a ball.
+1445918 | 2026-02-05 11:46:47 | INFO     | func/nam.py:751 | test_image_cap | 2.6285 57/157: A man wearing glasses is smiling and holding a spoon.
+1445918 | 2026-02-05 11:46:50 | INFO     | func/nam.py:751 | test_image_cap | 2.6254 58/157: A clock with the hands at 12 and 3.
+1445918 | 2026-02-05 11:46:53 | INFO     | func/nam.py:751 | test_image_cap | 2.6299 59/157: A British Airways plane is parked on the runway.
+1445918 | 2026-02-05 11:46:55 | INFO     | func/nam.py:751 | test_image_cap | 2.7496 60/157: A fence is in front of a row of boats.
+1445918 | 2026-02-05 11:46:58 | INFO     | func/nam.py:751 | test_image_cap | 2.4513 61/157: A man is doing a trick on a skateboard.
+1445918 | 2026-02-05 11:47:01 | INFO     | func/nam.py:751 | test_image_cap | 2.8084 62/157: A clock tower is in the background of a street with cars driving by.
+1445918 | 2026-02-05 11:47:03 | INFO     | func/nam.py:751 | test_image_cap | 2.5653 63/157: A small owl sitting on a branch.
+1445918 | 2026-02-05 11:47:06 | INFO     | func/nam.py:751 | test_image_cap | 2.7489 64/157: A stack of luggage with a tag on the top.
+1445918 | 2026-02-05 11:47:09 | INFO     | func/nam.py:751 | test_image_cap | 2.6269 65/157: Three people are in the water, one of them is holding a surfboard.
+1445918 | 2026-02-05 11:47:11 | INFO     | func/nam.py:751 | test_image_cap | 2.7489 66/157: A clock with a red border is on the wall.
+1445918 | 2026-02-05 11:47:14 | INFO     | func/nam.py:751 | test_image_cap | 2.6891 67/157: A man is riding a motorcycle and waving to another man.
+1445918 | 2026-02-05 11:47:17 | INFO     | func/nam.py:751 | test_image_cap | 2.6888 68/157: A pile of luggage and boxes on the floor.
+1445918 | 2026-02-05 11:47:19 | INFO     | func/nam.py:751 | test_image_cap | 2.5697 69/157: A man in a red shirt is playing tennis.
+1445918 | 2026-02-05 11:47:22 | INFO     | func/nam.py:751 | test_image_cap | 2.4444 70/157: A bathroom with a sink and a bathtub.
+1445918 | 2026-02-05 11:47:25 | INFO     | func/nam.py:751 | test_image_cap | 2.8673 71/157: A blue truck with a large blue trailer is driving down a road.
+1445918 | 2026-02-05 11:47:27 | INFO     | func/nam.py:751 | test_image_cap | 2.6932 72/157: A woman is holding a rope and standing next to a horse.
+1445918 | 2026-02-05 11:47:30 | INFO     | func/nam.py:751 | test_image_cap | 3.1661 73/157: Two people playing a video game.
+1445918 | 2026-02-05 11:47:33 | INFO     | func/nam.py:751 | test_image_cap | 2.6297 74/157: A blue motorcycle with a bag on the back.
+1445918 | 2026-02-05 11:47:35 | INFO     | func/nam.py:751 | test_image_cap | 2.3896 75/157: A woman standing on a beach with a pink hoodie on.
+1445918 | 2026-02-05 11:47:38 | INFO     | func/nam.py:751 | test_image_cap | 2.8075 76/157: A polar bear is sitting on a rock.
+1445918 | 2026-02-05 11:47:41 | INFO     | func/nam.py:751 | test_image_cap | 2.6233 77/157: A man is surfing on a wave.
+1445918 | 2026-02-05 11:47:44 | INFO     | func/nam.py:751 | test_image_cap | 2.6287 78/157: A group of people sitting around a table with drinks and food.
+1445918 | 2026-02-05 11:47:46 | INFO     | func/nam.py:751 | test_image_cap | 2.6294 79/157: A train with a man standing in the doorway.
+1445918 | 2026-02-05 11:47:49 | INFO     | func/nam.py:751 | test_image_cap | 2.6878 80/157: A baseball player is swinging a bat at a ball.
+1445918 | 2026-02-05 11:47:52 | INFO     | func/nam.py:751 | test_image_cap | 2.6304 81/157: A table with a remote control and a bottle of lotion on it.
+1445918 | 2026-02-05 11:47:54 | INFO     | func/nam.py:751 | test_image_cap | 2.5118 82/157: A sink with a faucet and a mirror above it.
+1445918 | 2026-02-05 11:47:57 | INFO     | func/nam.py:751 | test_image_cap | 2.8691 83/157: A cute little penguin standing on a wooden fence.
+1445918 | 2026-02-05 11:47:59 | INFO     | func/nam.py:751 | test_image_cap | 2.5629 84/157: A young boy is sitting on a counter and eating a piece of fruit.
+1445918 | 2026-02-05 11:48:02 | INFO     | func/nam.py:751 | test_image_cap | 2.5703 85/157: A man is petting a dog while another dog looks on.
+1445918 | 2026-02-05 11:48:05 | INFO     | func/nam.py:751 | test_image_cap | 2.8700 86/157: A woman is paddle boarding in a river.
+1445918 | 2026-02-05 11:48:07 | INFO     | func/nam.py:751 | test_image_cap | 2.5685 87/157: A black bird is perched on a parking meter.
+1445918 | 2026-02-05 11:48:10 | INFO     | func/nam.py:751 | test_image_cap | 2.7496 88/157: A man is helping a woman load luggage onto a truck.
+1445918 | 2026-02-05 11:48:13 | INFO     | func/nam.py:751 | test_image_cap | 2.5720 89/157: A pizza with olives and cheese.
+1445918 | 2026-02-05 11:48:15 | INFO     | func/nam.py:751 | test_image_cap | 2.5684 90/157: A baby is laying on a rug next to a bicycle.
+1445918 | 2026-02-05 11:48:18 | INFO     | func/nam.py:751 | test_image_cap | 2.5660 91/157: A blurry photo of a parking meter.
+1445918 | 2026-02-05 11:48:21 | INFO     | func/nam.py:751 | test_image_cap | 2.6296 92/157: A mountain covered in snow.
+1445918 | 2026-02-05 11:48:23 | INFO     | func/nam.py:751 | test_image_cap | 2.5712 93/157: A man and a woman are sitting on a couch.
+1445918 | 2026-02-05 11:48:26 | INFO     | func/nam.py:751 | test_image_cap | 2.8083 94/157: A cat is sitting on top of a bookshelf.
+1445918 | 2026-02-05 11:48:28 | INFO     | func/nam.py:751 | test_image_cap | 2.3919 95/157: A cow standing in a muddy area.
+1445918 | 2026-02-05 11:48:31 | INFO     | func/nam.py:751 | test_image_cap | 2.6446 96/157: A bunch of bananas with a sticker on them.
+1445918 | 2026-02-05 11:48:34 | INFO     | func/nam.py:751 | test_image_cap | 2.8089 97/157: A man is surfing in the ocean.
+1445918 | 2026-02-05 11:48:36 | INFO     | func/nam.py:751 | test_image_cap | 2.6261 98/157: A clock with a face and hands, and a picture of a man and a woman on it.
+1445918 | 2026-02-05 11:48:39 | INFO     | func/nam.py:751 | test_image_cap | 2.4504 99/157: A man in a blue shirt is pointing at a bus.
+1445918 | 2026-02-05 11:48:42 | INFO     | func/nam.py:751 | test_image_cap | 2.8089 100/157: A black cat sitting under a blue umbrella.
+1445918 | 2026-02-05 11:48:44 | INFO     | func/nam.py:751 | test_image_cap | 2.5111 101/157: A bedroom with a bed and a fan.
+1445918 | 2026-02-05 11:48:47 | INFO     | func/nam.py:751 | test_image_cap | 2.5121 102/157: A toy brush is holding a toy toothbrush.
+1445918 | 2026-02-05 11:48:50 | INFO     | func/nam.py:751 | test_image_cap | 2.8084 103/157: A man is smiling at the camera while sitting at a table with a plate of food in front of him.
+1445918 | 2026-02-05 11:48:52 | INFO     | func/nam.py:751 | test_image_cap | 2.8094 104/157: A cat is rubbing its face on a metal container.
+1445918 | 2026-02-05 11:48:55 | INFO     | func/nam.py:751 | test_image_cap | 2.6873 105/157: A woman in a red bikini top is playing with a frisbee.
+1445918 | 2026-02-05 11:48:58 | INFO     | func/nam.py:751 | test_image_cap | 2.5076 106/157: A man is riding a wave on a surfboard.
+1445918 | 2026-02-05 11:49:00 | INFO     | func/nam.py:751 | test_image_cap | 2.7501 107/157: A young boy is holding a teddy bear.
+1445918 | 2026-02-05 11:49:03 | INFO     | func/nam.py:751 | test_image_cap | 2.6337 108/157: A yellow fire hydrant with a sign that says "we paint".
+1445918 | 2026-02-05 11:49:06 | INFO     | func/nam.py:751 | test_image_cap | 2.8681 109/157: A group of zebras running in a dirt field.
+1445918 | 2026-02-05 11:49:09 | INFO     | func/nam.py:751 | test_image_cap | 2.6902 110/157: A table with a pizza on a pan and a salad on a plate.
+1445918 | 2026-02-05 11:49:12 | INFO     | func/nam.py:751 | test_image_cap | 3.1019 111/157: A woman with a tattoo on her back is standing in a kitchen.
+1445918 | 2026-02-05 11:49:14 | INFO     | func/nam.py:751 | test_image_cap | 2.7519 112/157: A red and white sign that says Place Carrier.
+1445918 | 2026-02-05 11:49:17 | INFO     | func/nam.py:751 | test_image_cap | 2.7475 113/157: Three elephants are standing in a dirt area.
+1445918 | 2026-02-05 11:49:20 | INFO     | func/nam.py:751 | test_image_cap | 2.8101 114/157: A young boy is holding a doughnut in his hand.
+1445918 | 2026-02-05 11:49:22 | INFO     | func/nam.py:751 | test_image_cap | 2.4612 115/157: A bunch of tulips in a vase.
+1445918 | 2026-02-05 11:49:25 | INFO     | func/nam.py:751 | test_image_cap | 2.5714 116/157: Two sheep standing on a hill.
+1445918 | 2026-02-05 11:49:27 | INFO     | func/nam.py:751 | test_image_cap | 2.4508 117/157: A yellow truck with a yellow hood and a yellow roof.
+1445918 | 2026-02-05 11:49:30 | INFO     | func/nam.py:751 | test_image_cap | 2.7413 118/157: A woman holding a baby and eating a donut.
+1445918 | 2026-02-05 11:49:33 | INFO     | func/nam.py:751 | test_image_cap | 2.6502 119/157: A plate of food with a tomato, egg, and toast.
+1445918 | 2026-02-05 11:49:35 | INFO     | func/nam.py:751 | test_image_cap | 2.5715 120/157: A bench is in the middle of a field.
+1445918 | 2026-02-05 11:49:38 | INFO     | func/nam.py:751 | test_image_cap | 2.5116 121/157: A woman is holding a bunch of puppies.
+1445918 | 2026-02-05 11:49:41 | INFO     | func/nam.py:751 | test_image_cap | 2.6912 122/157: A desk with a lamp and a book on it.
+1445918 | 2026-02-05 11:49:43 | INFO     | func/nam.py:751 | test_image_cap | 2.6306 123/157: A collage of people holding electronic devices.
+1445918 | 2026-02-05 11:49:46 | INFO     | func/nam.py:751 | test_image_cap | 2.3929 124/157: A dog is sitting on a toilet.
+1445918 | 2026-02-05 11:49:49 | INFO     | func/nam.py:751 | test_image_cap | 2.8620 125/157: A cow with a yellow tag in its ear.
+1445918 | 2026-02-05 11:49:51 | INFO     | func/nam.py:751 | test_image_cap | 2.5712 126/157: A man is skateboarding in the street.
+1445918 | 2026-02-05 11:49:54 | INFO     | func/nam.py:751 | test_image_cap | 2.6314 127/157: A baseball player is swinging a bat at a ball.
+1445918 | 2026-02-05 11:49:56 | INFO     | func/nam.py:751 | test_image_cap | 2.5702 128/157: A white toilet is placed in front of a pink door.
+1445918 | 2026-02-05 11:49:59 | INFO     | func/nam.py:751 | test_image_cap | 2.6922 129/157: A dog is on a leash and is standing next to a backpack.
+1445918 | 2026-02-05 11:50:02 | INFO     | func/nam.py:751 | test_image_cap | 2.6907 130/157: A bagel with black seeds on top.
+1445918 | 2026-02-05 11:50:04 | INFO     | func/nam.py:751 | test_image_cap | 2.6906 131/157: A laptop and a computer monitor on a desk.
+1445918 | 2026-02-05 11:50:07 | INFO     | func/nam.py:751 | test_image_cap | 2.9799 132/157: A group of people are standing around a row of police motorcycles.
+1445918 | 2026-02-05 11:50:10 | INFO     | func/nam.py:751 | test_image_cap | 2.5723 133/157: An elephant is walking across a river.
+1445918 | 2026-02-05 11:50:13 | INFO     | func/nam.py:751 | test_image_cap | 3.0497 134/157: Two laptops are sitting on a desk.
+1445918 | 2026-02-05 11:50:16 | INFO     | func/nam.py:751 | test_image_cap | 2.9891 135/157: A kitchen with a stool and a microwave.
+1445918 | 2026-02-05 11:50:19 | INFO     | func/nam.py:751 | test_image_cap | 2.5112 136/157: A red and white bus is parked in front of a building.
+1445918 | 2026-02-05 11:50:21 | INFO     | func/nam.py:751 | test_image_cap | 2.7503 137/157: A close up of a zebra's head.
+1445918 | 2026-02-05 11:50:24 | INFO     | func/nam.py:751 | test_image_cap | 2.5112 138/157: A table with pizza on it.
+1445918 | 2026-02-05 11:50:27 | INFO     | func/nam.py:751 | test_image_cap | 2.8100 139/157: A man and a woman are sitting at a table with a bottle of wine and a bowl of food.
+1445918 | 2026-02-05 11:50:29 | INFO     | func/nam.py:751 | test_image_cap | 2.6256 140/157: A car with a red brake light.
+1445918 | 2026-02-05 11:50:32 | INFO     | func/nam.py:751 | test_image_cap | 2.4537 141/157: A group of people are sitting at tables outside.
+1445918 | 2026-02-05 11:50:34 | INFO     | func/nam.py:751 | test_image_cap | 2.5749 142/157: A sandwich cut in half on a wooden cutting board.
+1445918 | 2026-02-05 11:50:37 | INFO     | func/nam.py:751 | test_image_cap | 2.5723 143/157: A kitchen with a refrigerator, sink, and a clock on the wall.
+1445918 | 2026-02-05 11:50:39 | INFO     | func/nam.py:751 | test_image_cap | 2.5701 144/157: A white sheep standing on a grassy field.
+1445918 | 2026-02-05 11:50:42 | INFO     | func/nam.py:751 | test_image_cap | 2.6906 145/157: A baseball player is holding a mitt and getting ready to catch a ball.
+1445918 | 2026-02-05 11:50:45 | INFO     | func/nam.py:751 | test_image_cap | 2.5104 146/157: A brown couch with a red pillow on it.
+1445918 | 2026-02-05 11:50:47 | INFO     | func/nam.py:751 | test_image_cap | 2.4523 147/157: A bathroom with a bathtub and a toilet.
+1445918 | 2026-02-05 11:50:50 | INFO     | func/nam.py:751 | test_image_cap | 2.6905 148/157: A train is on the tracks.
+1445918 | 2026-02-05 11:50:53 | INFO     | func/nam.py:751 | test_image_cap | 2.6903 149/157: A man is eating a banana.
+1445918 | 2026-02-05 11:50:55 | INFO     | func/nam.py:751 | test_image_cap | 2.5737 150/157: Two people are standing on a snowy ground.
+1445918 | 2026-02-05 11:50:58 | INFO     | func/nam.py:751 | test_image_cap | 2.6303 151/157: A toilet is located on a rooftop.
+1445918 | 2026-02-05 11:51:00 | INFO     | func/nam.py:751 | test_image_cap | 2.5116 152/157: A woman in a red shirt holds an umbrella.
+1445918 | 2026-02-05 11:51:03 | INFO     | func/nam.py:751 | test_image_cap | 2.6305 153/157: A plate of food with a cucumber and a pepper on top.
+1445918 | 2026-02-05 11:51:05 | INFO     | func/nam.py:751 | test_image_cap | 2.5095 154/157: A clock with roman numerals on a white wall.
+1445918 | 2026-02-05 11:51:08 | INFO     | func/nam.py:751 | test_image_cap | 2.7499 155/157: Two cows are standing on a grassy hill.
+1445918 | 2026-02-05 11:51:09 | INFO     | func/nam.py:751 | test_image_cap | 0.8602 156/157: A pizza with a lot of toppings.
+1445918 | 2026-02-05 11:51:09 | INFO     | func/nam.py:755 | test_image_cap | finish testing
+--------+---------------------+----------+-----------------+----------------+---------------------------------------------------
+1445918 | 2026-02-05 11:51:09 | INFO     |       logab:0   | log_wrap       | Execution time 7 minutes 19.4111 seconds

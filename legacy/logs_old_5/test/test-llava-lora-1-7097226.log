@@ -1,0 +1,55 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+1290230 | 2026-01-27 15:00:30 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+1290230 | 2026-01-27 15:00:30 | INFO     | func/test.py:54 | run_test_llava | model_name: llava-lora-1
+1290230 | 2026-01-27 15:00:30 | INFO     | func/test.py:54 | run_test_llava | epoch: epoch_0
+1290230 | 2026-01-27 15:00:30 | INFO     | func/test.py:54 | run_test_llava | batch_size: 32
+1290230 | 2026-01-27 15:00:30 | INFO     | func/test.py:54 | run_test_llava | dataset: flickr30k-karpathy
+1290230 | 2026-01-27 15:00:30 | INFO     | func/test.py:54 | run_test_llava | devices: [0]
+1290230 | 2026-01-27 15:00:30 | INFO     | func/test.py:54 | run_test_llava | model_id: llava-hf/llava-1.5-7b-hf
+[rank: 0] Seed set to 42
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:05<00:11,  5.59s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:11<00:05,  5.84s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:14<00:00,  4.56s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:14<00:00,  4.88s/it]
+Using the latest cached version of the dataset since namkha1032/flickr30k-karpathy couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/flickr30k-karpathy couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___flickr30k-karpathy/default/0.0.0/bdcbbe6830a225abd5cb9fc7e2c413999edb3a46 (last modified on Wed Jan 21 13:53:22 2026).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___flickr30k-karpathy/default/0.0.0/bdcbbe6830a225abd5cb9fc7e2c413999edb3a46 (last modified on Wed Jan 21 13:53:22 2026).
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+1290230 | 2026-01-27 15:01:02 | INFO     | func/test.py:128 | run_test_llava | 6.3359 0/32: A man wearing a hat with a beer on it.
+1290230 | 2026-01-27 15:01:05 | INFO     | func/test.py:128 | run_test_llava | 3.2219 1/32: A young boy is playing in the water and splashing water.
+1290230 | 2026-01-27 15:01:09 | INFO     | func/test.py:128 | run_test_llava | 3.5474 2/32: A man and a child playing in the sand at the beach.
+1290230 | 2026-01-27 15:01:12 | INFO     | func/test.py:128 | run_test_llava | 3.3719 3/32: Three men in yellow vests are working on a brick wall.
+1290230 | 2026-01-27 15:01:17 | INFO     | func/test.py:128 | run_test_llava | 3.1617 4/32: A woman sitting on a bench in front of a loom.
+1290230 | 2026-01-27 15:01:20 | INFO     | func/test.py:128 | run_test_llava | 3.1370 5/32: A little girl laying on a couch with her feet in the air.
+1290230 | 2026-01-27 15:01:25 | INFO     | func/test.py:128 | run_test_llava | 3.1512 6/32: A group of children playing on a rope in a field.
+1290230 | 2026-01-27 15:01:28 | INFO     | func/test.py:128 | run_test_llava | 3.1478 7/32: A man and a child sit on a rock next to a body of water.
+1290230 | 2026-01-27 15:01:34 | INFO     | func/test.py:128 | run_test_llava | 3.3510 8/32: A young man looking at a coffee maker on a store shelf.
+1290230 | 2026-01-27 15:01:37 | INFO     | func/test.py:128 | run_test_llava | 3.1888 9/32: Three children are standing in the grass in front of a house.
+1290230 | 2026-01-27 15:01:42 | INFO     | func/test.py:128 | run_test_llava | 3.5231 10/32: Two young boys playing with a soccer ball in a yard.
+1290230 | 2026-01-27 15:01:46 | INFO     | func/test.py:128 | run_test_llava | 3.5493 11/32: A man in a kitchen holding a chicken over a sink.
+1290230 | 2026-01-27 15:01:50 | INFO     | func/test.py:128 | run_test_llava | 3.4724 12/32: A group of people sitting at a table with a camera man filming them.
+1290230 | 2026-01-27 15:01:54 | INFO     | func/test.py:128 | run_test_llava | 3.3423 13/32: A young boy is playing with a frisbee in a field.
+1290230 | 2026-01-27 15:01:59 | INFO     | func/test.py:128 | run_test_llava | 3.3514 14/32: A woman sitting on a step next to a bull with a large horn.
+1290230 | 2026-01-27 15:02:02 | INFO     | func/test.py:128 | run_test_llava | 3.2425 15/32: Two dogs running down a dirt road in the woods.
+1290230 | 2026-01-27 15:02:07 | INFO     | func/test.py:128 | run_test_llava | 3.1772 16/32: A man riding a bike down a trail in the woods.
+1290230 | 2026-01-27 15:02:10 | INFO     | func/test.py:128 | run_test_llava | 3.2350 17/32: A man standing in front of a large green sculpture.
+1290230 | 2026-01-27 15:02:15 | INFO     | func/test.py:128 | run_test_llava | 3.1774 18/32: A woman walks down a dirt road in front of a building.
+1290230 | 2026-01-27 15:02:19 | INFO     | func/test.py:128 | run_test_llava | 3.4522 19/32: Three dogs running in a field with a frisbee in the air.
+1290230 | 2026-01-27 15:02:23 | INFO     | func/test.py:128 | run_test_llava | 3.5678 20/32: A man and woman walking with a group of children in a park.
+1290230 | 2026-01-27 15:02:27 | INFO     | func/test.py:128 | run_test_llava | 3.3643 21/32: A group of young girls playing soccer on a field.
+1290230 | 2026-01-27 15:02:31 | INFO     | func/test.py:128 | run_test_llava | 3.3170 22/32: A man and a woman sitting at a table with a dog.
+1290230 | 2026-01-27 15:02:34 | INFO     | func/test.py:128 | run_test_llava | 3.4253 23/32: A person riding a bike on a boardwalk with a crowd of people.
+1290230 | 2026-01-27 15:02:39 | INFO     | func/test.py:128 | run_test_llava | 3.6692 24/32: A woman walking a dog on a leash in a shopping area.
+1290230 | 2026-01-27 15:02:42 | INFO     | func/test.py:128 | run_test_llava | 3.7669 25/32: A man riding a motor scooter down a street next to a building.
+1290230 | 2026-01-27 15:02:47 | INFO     | func/test.py:128 | run_test_llava | 3.6976 26/32: Three men standing in a kitchen with one of them cutting something.
+1290230 | 2026-01-27 15:02:50 | INFO     | func/test.py:128 | run_test_llava | 3.3745 27/32: A man in a clown suit is shaking hands with a little girl.
+1290230 | 2026-01-27 15:02:54 | INFO     | func/test.py:128 | run_test_llava | 3.2715 28/32: A man holding a beer and a bag of chips in a stadium.
+1290230 | 2026-01-27 15:02:57 | INFO     | func/test.py:128 | run_test_llava | 3.2584 29/32: A group of people sitting at a table with papers and a cup of coffee.
+1290230 | 2026-01-27 15:03:01 | INFO     | func/test.py:128 | run_test_llava | 3.2509 30/32: A man jumps over a bull in a ring while people watch.
+1290230 | 2026-01-27 15:03:02 | INFO     | func/test.py:128 | run_test_llava | 0.9837 31/32: A horse is being pulled by a rope while a crowd watches.
+1290230 | 2026-01-27 15:03:02 | INFO     | func/test.py:132 | run_test_llava | finish testing
+--------+---------------------+----------+------------------+----------------+---------------------------------------------------
+1290230 | 2026-01-27 15:03:02 | INFO     |        logab:0   | log_wrap       | Execution time 2 minutes 31.6877 seconds

@@ -1,0 +1,54 @@
+nohup: ignoring input
+PTBTokenizer tokenized 307315 tokens at 949146.63 tokens per second.
+PTBTokenizer tokenized 69573 tokens at 332278.17 tokens per second.
+Parsing reference captions
+Parsing test captions
+Initiating Stanford parsing pipeline
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator tokenize
+[main] INFO edu.stanford.nlp.pipeline.TokenizerAnnotator - TokenizerAnnotator: No tokenizer type provided. Defaulting to PTBTokenizer.
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ssplit
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator parse
+[main] INFO edu.stanford.nlp.parser.common.ParserGrammar - Loading parser from serialized file edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz ... 
+done [0.5 sec].
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator lemma
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ner
+Loading classifier from edu/stanford/nlp/models/ner/english.all.3class.distsim.crf.ser.gz ... done [1.2 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.muc.7class.distsim.crf.ser.gz ... done [0.5 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.conll.4class.distsim.crf.ser.gz ... done [0.4 sec].
+Threads( StanfordCoreNLP ) [9.666 seconds]
+SPICE evaluation took: 18.64 s
+loading annotations into memory...
+Done (t=0.03s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.03s)
+creating index...
+index created!
+tokenization...
+setting up scorers...
+computing Bleu score...
+{'testlen': 59084, 'reflen': 55155, 'guess': [59084, 54084, 49084, 44084], 'correct': [43718, 24514, 12149, 5835]}
+ratio: 1.071235608738989
+Bleu_1: 0.740
+Bleu_2: 0.579
+Bleu_3: 0.436
+Bleu_4: 0.324
+computing METEOR score...
+METEOR: 0.298
+computing Rouge score...
+ROUGE_L: 0.564
+computing CIDEr score...
+CIDEr: 1.164
+computing SPICE score...
+SPICE: 0.238
+
+Evaluation Scores:
+Bleu_1: 0.740
+Bleu_2: 0.579
+Bleu_3: 0.436
+Bleu_4: 0.324
+METEOR: 0.298
+ROUGE_L: 0.564
+CIDEr: 1.164
+SPICE: 0.238

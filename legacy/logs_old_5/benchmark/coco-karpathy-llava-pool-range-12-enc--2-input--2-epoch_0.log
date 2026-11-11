@@ -1,0 +1,44 @@
+PTBTokenizer tokenized 307085 tokens at 1039071.44 tokens per second.
+PTBTokenizer tokenized 71512 tokens at 391445.39 tokens per second.
+Parsing reference captions
+Parsing test captions
+SPICE evaluation took: 6.124 s
+------------------------------------------------------------------------
+result_file: coco-karpathy-llava-pool-range-12-enc--2-input--2-epoch_0
+annotation_file: coco-karpathy
+------------------------------------------------------------------------
+loading annotations into memory...
+Done (t=0.04s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.02s)
+creating index...
+index created!
+tokenization...
+setting up scorers...
+computing Bleu score...
+{'testlen': 60841, 'reflen': 56385, 'guess': [60841, 55841, 50841, 45841], 'correct': [44496, 25323, 12680, 6118]}
+ratio: 1.0790281103130075
+Bleu_1: 0.731
+Bleu_2: 0.576
+Bleu_3: 0.436
+Bleu_4: 0.324
+computing METEOR score...
+METEOR: 0.301
+computing Rouge score...
+ROUGE_L: 0.565
+computing CIDEr score...
+CIDEr: 1.163
+computing SPICE score...
+SPICE: 0.240
+
+Evaluation Scores:
+Bleu_1: 0.731
+Bleu_2: 0.576
+Bleu_3: 0.436
+Bleu_4: 0.324
+METEOR: 0.301
+ROUGE_L: 0.565
+CIDEr: 1.163
+SPICE: 0.240

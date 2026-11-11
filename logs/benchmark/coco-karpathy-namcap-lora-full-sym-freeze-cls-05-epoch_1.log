@@ -1,0 +1,89 @@
+finish loading lib
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+3186255 | 2026-02-12 18:56:04 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | model_name: namcap-pretrain
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | model_id: namcap
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | vis_model_id: openai/clip-vit-base-patch32
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | txt_model_id: openai-community/gpt2
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | dataset: coco-karpathy
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | target_layers: ()
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | pretrained_weight:
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | is_diff: False
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | finetune_type: ()
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | architecture_type: sym
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | distill_type: ema
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | feature_type: full
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | loss_fn: mse
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | lr_projector: 0.0002
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | lr_lora: 0.0002
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | weight_decay: 0.01
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | warmup_ratio: 0.03
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | scheduler_factor: 1
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | diff_scale: 1
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | llm_scale: 1
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | epochs: 1
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | batch_size: 2
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | effective_batch_size: 32
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | accumulated_steps: 16
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | num_workers: 4
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | prefetch_factor: 8
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | lora_rank: 32
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | lora_alpha: 64
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | lora_dropout: 0.1
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | precision: bf16-true
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | devices: (1,)
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | is_val: False
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | is_gen: False
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | gen_freq: 10
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | is_trackio: False
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | is_avg: False
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | norm: True
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | base_tau: 0.996
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | pad_token: <|pad|>
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | image_token: <|image|>
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | model: None
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | base_clip: None
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:110 | __post_init__ | best_val_loss: 999
+3186255 | 2026-02-12 18:56:04 | INFO     | func/nam.py:111 | __post_init__ | ------------------------------------------
+loading annotations into memory...
+Done (t=0.04s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.03s)
+creating index...
+index created!
+tokenization...
+PTBTokenizer tokenized 307085 tokens at 877943.09 tokens per second.
+PTBTokenizer tokenized 86966 tokens at 431901.29 tokens per second.
+setting up scorers...
+computing Bleu score...
+{'testlen': 77618, 'reflen': 60260, 'guess': [77618, 72618, 67618, 62618], 'correct': [40220, 19361, 8127, 3214]}
+ratio: 1.2880517756388767
+Bleu_1: 0.518
+Bleu_2: 0.372
+Bleu_3: 0.255
+Bleu_4: 0.171
+computing METEOR score...
+METEOR: 0.231
+computing Rouge score...
+ROUGE_L: 0.459
+computing CIDEr score...
+CIDEr: 0.550
+computing SPICE score...
+Parsing reference captions
+Parsing test captions
+SPICE evaluation took: 5.976 s
+SPICE: 0.170
+3186255 | 2026-02-12 18:56:37 | INFO     | func/nam.py:641 | bench_coco    | Evaluation Scores:
+3186255 | 2026-02-12 18:56:37 | INFO     | func/nam.py:643 | bench_coco    | Bleu_1: 0.518
+3186255 | 2026-02-12 18:56:37 | INFO     | func/nam.py:643 | bench_coco    | Bleu_2: 0.372
+3186255 | 2026-02-12 18:56:37 | INFO     | func/nam.py:643 | bench_coco    | Bleu_3: 0.255
+3186255 | 2026-02-12 18:56:37 | INFO     | func/nam.py:643 | bench_coco    | Bleu_4: 0.171
+3186255 | 2026-02-12 18:56:37 | INFO     | func/nam.py:643 | bench_coco    | METEOR: 0.231
+3186255 | 2026-02-12 18:56:37 | INFO     | func/nam.py:643 | bench_coco    | ROUGE_L: 0.459
+3186255 | 2026-02-12 18:56:37 | INFO     | func/nam.py:643 | bench_coco    | CIDEr: 0.550
+3186255 | 2026-02-12 18:56:37 | INFO     | func/nam.py:643 | bench_coco    | SPICE: 0.170
+--------+---------------------+----------+-----------------+---------------+---------------------------------------------------
+3186255 | 2026-02-12 18:56:37 | INFO     |       logab:0   | log_wrap      | Execution time 32.9639 seconds

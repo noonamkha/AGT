@@ -1,0 +1,57 @@
+PTBTokenizer tokenized 307085 tokens at 777959.96 tokens per second.
+PTBTokenizer tokenized 71331 tokens at 166648.20 tokens per second.
+Parsing reference captions
+Parsing test captions
+Initiating Stanford parsing pipeline
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator tokenize
+[main] INFO edu.stanford.nlp.pipeline.TokenizerAnnotator - TokenizerAnnotator: No tokenizer type provided. Defaulting to PTBTokenizer.
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ssplit
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator parse
+[main] INFO edu.stanford.nlp.parser.common.ParserGrammar - Loading parser from serialized file edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz ... 
+done [0.8 sec].
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator lemma
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ner
+Loading classifier from edu/stanford/nlp/models/ner/english.all.3class.distsim.crf.ser.gz ... done [1.9 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.muc.7class.distsim.crf.ser.gz ... done [0.6 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.conll.4class.distsim.crf.ser.gz ... done [0.8 sec].
+Threads( StanfordCoreNLP ) [13.955 seconds]
+SPICE evaluation took: 27.26 s
+------------------------------------------------------------------------
+result_file: coco-karpathy-llava-one-enc-2-epoch_0
+annotation_file: coco-karpathy
+------------------------------------------------------------------------
+loading annotations into memory...
+Done (t=0.06s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.04s)
+creating index...
+index created!
+tokenization...
+setting up scorers...
+computing Bleu score...
+{'testlen': 60845, 'reflen': 56359, 'guess': [60845, 55845, 50845, 45845], 'correct': [44684, 25414, 12608, 6032]}
+ratio: 1.079596870065099
+Bleu_1: 0.734
+Bleu_2: 0.578
+Bleu_3: 0.436
+Bleu_4: 0.323
+computing METEOR score...
+METEOR: 0.300
+computing Rouge score...
+ROUGE_L: 0.564
+computing CIDEr score...
+CIDEr: 1.155
+computing SPICE score...
+SPICE: 0.240
+
+Evaluation Scores:
+Bleu_1: 0.734
+Bleu_2: 0.578
+Bleu_3: 0.436
+Bleu_4: 0.323
+METEOR: 0.300
+ROUGE_L: 0.564
+CIDEr: 1.155
+SPICE: 0.240

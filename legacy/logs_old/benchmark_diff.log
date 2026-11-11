@@ -1,0 +1,44 @@
+nohup: ignoring input
+PTBTokenizer tokenized 307315 tokens at 1700044.33 tokens per second.
+PTBTokenizer tokenized 70808 tokens at 738317.47 tokens per second.
+Parsing reference captions
+Parsing test captions
+SPICE evaluation took: 3.645 s
+loading annotations into memory...
+Done (t=0.03s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.01s)
+creating index...
+index created!
+tokenization...
+setting up scorers...
+computing Bleu score...
+{'testlen': 60296, 'reflen': 55775, 'guess': [60296, 55296, 50296, 45296], 'correct': [43542, 24132, 11776, 5547]}
+ratio: 1.0810578216046423
+Bleu_1: 0.722
+Bleu_2: 0.561
+Bleu_3: 0.419
+Bleu_4: 0.308
+computing METEOR score...
+METEOR: 0.292
+computing Rouge score...
+ROUGE_L: 0.554
+computing CIDEr score...
+CIDEr: 1.110
+computing SPICE score...
+SPICE: 0.231
+
+Evaluation Scores:
+Bleu_1: 0.722
+Bleu_2: 0.561
+Bleu_3: 0.419
+Bleu_4: 0.308
+METEOR: 0.292
+ROUGE_L: 0.554
+CIDEr: 1.110
+SPICE: 0.231
+
+Ours:
+Loss = ce_loss + mse_loss

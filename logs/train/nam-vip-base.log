@@ -1,0 +1,71 @@
+nohup: ignoring input
+finish loading lib
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+1530418 | 2026-02-17 20:29:45 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/opt/raid1/namkha/projects/vlm-diff"
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | model_name: namcap-vip-base
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | model_id: namcap
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | vis_model_id: openai/clip-vit-base-patch32
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | txt_model_id: openai-community/gpt2
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | dataset: coco-karpathy
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | target_layers: ('projector', 'vision_tower')
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | pretrained_weight:
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | variation: 32
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | is_diff: True
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | finetune_type: lora
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | architecture_type: sym
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | distill_type: freeze
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | feature_type: cls
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | loss_fn: sim
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | lr_projector: 0.001
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | lr_clip: 0.0001
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | wd_projector: 1e-05
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | wd_clip: 0.01
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | warmup_ratio: 0.03
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | scheduler_factor: 1
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | diff_scale: 0.5
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | llm_scale: 1
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | epochs: 8
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | batch_size: 128
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | effective_batch_size: 128
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | val_batch_size: 100
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | val_len: 500
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | accumulated_steps: 1
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | num_workers: 16
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | prefetch_factor: 8
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | is_shuffle: True
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | lora_rank: 4
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | lora_alpha: 8
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | lora_dropout: 0.05
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | precision: 32
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | devices: cuda:1
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | is_val: False
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | is_gen: True
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | gen_freq: 32
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | is_trackio: False
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | is_find_lr: False
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | is_avg: True
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | norm: True
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | base_tau: 0.996
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | pad_token: <|pad|>
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | image_token: <|image|>
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | model: None
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | base_clip: None
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | best_cider: 0
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | best_spice: 0
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | best_all_cider: 0
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | best_all_spice: 0
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | do_sample: False
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | num_beams: 5
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | top_p: 0.9
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | temperature: 0.7
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | repetition_penalty: 1.5
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:148 | __post_init__ | no_repeat_ngram_size: 2
+1530418 | 2026-02-17 20:29:45 | INFO     | func/nam_pt.py:149 | __post_init__ | ------------------------------------------
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+trainable params: 1,844,736 || all params: 214,923,264 || trainable%: 0.8583
+1530418 | 2026-02-17 20:29:54 | INFO     | func/nam_pt.py:552 | train_namcap  | start training
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+1530418 | 2026-02-17 20:31:00 | INFO     | func/nam_pt.py:609 | train_namcap  | Batch: 0/885 | Diff loss: 0.6783 | LLM loss: 6.8104 | Val loss: 0.0000 | Lr: [4.716981132075472e-06, 4.7169811320754717e-07]
+1530418 | 2026-02-17 20:31:00 | INFO     | func/nam_pt.py:612 | train_namcap  | Run generate...
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.

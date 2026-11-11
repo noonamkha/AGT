@@ -1,0 +1,149 @@
+1548786 | 2025-10-27 00:09:49,649 | 🔵 info | run_train_ultra | func/train_ultra.py:293 | is_diff: True is_avg True model_name deepseek-avg
+1548786 | 2025-10-27 00:09:49,650 | 🔵 info | run_train_ultra | func/train_ultra.py:299 | loading dataset...
+Using the latest cached version of the dataset since namkha1032/coco-mini couldn't be found on the Hugging Face Hub (offline mode is enabled).
+1548786 | 2025-10-27 00:09:49,651 | 🟡 warning | get_module      | lib/datasets/load.py:817 | Using the latest cached version of the dataset since namkha1032/coco-mini couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini/default/0.0.0/a50e98101bebefd8c922267433e91a3d2e95a2fc (last modified on Fri Oct 24 21:05:29 2025).
+1548786 | 2025-10-27 00:09:49,651 | 🟡 warning | _find_hash_in_cache | lib/datasets/packaged_modules/cache/cache.py:94  | Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini/default/0.0.0/a50e98101bebefd8c922267433e91a3d2e95a2fc (last modified on Fri Oct 24 21:05:29 2025).
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using the latest cached version of the dataset since namkha1032/coco-mini couldn't be found on the Hugging Face Hub (offline mode is enabled).
+1548786 | 2025-10-27 00:09:50,243 | 🟡 warning | get_module          |                         lib/datasets/load.py:817 | Using the latest cached version of the dataset since namkha1032/coco-mini couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini/default/0.0.0/a50e98101bebefd8c922267433e91a3d2e95a2fc (last modified on Fri Oct 24 21:05:29 2025).
+1548786 | 2025-10-27 00:09:50,244 | 🟡 warning | _find_hash_in_cache | lib/datasets/packaged_modules/cache/cache.py:94  | Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini/default/0.0.0/a50e98101bebefd8c922267433e91a3d2e95a2fc (last modified on Fri Oct 24 21:05:29 2025).
+Using the latest cached version of the dataset since namkha1032/coco-mini couldn't be found on the Hugging Face Hub (offline mode is enabled).
+1548786 | 2025-10-27 00:09:50,249 | 🟡 warning | get_module          |                         lib/datasets/load.py:817 | Using the latest cached version of the dataset since namkha1032/coco-mini couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini/default/0.0.0/a50e98101bebefd8c922267433e91a3d2e95a2fc (last modified on Fri Oct 24 21:05:29 2025).
+1548786 | 2025-10-27 00:09:50,250 | 🟡 warning | _find_hash_in_cache | lib/datasets/packaged_modules/cache/cache.py:94  | Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini/default/0.0.0/a50e98101bebefd8c922267433e91a3d2e95a2fc (last modified on Fri Oct 24 21:05:29 2025).
+300-00-09-48-9bd8
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.12s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:06<00:02,  2.98s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:08<00:00,  2.92s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:08<00:00,  2.95s/it]
+1548786 | 2025-10-27 00:10:01,944 | 🔵 info    | print_trainable_parameters |                       lib/peft/peft_model.py:849 | trainable params: 1,179,648 || all params: 7,332,570,369 || trainable%: 0.0161
+1548786 | 2025-10-27 00:10:01,947 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:363 | Starting training...
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+1548786 | 2025-10-27 00:10:15,999 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 9/5000 LLM loss: 12.9743 Diff loss: 2.9656
+1548786 | 2025-10-27 00:10:28,169 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 19/5000 LLM loss: 13.1749 Diff loss: 2.9305
+1548786 | 2025-10-27 00:10:40,310 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 29/5000 LLM loss: 13.6656 Diff loss: 2.9245
+1548786 | 2025-10-27 00:10:52,453 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 39/5000 LLM loss: 13.6732 Diff loss: 2.8625
+1548786 | 2025-10-27 00:11:04,820 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 49/5000 LLM loss: 13.5472 Diff loss: 2.7591
+1548786 | 2025-10-27 00:11:17,144 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 59/5000 LLM loss: 13.6268 Diff loss: 2.6151
+1548786 | 2025-10-27 00:11:29,560 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 69/5000 LLM loss: 13.6681 Diff loss: 2.4289
+1548786 | 2025-10-27 00:11:41,564 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 79/5000 LLM loss: 13.5781 Diff loss: 2.2267
+1548786 | 2025-10-27 00:11:53,704 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 89/5000 LLM loss: 13.4689 Diff loss: 2.0313
+1548786 | 2025-10-27 00:12:06,010 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 99/5000 LLM loss: 13.3798 Diff loss: 1.8655
+1548786 | 2025-10-27 00:12:07,410 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:413 | Validation loss: 12.5046
+1548786 | 2025-10-27 00:12:19,722 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 109/5000 LLM loss: 13.3124 Diff loss: 1.7242
+1548786 | 2025-10-27 00:12:31,899 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 119/5000 LLM loss: 13.1958 Diff loss: 1.6024
+1548786 | 2025-10-27 00:12:44,207 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 129/5000 LLM loss: 13.1299 Diff loss: 1.4950
+1548786 | 2025-10-27 00:12:56,508 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 139/5000 LLM loss: 13.0373 Diff loss: 1.4000
+1548786 | 2025-10-27 00:13:08,592 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 149/5000 LLM loss: 12.9212 Diff loss: 1.3196
+1548786 | 2025-10-27 00:13:20,810 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 159/5000 LLM loss: 12.7717 Diff loss: 1.2490
+1548786 | 2025-10-27 00:13:32,902 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 169/5000 LLM loss: 12.6478 Diff loss: 1.1872
+1548786 | 2025-10-27 00:13:45,065 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 179/5000 LLM loss: 12.4836 Diff loss: 1.1329
+1548786 | 2025-10-27 00:13:56,919 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 189/5000 LLM loss: 12.2844 Diff loss: 1.0848
+1548786 | 2025-10-27 00:14:09,077 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 199/5000 LLM loss: 12.0629 Diff loss: 1.0418
+1548786 | 2025-10-27 00:14:10,480 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:413 | Validation loss: 7.9372
+1548786 | 2025-10-27 00:14:22,575 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 209/5000 LLM loss: 11.8637 Diff loss: 1.0036
+1548786 | 2025-10-27 00:14:34,642 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 219/5000 LLM loss: 11.6611 Diff loss: 0.9699
+1548786 | 2025-10-27 00:14:47,039 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 229/5000 LLM loss: 11.4488 Diff loss: 0.9379
+1548786 | 2025-10-27 00:14:59,231 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 239/5000 LLM loss: 11.2681 Diff loss: 0.9074
+1548786 | 2025-10-27 00:15:11,448 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 249/5000 LLM loss: 11.0712 Diff loss: 0.8792
+1548786 | 2025-10-27 00:15:23,695 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 259/5000 LLM loss: 10.9194 Diff loss: 0.8547
+1548786 | 2025-10-27 00:15:35,789 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 269/5000 LLM loss: 10.7697 Diff loss: 0.8316
+1548786 | 2025-10-27 00:15:47,835 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 279/5000 LLM loss: 10.6126 Diff loss: 0.8095
+1548786 | 2025-10-27 00:16:00,353 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 289/5000 LLM loss: 10.4447 Diff loss: 0.7911
+1548786 | 2025-10-27 00:16:12,418 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 299/5000 LLM loss: 10.3016 Diff loss: 0.7725
+1548786 | 2025-10-27 00:16:13,814 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:413 | Validation loss: 5.3229
+1548786 | 2025-10-27 00:16:25,904 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 309/5000 LLM loss: 10.1501 Diff loss: 0.7548
+1548786 | 2025-10-27 00:16:38,172 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 319/5000 LLM loss: 10.0045 Diff loss: 0.7374
+1548786 | 2025-10-27 00:16:50,158 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 329/5000 LLM loss: 9.8569 Diff loss: 0.7224
+1548786 | 2025-10-27 00:17:02,090 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 339/5000 LLM loss: 9.7362 Diff loss: 0.7080
+1548786 | 2025-10-27 00:17:14,055 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 349/5000 LLM loss: 9.6050 Diff loss: 0.6942
+1548786 | 2025-10-27 00:17:26,532 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 359/5000 LLM loss: 9.4805 Diff loss: 0.6809
+1548786 | 2025-10-27 00:17:38,645 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 369/5000 LLM loss: 9.3666 Diff loss: 0.6693
+1548786 | 2025-10-27 00:17:50,807 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 379/5000 LLM loss: 9.2602 Diff loss: 0.6576
+1548786 | 2025-10-27 00:18:03,046 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 389/5000 LLM loss: 9.1718 Diff loss: 0.6460
+1548786 | 2025-10-27 00:18:15,023 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 399/5000 LLM loss: 9.0633 Diff loss: 0.6350
+1548786 | 2025-10-27 00:18:16,415 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:413 | Validation loss: 4.8727
+1548786 | 2025-10-27 00:18:28,474 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 409/5000 LLM loss: 8.9768 Diff loss: 0.6251
+1548786 | 2025-10-27 00:18:40,625 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 419/5000 LLM loss: 8.8797 Diff loss: 0.6156
+1548786 | 2025-10-27 00:18:52,686 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 429/5000 LLM loss: 8.7864 Diff loss: 0.6058
+1548786 | 2025-10-27 00:19:04,990 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 439/5000 LLM loss: 8.6873 Diff loss: 0.5965
+1548786 | 2025-10-27 00:19:17,361 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 449/5000 LLM loss: 8.6075 Diff loss: 0.5878
+1548786 | 2025-10-27 00:19:29,573 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 459/5000 LLM loss: 8.5278 Diff loss: 0.5796
+1548786 | 2025-10-27 00:19:41,820 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 469/5000 LLM loss: 8.4592 Diff loss: 0.5715
+1548786 | 2025-10-27 00:19:53,902 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 479/5000 LLM loss: 8.3793 Diff loss: 0.5639
+1548786 | 2025-10-27 00:20:06,103 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 489/5000 LLM loss: 8.2991 Diff loss: 0.5568
+1548786 | 2025-10-27 00:20:18,347 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 499/5000 LLM loss: 8.2293 Diff loss: 0.5503
+1548786 | 2025-10-27 00:20:19,741 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:413 | Validation loss: 4.7342
+1548786 | 2025-10-27 00:20:32,532 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 509/5000 LLM loss: 8.1691 Diff loss: 0.5433
+1548786 | 2025-10-27 00:20:45,254 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 519/5000 LLM loss: 8.1033 Diff loss: 0.5363
+1548786 | 2025-10-27 00:20:57,639 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 529/5000 LLM loss: 8.0415 Diff loss: 0.5300
+1548786 | 2025-10-27 00:21:10,227 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 539/5000 LLM loss: 7.9726 Diff loss: 0.5237
+1548786 | 2025-10-27 00:21:22,999 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 549/5000 LLM loss: 7.9178 Diff loss: 0.5175
+1548786 | 2025-10-27 00:21:35,696 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 559/5000 LLM loss: 7.8700 Diff loss: 0.5114
+1548786 | 2025-10-27 00:21:48,216 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 569/5000 LLM loss: 7.8182 Diff loss: 0.5057
+1548786 | 2025-10-27 00:22:00,936 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 579/5000 LLM loss: 7.7596 Diff loss: 0.5003
+1548786 | 2025-10-27 00:22:14,000 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 589/5000 LLM loss: 7.7064 Diff loss: 0.4950
+1548786 | 2025-10-27 00:22:27,352 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 599/5000 LLM loss: 7.6655 Diff loss: 0.4900
+1548786 | 2025-10-27 00:22:28,759 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:413 | Validation loss: 5.0700
+1548786 | 2025-10-27 00:22:41,592 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 609/5000 LLM loss: 7.6108 Diff loss: 0.4851
+1548786 | 2025-10-27 00:22:54,274 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 619/5000 LLM loss: 7.5651 Diff loss: 0.4802
+1548786 | 2025-10-27 00:23:06,968 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 629/5000 LLM loss: 7.5170 Diff loss: 0.4752
+1548786 | 2025-10-27 00:23:19,488 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 639/5000 LLM loss: 7.4783 Diff loss: 0.4706
+1548786 | 2025-10-27 00:23:32,583 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 649/5000 LLM loss: 7.4361 Diff loss: 0.4663
+1548786 | 2025-10-27 00:23:45,425 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 659/5000 LLM loss: 7.3923 Diff loss: 0.4618
+1548786 | 2025-10-27 00:23:58,325 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 669/5000 LLM loss: 7.3478 Diff loss: 0.4574
+1548786 | 2025-10-27 00:24:11,533 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 679/5000 LLM loss: 7.3111 Diff loss: 0.4535
+1548786 | 2025-10-27 00:24:24,272 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 689/5000 LLM loss: 7.2735 Diff loss: 0.4495
+1548786 | 2025-10-27 00:24:37,076 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 699/5000 LLM loss: 7.2368 Diff loss: 0.4458
+1548786 | 2025-10-27 00:24:38,475 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:413 | Validation loss: 4.9757
+1548786 | 2025-10-27 00:24:51,628 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 709/5000 LLM loss: 7.1986 Diff loss: 0.4419
+1548786 | 2025-10-27 00:25:04,563 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 719/5000 LLM loss: 7.1685 Diff loss: 0.4383
+1548786 | 2025-10-27 00:25:17,376 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 729/5000 LLM loss: 7.1241 Diff loss: 0.4347
+1548786 | 2025-10-27 00:25:30,166 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 739/5000 LLM loss: 7.0933 Diff loss: 0.4311
+1548786 | 2025-10-27 00:25:42,931 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 749/5000 LLM loss: 7.0698 Diff loss: 0.4276
+1548786 | 2025-10-27 00:25:55,513 | 🔵 info    | run_train_ultra            |                          func/train_ultra.py:401 | Batch: 759/5000 LLM loss: 7.0364 Diff loss: 0.4245
+1548786 | 2025-10-27 00:25:57,530 | 🔴 error   | log_wrap                   |                                        logab:0   | stack expects each tensor to be equal size, but got [3, 1024, 1024] at entry 0 and [3, 1023, 1023] at entry 1
+1548786 | 2025-10-27 00:25:57,530 | 🔵 info    | log_wrap                   |                                        logab:0   | Execution time 16 minutes 7.8817 seconds
+--------+-------------------------+------------+----------------------------+--------------------------------------------------+-----------------------------------------
+
+Traceback (most recent call last):
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/logab/log_utils.py", line 188, in log_wrap
+    yield
+  File "/hpcfs/users/a1956473/projects/mm_difs/xec.py", line 11, in <module>
+    fire.Fire(run_train_ultra)
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratchdata1/users/a1956473/projects/mm_difs/func/train_ultra.py", line 367, in run_train_ultra
+    for batch_idx, batch in enumerate(train_loader):
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 733, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 789, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 55, in fetch
+    return self.collate_fn(data)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 398, in default_collate
+    return collate(batch, collate_fn_map=default_collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 171, in collate
+    {
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 172, in <dictcomp>
+    key: collate(
+         ^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 155, in collate
+    return collate_fn_map[elem_type](batch, collate_fn_map=collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/torch/utils/data/_utils/collate.py", line 272, in collate_tensor_fn
+    return torch.stack(batch, 0, out=out)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: stack expects each tensor to be equal size, but got [3, 1024, 1024] at entry 0 and [3, 1023, 1023] at entry 1
+
+--------+-------------------------+------------+----------------------------+--------------------------------------------------+-----------------------------------------

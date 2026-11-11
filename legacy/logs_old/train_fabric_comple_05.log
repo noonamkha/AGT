@@ -1,0 +1,43 @@
+nohup: ignoring input
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+2814613 | 2025-12-08 16:36:27 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/opt/raid1/namkha/projects/vlm-diff"
+2814613 | 2025-12-08 16:36:27 | INFO     | func/train_llava_fabric.py:50 | run_train_llava | dataset diff: coco-diff-10k-5 | is_diff: True | is_avg False | model_name fabric_comple_05
+You are using a CUDA device ('NVIDIA GeForce RTX 5090') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+Seed set to 42
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+2814613 | 2025-12-08 16:36:33 | INFO     | func/train_llava_fabric.py:63 | run_train_llava | Loading dataset...
+2814613 | 2025-12-08 16:36:37 | INFO     | func/train_llava_fabric.py:74 | run_train_llava | Creating dataloader...
+2814613 | 2025-12-08 16:36:37 | INFO     | func/train_llava_fabric.py:80 | run_train_llava | Loading model...
+2814613 | 2025-12-08 16:36:37 | ERROR    |                      logab:0  | log_wrap        | FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+--------+---------------------+----------+-------------------------------+-----------------+---------------------------------------------------
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/logab/log_utils.py", line 253, in log_wrap
+    yield
+  File "/mnt/raid1/namkha/projects/vlm-diff/func/train_llava_fabric.py", line 228, in <module>
+    Fire(run_train_llava)
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+  File "/mnt/raid1/namkha/projects/vlm-diff/func/train_llava_fabric.py", line 82, in run_train_llava
+    model = LlavaForConditionalGeneration.from_pretrained(
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4971, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/transformers/models/llava/modeling_llava.py", line 318, in __init__
+    super().__init__(config)
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2076, in __init__
+    self.config._attn_implementation_internal = self._check_and_adjust_attn_implementation(
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2686, in _check_and_adjust_attn_implementation
+    applicable_attn_implementation = self.get_correct_attn_implementation(
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2714, in get_correct_attn_implementation
+    self._flash_attn_2_can_dispatch(is_init_check)
+  File "/opt/anaconda3/envs/nk_torch/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2422, in _flash_attn_2_can_dispatch
+    raise ImportError(f"{preface} the package flash_attn seems to be not installed. {install_message}")
+ImportError: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+--------+---------------------+----------+-------------------------------+-----------------+---------------------------------------------------
+2814613 | 2025-12-08 16:36:37 | INFO     |                      logab:0  | log_wrap        | Execution time 10.2764 seconds

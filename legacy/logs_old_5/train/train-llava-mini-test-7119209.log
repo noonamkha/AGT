@@ -1,0 +1,68 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+2492995 | 2026-01-28 17:45:12 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | is_diff: True
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | model_name: llava-mini-test
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | diff_scale: 0.5
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | llm_scale: 1
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | proj_flow: False
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | training_mode: ema
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | feature_mode: pooler
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | is_avg: False
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | norm: True
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | loss_fn: sim
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | dataset: coco-mini-15k
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | encoder_range: (0, 24)
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | enc_layer: -1
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | is_projector: False
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | input_layer: -1
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | is_stop: False
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | is_test: True
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | devices: [0]
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | finetune_mode: lora
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | epochs: 1
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | batch_size: 4
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | effective_batch_size: 32
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | learning_rate: 0.0002
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | weight_decay: 0.01
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | lora_rank: 64
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | lora_alpha: 128
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | lora_dropout: 0.05
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | model_id: llava-hf/llava-1.5-7b-hf
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:98 | run_train_llava | accumulated_steps: 8
+2492995 | 2026-01-28 17:45:12 | INFO     | func/train.py:99 | run_train_llava | ----------------------------------------------
+[rank: 0] Seed set to 42
+2492995 | 2026-01-28 17:45:13 | INFO     | func/train.py:113 | run_train_llava | Loading dataset...
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/991edc15014b1f8e274594eb61c6ec699c7a66fb (last modified on Wed Jan 21 11:25:00 2026).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/991edc15014b1f8e274594eb61c6ec699c7a66fb (last modified on Wed Jan 21 11:25:00 2026).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/991edc15014b1f8e274594eb61c6ec699c7a66fb (last modified on Wed Jan 21 11:25:00 2026).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/991edc15014b1f8e274594eb61c6ec699c7a66fb (last modified on Wed Jan 21 11:25:00 2026).
+2492995 | 2026-01-28 17:45:14 | INFO     | func/train.py:117 | run_train_llava | load successfully
+2492995 | 2026-01-28 17:45:14 | INFO     | func/train.py:130 | run_train_llava | Num workers: 2
+2492995 | 2026-01-28 17:45:14 | INFO     | func/train.py:151 | run_train_llava | Loading model...
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:05<00:10,  5.31s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:10<00:05,  5.18s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:14<00:00,  4.75s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:14<00:00,  4.88s/it]
+2492995 | 2026-01-28 17:45:34 | INFO     | func/train.py:181 | run_train_llava | Loading lora...
+trainable params: 28,311,552 || all params: 7,091,738,624 || trainable%: 0.3992
+2492995 | 2026-01-28 17:45:35 | INFO     | func/train.py:224 | run_train_llava | Setup optimizer...
+2492995 | 2026-01-28 17:45:35 | INFO     | func/train.py:231 | run_train_llava | fabric setup
+2492995 | 2026-01-28 17:45:35 | INFO     | func/train.py:239 | run_train_llava | success
+2492995 | 2026-01-28 17:45:35 | INFO     | func/train.py:240 | run_train_llava | Starting training...
+2492995 | 2026-01-28 17:45:44 | INFO     | func/train.py:348 | run_train_llava | 8.2771 Batch: 0/2500 | LLM loss: 0.66338533 | Diff loss: 0.08203125 | Total loss: 0.70440096
+2492995 | 2026-01-28 17:45:48 | INFO     | func/train.py:368 | run_train_llava | Validation LLM loss: 0.67109112
+--------+---------------------+----------+-------------------+-----------------+---------------------------------------------------
+2492995 | 2026-01-28 17:45:48 | INFO     | func/train.py:370 | run_train_llava | USER:  Provide a short caption for this image. ASSISTANT: A man is standing in a kitchen with a pizza on the counter.
+2492995 | 2026-01-28 17:45:48 | INFO     | func/train.py:370 | run_train_llava | USER:  Provide a short caption for this image. ASSISTANT: A kitchen with a stove, microwave, and sink.
+2492995 | 2026-01-28 17:45:48 | INFO     | func/train.py:370 | run_train_llava | USER:  Provide a short caption for this image. ASSISTANT: A man is standing next to a traffic light.
+2492995 | 2026-01-28 17:45:48 | INFO     | func/train.py:370 | run_train_llava | USER:  Provide a short caption for this image. ASSISTANT: A man is skateboarding in a parking lot.
+--------+---------------------+----------+-------------------+-----------------+---------------------------------------------------
+2492995 | 2026-01-28 17:45:48 | INFO     | func/train.py:376 | run_train_llava | Epoch 1/1 | Epoch llm loss: 0.66338533 | Epoch diff loss: 0.08203125 | Epoch total loss: 0.74541658
+2492995 | 2026-01-28 17:45:48 | INFO     | func/train.py:379 | run_train_llava | Saving checkpoint...
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/peft/utils/save_and_load.py:295: UserWarning: Could not find a config file in llava-hf/llava-1.5-7b-hf - will assume that the vocabulary was not modified.
+  warnings.warn(
+2492995 | 2026-01-28 17:45:48 | INFO     | func/train.py:391 | run_train_llava | Finish training
+--------+---------------------+----------+-------------------+-----------------+---------------------------------------------------
+2492995 | 2026-01-28 17:45:49 | INFO     |         logab:0   | log_wrap        | Execution time 36.8307 seconds

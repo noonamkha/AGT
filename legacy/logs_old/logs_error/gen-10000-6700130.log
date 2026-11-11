@@ -1,0 +1,15 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+3626141 | 2025-11-20 11:49:19 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+Using the latest cached version of the dataset since namkha1032/coco-mini-30k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-mini-30k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-30k/default/0.0.0/92019eec65034f7a7dff9299317c52733932db35 (last modified on Wed Nov 19 16:53:09 2025).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-30k/default/0.0.0/92019eec65034f7a7dff9299317c52733932db35 (last modified on Wed Nov 19 16:53:09 2025).
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stabilityai/stable-diffusion-xl-base-1.0: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:00,  8.56it/s]Loading pipeline components...:  29%|██▊       | 2/7 [00:01<00:03,  1.59it/s]Loading pipeline components...:  43%|████▎     | 3/7 [00:04<00:07,  1.95s/it]Loading pipeline components...:  57%|█████▋    | 4/7 [00:05<00:04,  1.37s/it]Loading pipeline components...:  86%|████████▌ | 6/7 [00:18<00:04,  4.07s/it]Loading pipeline components...: 100%|██████████| 7/7 [00:18<00:00,  2.58s/it]
+3626141 | 2025-11-20 11:49:40 | INFO     | func/diff_gen.py:29 | gen_image | model downloaded successfully
+3626141 | 2025-11-20 11:50:02 | INFO     | func/diff_gen.py:31 | gen_image | model loaded successfully
+3626141 | 2025-11-20 11:50:02 | INFO     | func/diff_gen.py:44 | gen_image | start_index: 10000 | end_index: 11000 | total: 1000
+/var/spool/slurm/d/job6700130/slurm_script: line 21: 3626141 Killed                  python /hpcfs/users/a1956473/projects/vlm-diff/xec_gen.py --start_index=10000 --num_images=4
+slurmstepd: error: Detected 2 oom-kill event(s) in StepId=6700130.batch cgroup. Some of your processes may have been killed by the cgroup out-of-memory handler.

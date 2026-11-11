@@ -1,0 +1,115 @@
+nohup: ignoring input
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+1004260 | 2025-12-19 09:44:03 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/opt/raid1/namkha/projects/vlm-diff"
+1004260 | 2025-12-19 09:44:03 | INFO     | func/train_llava_fabric.py:51 | run_train_llava | dataset diff: coco-diff-10k-5 | is_diff: True | is_avg False | model_name fabric_enable_1
+You are using a CUDA device ('NVIDIA GeForce RTX 5090') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+Seed set to 42
+1004260 | 2025-12-19 09:44:10 | INFO     | func/train_llava_fabric.py:64 | run_train_llava | Loading dataset...
+1004260 | 2025-12-19 09:44:16 | INFO     | func/train_llava_fabric.py:81 | run_train_llava | Num workers: 4
+1004260 | 2025-12-19 09:44:16 | INFO     | func/train_llava_fabric.py:100 | run_train_llava | Loading model...
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading checkpoint shards:  33%|███▎      | 1/3 [00:20<00:40, 20.30s/it]
+Loading checkpoint shards:  67%|██████▋   | 2/3 [00:39<00:19, 19.71s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:55<00:00, 18.05s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:55<00:00, 18.56s/it]
+1004260 | 2025-12-19 09:45:14 | INFO     | func/train_llava_fabric.py:117 | run_train_llava | Loading lora...
+trainable params: 28,311,552 || all params: 7,091,738,624 || trainable%: 0.3992
+1004260 | 2025-12-19 09:45:14 | INFO     | func/train_llava_fabric.py:135 | run_train_llava | Setup optimizer...
+1004260 | 2025-12-19 09:45:14 | INFO     | func/train_llava_fabric.py:147 | run_train_llava | fabric setup
+1004260 | 2025-12-19 09:45:14 | INFO     | func/train_llava_fabric.py:151 | run_train_llava | success
+1004260 | 2025-12-19 09:45:14 | INFO     | func/train_llava_fabric.py:152 | run_train_llava | Starting training...
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+/opt/anaconda3/envs/nk_diff/lib/python3.10/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/opt/anaconda3/envs/nk_diff/lib/python3.10/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/opt/anaconda3/envs/nk_diff/lib/python3.10/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/opt/anaconda3/envs/nk_diff/lib/python3.10/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+1004260 | 2025-12-19 09:45:24 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 0/10000 | LLM loss: 0.04888044 | Diff loss: 0.04028320 | Total loss: 0.08916364
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+/opt/anaconda3/envs/nk_diff/lib/python3.10/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/opt/anaconda3/envs/nk_diff/lib/python3.10/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/opt/anaconda3/envs/nk_diff/lib/python3.10/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/opt/anaconda3/envs/nk_diff/lib/python3.10/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+1004260 | 2025-12-19 09:45:38 | INFO     | func/train_llava_fabric.py:228 | run_train_llava | Validation LLM loss: 0.05540943
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1004260 | 2025-12-19 09:45:38 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen, surrounded by various pots and pans.
+1004260 | 2025-12-19 09:45:38 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, microwave, and sink. A table with a bowl of fruit and a banana.
+1004260 | 2025-12-19 09:45:38 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a shopping cart filled with clothes.
+1004260 | 2025-12-19 09:45:38 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is riding a skateboard in a parking lot, performing a trick.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1004260 | 2025-12-19 09:46:12 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 7/10000 | LLM loss: 0.05809660 | Diff loss: 0.04785156 | Total loss: 0.10594817
+1004260 | 2025-12-19 09:46:51 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 15/10000 | LLM loss: 0.04001540 | Diff loss: 0.04125977 | Total loss: 0.08127517
+1004260 | 2025-12-19 09:47:29 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 23/10000 | LLM loss: 0.04160563 | Diff loss: 0.04272461 | Total loss: 0.08433024
+1004260 | 2025-12-19 09:48:08 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 31/10000 | LLM loss: 0.03026540 | Diff loss: 0.04394531 | Total loss: 0.07421071
+1004260 | 2025-12-19 09:48:19 | INFO     | func/train_llava_fabric.py:228 | run_train_llava | Validation LLM loss: 0.05540943
+1004260 | 2025-12-19 09:49:07 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 39/10000 | LLM loss: 0.07030544 | Diff loss: 0.04199219 | Total loss: 0.11229763
+1004260 | 2025-12-19 09:49:55 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 47/10000 | LLM loss: 0.04206441 | Diff loss: 0.03979492 | Total loss: 0.08185933
+1004260 | 2025-12-19 09:50:26 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 55/10000 | LLM loss: 0.10034341 | Diff loss: 0.04150391 | Total loss: 0.14184731
+1004260 | 2025-12-19 09:50:51 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 63/10000 | LLM loss: 0.05924373 | Diff loss: 0.04443359 | Total loss: 0.10367732
+1004260 | 2025-12-19 09:50:56 | INFO     | func/train_llava_fabric.py:228 | run_train_llava | Validation LLM loss: 0.05521906
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1004260 | 2025-12-19 09:50:56 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen, surrounded by various pots and pans.
+1004260 | 2025-12-19 09:50:56 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, microwave, and sink. A table with a bowl of fruit on it.
+1004260 | 2025-12-19 09:50:56 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a shopping cart filled with clothes.
+1004260 | 2025-12-19 09:50:56 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is skateboarding in a parking lot, performing tricks and jumps.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1004260 | 2025-12-19 09:51:21 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 71/10000 | LLM loss: 0.06825177 | Diff loss: 0.04150391 | Total loss: 0.10975568
+1004260 | 2025-12-19 09:51:50 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 79/10000 | LLM loss: 0.03905065 | Diff loss: 0.04321289 | Total loss: 0.08226354
+1004260 | 2025-12-19 09:52:25 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 87/10000 | LLM loss: 0.05585656 | Diff loss: 0.03759766 | Total loss: 0.09345422
+1004260 | 2025-12-19 09:53:02 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 95/10000 | LLM loss: 0.02370217 | Diff loss: 0.03784180 | Total loss: 0.06154397
+1004260 | 2025-12-19 09:53:08 | INFO     | func/train_llava_fabric.py:228 | run_train_llava | Validation LLM loss: 0.05503206
+1004260 | 2025-12-19 09:53:46 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 103/10000 | LLM loss: 0.05422121 | Diff loss: 0.03344727 | Total loss: 0.08766848
+1004260 | 2025-12-19 09:54:20 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 111/10000 | LLM loss: 0.04712708 | Diff loss: 0.03784180 | Total loss: 0.08496888
+1004260 | 2025-12-19 09:54:44 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 119/10000 | LLM loss: 0.03778435 | Diff loss: 0.03320312 | Total loss: 0.07098748
+1004260 | 2025-12-19 09:55:09 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 127/10000 | LLM loss: 0.04904908 | Diff loss: 0.03881836 | Total loss: 0.08786744
+1004260 | 2025-12-19 09:55:14 | INFO     | func/train_llava_fabric.py:228 | run_train_llava | Validation LLM loss: 0.05496089
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1004260 | 2025-12-19 09:55:14 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing in a kitchen, surrounded by various pots and pans.
+1004260 | 2025-12-19 09:55:14 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A kitchen with a stove, microwave, and sink. A table with a bowl of fruit on it.
+1004260 | 2025-12-19 09:55:14 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is standing next to a shopping cart full of clothes.
+1004260 | 2025-12-19 09:55:14 | INFO     | func/train_llava_fabric.py:230 | run_train_llava | USER:  Write a short caption for this image. ASSISTANT: A man is riding a skateboard in a parking lot, performing a trick.
+--------+---------------------+----------+--------------------------------+-----------------+---------------------------------------------------
+1004260 | 2025-12-19 09:55:50 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 135/10000 | LLM loss: 0.03678665 | Diff loss: 0.02917480 | Total loss: 0.06596146
+1004260 | 2025-12-19 09:56:27 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 143/10000 | LLM loss: 0.01879661 | Diff loss: 0.03063965 | Total loss: 0.04943626
+1004260 | 2025-12-19 09:57:04 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 151/10000 | LLM loss: 0.04583968 | Diff loss: 0.03100586 | Total loss: 0.07684554
+1004260 | 2025-12-19 09:57:38 | INFO     | func/train_llava_fabric.py:207 | run_train_llava | Batch: 159/10000 | LLM loss: 0.04836782 | Diff loss: 0.02905273 | Total loss: 0.07742055
+1004260 | 2025-12-19 09:57:42 | INFO     | func/train_llava_fabric.py:228 | run_train_llava | Validation LLM loss: 0.05456841

@@ -1,0 +1,643 @@
+PID     | Time                | Level    |  File:Nu | Function | Message
+--------+---------------------+----------+----------+----------+---------------------------------------------------
+2919191 | 2026-01-15 13:17:14 | CRITICAL | logab:0  | log_wrap | Current Working Directory: "/hpcfs/users/a1956473/projects/vlm-diff"
+2919191 | 2026-01-15 13:17:14 | INFO     | func/test_llava.py:42 | run_test_llava | model_path: /hpcfs/users/a1956473/projects/vlm-diff/checkpoints/llava-cls-mse-005/epoch_0
+2919191 | 2026-01-15 13:17:14 | INFO     | func/test_llava.py:43 | run_test_llava | model_name: llava-cls-mse-005
+You are using a CUDA device ('NVIDIA A100-SXM4-40GB') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+[rank: 0] Seed set to 42
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.30s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.19s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.13s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.16s/it]
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Using the latest cached version of the dataset since namkha1032/coco-mini-15k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/be41a533eb7a87866f64004b46e4b6bab720132f (last modified on Tue Dec 16 10:46:28 2025).
+Found the latest cached dataset configuration 'default' at /hpcfs/users/a1956473/.cache/huggingface/datasets/namkha1032___coco-mini-15k/default/0.0.0/be41a533eb7a87866f64004b46e4b6bab720132f (last modified on Tue Dec 16 10:46:28 2025).
+/hpcfs/users/a1956473/miniconda3/envs/diff/lib/python3.11/site-packages/transformers/data/data_collator.py:740: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:254.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+2919191 | 2026-01-15 13:17:28 | INFO     | func/test_llava.py:96 | run_test_llava | 0/625: A man in a kitchen preparing food with a large table in front of him.
+2919191 | 2026-01-15 13:17:31 | INFO     | func/test_llava.py:96 | run_test_llava | 1/625: A row of toilets with the lids off and the seats up.
+2919191 | 2026-01-15 13:17:33 | INFO     | func/test_llava.py:96 | run_test_llava | 2/625: A group of toy animals are standing on a yellow table.
+2919191 | 2026-01-15 13:17:36 | INFO     | func/test_llava.py:96 | run_test_llava | 3/625: A black and white lion statue on a sign.
+2919191 | 2026-01-15 13:17:38 | INFO     | func/test_llava.py:96 | run_test_llava | 4/625: A blue train is traveling down the tracks with people on board.
+2919191 | 2026-01-15 13:17:40 | INFO     | func/test_llava.py:96 | run_test_llava | 5/625: A cow standing in a field with a cow laying down in the background.
+2919191 | 2026-01-15 13:17:43 | INFO     | func/test_llava.py:96 | run_test_llava | 6/625: An elephant standing in a field with a tree in the background.
+2919191 | 2026-01-15 13:17:45 | INFO     | func/test_llava.py:96 | run_test_llava | 7/625: A zebra standing in a grassy field with mountains in the background.
+2919191 | 2026-01-15 13:17:48 | INFO     | func/test_llava.py:96 | run_test_llava | 8/625: A baseball player in a white uniform is pitching a ball.
+2919191 | 2026-01-15 13:17:50 | INFO     | func/test_llava.py:96 | run_test_llava | 9/625: A young man holding a microphone and a skateboard.
+2919191 | 2026-01-15 13:17:53 | INFO     | func/test_llava.py:96 | run_test_llava | 10/625: A man playing tennis in a black and white photo.
+2919191 | 2026-01-15 13:17:55 | INFO     | func/test_llava.py:96 | run_test_llava | 11/625: A young boy in an orange shirt is trying to kick a soccer ball.
+2919191 | 2026-01-15 13:17:58 | INFO     | func/test_llava.py:96 | run_test_llava | 12/625: A young girl eating a slice of pizza with a smile on her face.
+2919191 | 2026-01-15 13:18:00 | INFO     | func/test_llava.py:96 | run_test_llava | 13/625: A living room with a large window and a couch.
+2919191 | 2026-01-15 13:18:03 | INFO     | func/test_llava.py:96 | run_test_llava | 14/625: A young girl is playing with a frisbee in a yard.
+2919191 | 2026-01-15 13:18:05 | INFO     | func/test_llava.py:96 | run_test_llava | 15/625: A brown vase with a red vase next to it.
+2919191 | 2026-01-15 13:18:08 | INFO     | func/test_llava.py:96 | run_test_llava | 16/625: A group of people sitting on a bench in a city park.
+2919191 | 2026-01-15 13:18:10 | INFO     | func/test_llava.py:96 | run_test_llava | 17/625: A city street with a row of bikes parked on the sidewalk.
+2919191 | 2026-01-15 13:18:12 | INFO     | func/test_llava.py:96 | run_test_llava | 18/625: A man sitting at a table with a cake in front of him.
+2919191 | 2026-01-15 13:18:15 | INFO     | func/test_llava.py:96 | run_test_llava | 19/625: A woman sitting on a bench next to a statue of a woman reading.
+2919191 | 2026-01-15 13:18:17 | INFO     | func/test_llava.py:96 | run_test_llava | 20/625: A window with a reflection of a city in the rain.
+2919191 | 2026-01-15 13:18:20 | INFO     | func/test_llava.py:96 | run_test_llava | 21/625: A cat sitting on a banana tree branch.
+2919191 | 2026-01-15 13:18:22 | INFO     | func/test_llava.py:96 | run_test_llava | 22/625: A man riding a bike with a dog pulling a cart with two other dogs.
+2919191 | 2026-01-15 13:18:24 | INFO     | func/test_llava.py:96 | run_test_llava | 23/625: Two black and grey suitcases are sitting next to each other.
+2919191 | 2026-01-15 13:18:27 | INFO     | func/test_llava.py:96 | run_test_llava | 24/625: Three zebras are grazing in a field of grass.
+2919191 | 2026-01-15 13:18:29 | INFO     | func/test_llava.py:96 | run_test_llava | 25/625: A plate of four slices of bread with cheese on top.
+2919191 | 2026-01-15 13:18:32 | INFO     | func/test_llava.py:96 | run_test_llava | 26/625: A plate of food with a red plate and a glass of milk.
+2919191 | 2026-01-15 13:18:34 | INFO     | func/test_llava.py:96 | run_test_llava | 27/625: A woman is laying in bed reading a book.
+2919191 | 2026-01-15 13:18:37 | INFO     | func/test_llava.py:96 | run_test_llava | 28/625: A plate of food with a glass of wine on the table.
+2919191 | 2026-01-15 13:18:39 | INFO     | func/test_llava.py:96 | run_test_llava | 29/625: A vase with a plant in it is sitting on a table.
+2919191 | 2026-01-15 13:18:42 | INFO     | func/test_llava.py:96 | run_test_llava | 30/625: A vase of yellow and white flowers sitting on a table.
+2919191 | 2026-01-15 13:18:44 | INFO     | func/test_llava.py:96 | run_test_llava | 31/625: A black teddy bear sitting on top of a toilet.
+2919191 | 2026-01-15 13:18:47 | INFO     | func/test_llava.py:96 | run_test_llava | 32/625: A black and white dog sitting on a couch between two people.
+2919191 | 2026-01-15 13:18:49 | INFO     | func/test_llava.py:96 | run_test_llava | 33/625: A bench overlooking a body of water with mountains in the background.
+2919191 | 2026-01-15 13:18:51 | INFO     | func/test_llava.py:96 | run_test_llava | 34/625: A woman is petting a sheep while another sheep looks on.
+2919191 | 2026-01-15 13:18:54 | INFO     | func/test_llava.py:96 | run_test_llava | 35/625: A man wearing a hat and sunglasses is smiling.
+2919191 | 2026-01-15 13:18:56 | INFO     | func/test_llava.py:96 | run_test_llava | 36/625: A group of cows eating hay in a field.
+2919191 | 2026-01-15 13:18:58 | INFO     | func/test_llava.py:96 | run_test_llava | 37/625: A woman with tattoos and a skirt sitting on a bench.
+2919191 | 2026-01-15 13:19:01 | INFO     | func/test_llava.py:96 | run_test_llava | 38/625: Three zebras standing in a dirt field with rocks around them.
+2919191 | 2026-01-15 13:19:03 | INFO     | func/test_llava.py:96 | run_test_llava | 39/625: A man carrying a large pile of bananas on his head.
+2919191 | 2026-01-15 13:19:06 | INFO     | func/test_llava.py:96 | run_test_llava | 40/625: A pan of food with carrots, mushrooms, and onions in it.
+2919191 | 2026-01-15 13:19:08 | INFO     | func/test_llava.py:96 | run_test_llava | 41/625: A plate with a sandwich cut in half and a fork next to it.
+2919191 | 2026-01-15 13:19:11 | INFO     | func/test_llava.py:96 | run_test_llava | 42/625: A bride and groom cutting their wedding cake together.
+2919191 | 2026-01-15 13:19:13 | INFO     | func/test_llava.py:96 | run_test_llava | 43/625: A baby holding a toothbrush in its hand and looking at the camera.
+2919191 | 2026-01-15 13:19:15 | INFO     | func/test_llava.py:96 | run_test_llava | 44/625: A pizza with cheese and vegetables on a table.
+2919191 | 2026-01-15 13:19:18 | INFO     | func/test_llava.py:96 | run_test_llava | 45/625: A clock tower is on top of a building with a red brick exterior.
+2919191 | 2026-01-15 13:19:20 | INFO     | func/test_llava.py:96 | run_test_llava | 46/625: A clock tower is reflected in the windows of a tall building.
+2919191 | 2026-01-15 13:19:23 | INFO     | func/test_llava.py:96 | run_test_llava | 47/625: A man taking a picture of himself in a mirror.
+2919191 | 2026-01-15 13:19:25 | INFO     | func/test_llava.py:96 | run_test_llava | 48/625: A suitcase with stickers on it and a wicker basket on top of it.
+2919191 | 2026-01-15 13:19:28 | INFO     | func/test_llava.py:96 | run_test_llava | 49/625: A television is sitting on top of a wooden shelf.
+2919191 | 2026-01-15 13:19:30 | INFO     | func/test_llava.py:96 | run_test_llava | 50/625: A sheep is standing in the grass and looking at a tree.
+2919191 | 2026-01-15 13:19:33 | INFO     | func/test_llava.py:96 | run_test_llava | 51/625: A graffiti covered wall with a trash can and a newspaper dispenser.
+2919191 | 2026-01-15 13:19:35 | INFO     | func/test_llava.py:96 | run_test_llava | 52/625: A man and woman standing next to each other, both dressed in formal wear.
+2919191 | 2026-01-15 13:19:38 | INFO     | func/test_llava.py:96 | run_test_llava | 53/625: A dog with a frisbee in its mouth is running on a dirt field.
+2919191 | 2026-01-15 13:19:40 | INFO     | func/test_llava.py:96 | run_test_llava | 54/625: A baseball player in a white uniform is pitching a ball.
+2919191 | 2026-01-15 13:19:42 | INFO     | func/test_llava.py:96 | run_test_llava | 55/625: A woman eating a hot dog while walking down the street.
+2919191 | 2026-01-15 13:19:45 | INFO     | func/test_llava.py:96 | run_test_llava | 56/625: A slice of pizza on a white plate with a green border.
+2919191 | 2026-01-15 13:19:47 | INFO     | func/test_llava.py:96 | run_test_llava | 57/625: A woman wearing glasses and a black shirt is playing a video game.
+2919191 | 2026-01-15 13:19:49 | INFO     | func/test_llava.py:96 | run_test_llava | 58/625: A baseball player is swinging a bat at a ball.
+2919191 | 2026-01-15 13:19:52 | INFO     | func/test_llava.py:96 | run_test_llava | 59/625: A hand holding a cell phone with a screen displaying many icons.
+2919191 | 2026-01-15 13:19:54 | INFO     | func/test_llava.py:96 | run_test_llava | 60/625: A clock with a light on it is hanging on a wall.
+2919191 | 2026-01-15 13:19:57 | INFO     | func/test_llava.py:96 | run_test_llava | 61/625: A cat is standing next to a bicycle wheel.
+2919191 | 2026-01-15 13:19:59 | INFO     | func/test_llava.py:96 | run_test_llava | 62/625: A baseball player figurine is sitting on a desk next to a computer.
+2919191 | 2026-01-15 13:20:02 | INFO     | func/test_llava.py:96 | run_test_llava | 63/625: Baseball players sitting on a bench with their helmets on.
+2919191 | 2026-01-15 13:20:04 | INFO     | func/test_llava.py:96 | run_test_llava | 64/625: A group of people riding in the back of a truck.
+2919191 | 2026-01-15 13:20:06 | INFO     | func/test_llava.py:96 | run_test_llava | 65/625: A red pole with two parking meters on it.
+2919191 | 2026-01-15 13:20:09 | INFO     | func/test_llava.py:96 | run_test_llava | 66/625: A moose and a baby moose walking through the woods.
+2919191 | 2026-01-15 13:20:11 | INFO     | func/test_llava.py:96 | run_test_llava | 67/625: A man in a neon green hoodie holding a pink umbrella.
+2919191 | 2026-01-15 13:20:14 | INFO     | func/test_llava.py:96 | run_test_llava | 68/625: Two brown bears are fighting in the water.
+2919191 | 2026-01-15 13:20:16 | INFO     | func/test_llava.py:96 | run_test_llava | 69/625: A group of zebras walking together in a dirt field.
+2919191 | 2026-01-15 13:20:18 | INFO     | func/test_llava.py:96 | run_test_llava | 70/625: A person wearing a black jacket and skiing down a snowy hill.
+2919191 | 2026-01-15 13:20:21 | INFO     | func/test_llava.py:96 | run_test_llava | 71/625: A man is snowboarding down a snowy hill with a green pole.
+2919191 | 2026-01-15 13:20:23 | INFO     | func/test_llava.py:96 | run_test_llava | 72/625: A small office with a desk, computer, and refrigerator.
+2919191 | 2026-01-15 13:20:26 | INFO     | func/test_llava.py:96 | run_test_llava | 73/625: A room with a table and chairs and a fireplace.
+2919191 | 2026-01-15 13:20:28 | INFO     | func/test_llava.py:96 | run_test_llava | 74/625: Two women playing a video game together in a living room.
+2919191 | 2026-01-15 13:20:31 | INFO     | func/test_llava.py:96 | run_test_llava | 75/625: A baseball player is swinging a bat on a field.
+2919191 | 2026-01-15 13:20:33 | INFO     | func/test_llava.py:96 | run_test_llava | 76/625: A pizza with various toppings on a table with plates and glasses.
+2919191 | 2026-01-15 13:20:35 | INFO     | func/test_llava.py:96 | run_test_llava | 77/625: A plate of food with a glass of wine on the table.
+2919191 | 2026-01-15 13:20:38 | INFO     | func/test_llava.py:96 | run_test_llava | 78/625: A bathroom with a glass shower door and a toilet.
+2919191 | 2026-01-15 13:20:40 | INFO     | func/test_llava.py:96 | run_test_llava | 79/625: Two girls sitting on a bench in a park.
+2919191 | 2026-01-15 13:20:43 | INFO     | func/test_llava.py:96 | run_test_llava | 80/625: A herd of sheep grazing on a grassy hillside.
+2919191 | 2026-01-15 13:20:45 | INFO     | func/test_llava.py:96 | run_test_llava | 81/625: A train with its lights on is traveling down the tracks.
+2919191 | 2026-01-15 13:20:47 | INFO     | func/test_llava.py:96 | run_test_llava | 82/625: A group of boys in suits and ties sitting on the ground.
+2919191 | 2026-01-15 13:20:50 | INFO     | func/test_llava.py:96 | run_test_llava | 83/625: A group of children posing for a picture in front of a building.
+2919191 | 2026-01-15 13:20:52 | INFO     | func/test_llava.py:96 | run_test_llava | 84/625: A man and a woman playing frisbee on a sandy beach.
+2919191 | 2026-01-15 13:20:55 | INFO     | func/test_llava.py:96 | run_test_llava | 85/625: A pizza with a lot of cheese and noodles on it.
+2919191 | 2026-01-15 13:20:57 | INFO     | func/test_llava.py:96 | run_test_llava | 86/625: A young boy riding a skateboard with a man sitting on the ground behind him.
+2919191 | 2026-01-15 13:21:00 | INFO     | func/test_llava.py:96 | run_test_llava | 87/625: A hot dog with onions and a pickle on top of a bun.
+2919191 | 2026-01-15 13:21:02 | INFO     | func/test_llava.py:96 | run_test_llava | 88/625: A man surfing a wave in the ocean wearing a wetsuit.
+2919191 | 2026-01-15 13:21:04 | INFO     | func/test_llava.py:96 | run_test_llava | 89/625: A computer desk with two monitors and a keyboard and mouse.
+2919191 | 2026-01-15 13:21:07 | INFO     | func/test_llava.py:96 | run_test_llava | 90/625: A woman sits on a bench while a dog walks by her.
+2919191 | 2026-01-15 13:21:09 | INFO     | func/test_llava.py:96 | run_test_llava | 91/625: A computer desk with a keyboard and a mouse on it.
+2919191 | 2026-01-15 13:21:12 | INFO     | func/test_llava.py:96 | run_test_llava | 92/625: A clock tower is lit up at night with a castle in the background.
+2919191 | 2026-01-15 13:21:14 | INFO     | func/test_llava.py:96 | run_test_llava | 93/625: A group of people sitting around a table with plates of food and drinks.
+2919191 | 2026-01-15 13:21:16 | INFO     | func/test_llava.py:96 | run_test_llava | 94/625: A bathroom with a toilet and a shower stall.
+2919191 | 2026-01-15 13:21:19 | INFO     | func/test_llava.py:96 | run_test_llava | 95/625: A group of people are standing around a motorcycle that is being washed.
+2919191 | 2026-01-15 13:21:21 | INFO     | func/test_llava.py:96 | run_test_llava | 96/625: A small bird perched on a purple bench in a park.
+2919191 | 2026-01-15 13:21:24 | INFO     | func/test_llava.py:96 | run_test_llava | 97/625: A man and woman sitting on a red bench by a lake.
+2919191 | 2026-01-15 13:21:26 | INFO     | func/test_llava.py:96 | run_test_llava | 98/625: A flock of birds flying over a beach with the sun setting in the background.
+2919191 | 2026-01-15 13:21:29 | INFO     | func/test_llava.py:96 | run_test_llava | 99/625: A stop sign with a note taped to it that says "all vehicles must not proceed further".
+2919191 | 2026-01-15 13:21:31 | INFO     | func/test_llava.py:96 | run_test_llava | 100/625: A black and brown dog with a chain on its neck.
+2919191 | 2026-01-15 13:21:33 | INFO     | func/test_llava.py:96 | run_test_llava | 101/625: A man is jumping in the air to catch a frisbee on the beach.
+2919191 | 2026-01-15 13:21:36 | INFO     | func/test_llava.py:96 | run_test_llava | 102/625: A pan of food with a carrot, apple, potato and carrot on a stove.
+2919191 | 2026-01-15 13:21:38 | INFO     | func/test_llava.py:96 | run_test_llava | 103/625: A man with glasses eating a hot dog with mustard and ketchup.
+2919191 | 2026-01-15 13:21:41 | INFO     | func/test_llava.py:96 | run_test_llava | 104/625: A man carrying a surfboard walks along the beach.
+2919191 | 2026-01-15 13:21:43 | INFO     | func/test_llava.py:96 | run_test_llava | 105/625: A man is laying on the beach with his legs crossed.
+2919191 | 2026-01-15 13:21:46 | INFO     | func/test_llava.py:96 | run_test_llava | 106/625: A woman standing in a kitchen preparing food and drinks.
+2919191 | 2026-01-15 13:21:48 | INFO     | func/test_llava.py:96 | run_test_llava | 107/625: Two cell phones are sitting on a table, one is a Nokia and the other is a Nokia.
+2919191 | 2026-01-15 13:21:51 | INFO     | func/test_llava.py:96 | run_test_llava | 108/625: Two children are standing next to a large white teddy bear.
+2919191 | 2026-01-15 13:21:53 | INFO     | func/test_llava.py:96 | run_test_llava | 109/625: A black bicycle is parked next to a bed with a blanket on it.
+2919191 | 2026-01-15 13:21:56 | INFO     | func/test_llava.py:96 | run_test_llava | 110/625: A bathroom with a toilet and a shower stall.
+2919191 | 2026-01-15 13:21:58 | INFO     | func/test_llava.py:96 | run_test_llava | 111/625: A large commercial airplane flying through a gray sky.
+2919191 | 2026-01-15 13:22:01 | INFO     | func/test_llava.py:96 | run_test_llava | 112/625: A double decker bus is parked in a field with a tent on the back.
+2919191 | 2026-01-15 13:22:03 | INFO     | func/test_llava.py:96 | run_test_llava | 113/625: A bird with a yellow beak sitting on a branch.
+2919191 | 2026-01-15 13:22:05 | INFO     | func/test_llava.py:96 | run_test_llava | 114/625: A man is holding a rope to an elephant that is inside a trailer.
+2919191 | 2026-01-15 13:22:08 | INFO     | func/test_llava.py:96 | run_test_llava | 115/625: A young boy wearing a hat is sitting on a bed and using a laptop.
+2919191 | 2026-01-15 13:22:10 | INFO     | func/test_llava.py:96 | run_test_llava | 116/625: A group of zebras standing in a field of grass.
+2919191 | 2026-01-15 13:22:13 | INFO     | func/test_llava.py:96 | run_test_llava | 117/625: A man wearing a helmet and ski gear is skiing down a snowy slope.
+2919191 | 2026-01-15 13:22:15 | INFO     | func/test_llava.py:96 | run_test_llava | 118/625: A group of people working in a kitchen, preparing food and drinks.
+2919191 | 2026-01-15 13:22:17 | INFO     | func/test_llava.py:96 | run_test_llava | 119/625: A man is reading a magazine in a dark room.
+2919191 | 2026-01-15 13:22:20 | INFO     | func/test_llava.py:96 | run_test_llava | 120/625: A woman playing tennis on a court with a tennis racket.
+2919191 | 2026-01-15 13:22:22 | INFO     | func/test_llava.py:96 | run_test_llava | 121/625: A tennis player walking on the court with a crowd watching
+2919191 | 2026-01-15 13:22:25 | INFO     | func/test_llava.py:96 | run_test_llava | 122/625: A microwave oven with a glass door and a light inside.
+2919191 | 2026-01-15 13:22:27 | INFO     | func/test_llava.py:96 | run_test_llava | 123/625: A plate of food with a fork and a bowl of food with a sausage and tomato.
+2919191 | 2026-01-15 13:22:30 | INFO     | func/test_llava.py:96 | run_test_llava | 124/625: A bathroom with a toilet and a bathtub with a cat sitting in front of it.
+2919191 | 2026-01-15 13:22:32 | INFO     | func/test_llava.py:96 | run_test_llava | 125/625: A cat sitting on top of a car in a garage.
+2919191 | 2026-01-15 13:22:34 | INFO     | func/test_llava.py:96 | run_test_llava | 126/625: A pizza with a motorcycle toy on top of it.
+2919191 | 2026-01-15 13:22:37 | INFO     | func/test_llava.py:96 | run_test_llava | 127/625: A bus is parked in front of a building at night.
+2919191 | 2026-01-15 13:22:39 | INFO     | func/test_llava.py:96 | run_test_llava | 128/625: A group of sheep standing in the snow behind a fence.
+2919191 | 2026-01-15 13:22:41 | INFO     | func/test_llava.py:96 | run_test_llava | 129/625: A bus is parked on the side of the road with a red car behind it.
+2919191 | 2026-01-15 13:22:44 | INFO     | func/test_llava.py:96 | run_test_llava | 130/625: A black cat wearing a pirate hat is laying in a box.
+2919191 | 2026-01-15 13:22:46 | INFO     | func/test_llava.py:96 | run_test_llava | 131/625: A train with the letters BNSF on the side of it.
+2919191 | 2026-01-15 13:22:49 | INFO     | func/test_llava.py:96 | run_test_llava | 132/625: A herd of cattle grazing in a mountain valley.
+2919191 | 2026-01-15 13:22:51 | INFO     | func/test_llava.py:96 | run_test_llava | 133/625: A cat is laying on a desk next to a laptop computer.
+2919191 | 2026-01-15 13:22:53 | INFO     | func/test_llava.py:96 | run_test_llava | 134/625: An elephant with a man on its back and a stick in its mouth.
+2919191 | 2026-01-15 13:22:56 | INFO     | func/test_llava.py:96 | run_test_llava | 135/625: Three people riding horses on a beach with the ocean in the background.
+2919191 | 2026-01-15 13:22:58 | INFO     | func/test_llava.py:96 | run_test_llava | 136/625: A plate of food with meat, potatoes, and vegetables on a table.
+2919191 | 2026-01-15 13:23:01 | INFO     | func/test_llava.py:96 | run_test_llava | 137/625: Two cats are laying on a desk next to a computer monitor.
+2919191 | 2026-01-15 13:23:03 | INFO     | func/test_llava.py:96 | run_test_llava | 138/625: A man surfing on a wave in the ocean
+2919191 | 2026-01-15 13:23:05 | INFO     | func/test_llava.py:96 | run_test_llava | 139/625: A man playing tennis on a court with a crowd watching.
+2919191 | 2026-01-15 13:23:08 | INFO     | func/test_llava.py:96 | run_test_llava | 140/625: A baseball player is at the plate getting ready to hit the ball.
+2919191 | 2026-01-15 13:23:10 | INFO     | func/test_llava.py:96 | run_test_llava | 141/625: A computer desk with a keyboard, mouse, and monitor on it.
+2919191 | 2026-01-15 13:23:13 | INFO     | func/test_llava.py:96 | run_test_llava | 142/625: A vase of flowers with a green stem and yellow flowers.
+2919191 | 2026-01-15 13:23:15 | INFO     | func/test_llava.py:96 | run_test_llava | 143/625: A man in a military uniform is looking at his cell phone.
+2919191 | 2026-01-15 13:23:17 | INFO     | func/test_llava.py:96 | run_test_llava | 144/625: A woman is holding a watermelon while standing next to a motorcycle.
+2919191 | 2026-01-15 13:23:20 | INFO     | func/test_llava.py:96 | run_test_llava | 145/625: A bus with a green and yellow interior.
+2919191 | 2026-01-15 13:23:22 | INFO     | func/test_llava.py:96 | run_test_llava | 146/625: Two vases with animal faces on them are sitting on a table.
+2919191 | 2026-01-15 13:23:25 | INFO     | func/test_llava.py:96 | run_test_llava | 147/625: A train is parked at a station with a black and white photo effect.
+2919191 | 2026-01-15 13:23:27 | INFO     | func/test_llava.py:96 | run_test_llava | 148/625: A train is traveling down the tracks in front of a railroad crossing.
+2919191 | 2026-01-15 13:23:30 | INFO     | func/test_llava.py:96 | run_test_llava | 149/625: A woman is sitting in the driver's seat of a yellow truck.
+2919191 | 2026-01-15 13:23:32 | INFO     | func/test_llava.py:96 | run_test_llava | 150/625: A large crowd of people are standing on a grassy hill overlooking a body of water.
+2919191 | 2026-01-15 13:23:34 | INFO     | func/test_llava.py:96 | run_test_llava | 151/625: A small black horse standing in a grassy field.
+2919191 | 2026-01-15 13:23:37 | INFO     | func/test_llava.py:96 | run_test_llava | 152/625: A woman riding a horse in a field with a fence in the background.
+2919191 | 2026-01-15 13:23:39 | INFO     | func/test_llava.py:96 | run_test_llava | 153/625: A skateboarder is riding a skateboard on a ramp.
+2919191 | 2026-01-15 13:23:42 | INFO     | func/test_llava.py:96 | run_test_llava | 154/625: A grill with a bunch of hot dogs and sausages on it.
+2919191 | 2026-01-15 13:23:44 | INFO     | func/test_llava.py:96 | run_test_llava | 155/625: Two people surfing on a wave in the ocean.
+2919191 | 2026-01-15 13:23:47 | INFO     | func/test_llava.py:96 | run_test_llava | 156/625: Two women playing a video game with a man watching them.
+2919191 | 2026-01-15 13:23:49 | INFO     | func/test_llava.py:96 | run_test_llava | 157/625: A large black clock on a pole in front of a building.
+2919191 | 2026-01-15 13:23:52 | INFO     | func/test_llava.py:96 | run_test_llava | 158/625: A clock on the side of a building that says KeyBank.
+2919191 | 2026-01-15 13:23:54 | INFO     | func/test_llava.py:96 | run_test_llava | 159/625: A kitchen with a stove, microwave, and refrigerator.
+2919191 | 2026-01-15 13:23:56 | INFO     | func/test_llava.py:96 | run_test_llava | 160/625: A large brick building with a clock tower and a steeple.
+2919191 | 2026-01-15 13:23:59 | INFO     | func/test_llava.py:96 | run_test_llava | 161/625: A bench is sitting on a sidewalk next to a bridge.
+2919191 | 2026-01-15 13:24:01 | INFO     | func/test_llava.py:96 | run_test_llava | 162/625: Two small birds standing on a table next to a plate of food.
+2919191 | 2026-01-15 13:24:04 | INFO     | func/test_llava.py:96 | run_test_llava | 163/625: A yellow pole with a sign that says "walk with care" on it.
+2919191 | 2026-01-15 13:24:06 | INFO     | func/test_llava.py:96 | run_test_llava | 164/625: Two elephants standing in a grassy area with trees in the background.
+2919191 | 2026-01-15 13:24:09 | INFO     | func/test_llava.py:96 | run_test_llava | 165/625: A group of people holding frisbees in a field.
+2919191 | 2026-01-15 13:24:11 | INFO     | func/test_llava.py:96 | run_test_llava | 166/625: A plate of broccoli and a plate of noodles are on a table.
+2919191 | 2026-01-15 13:24:13 | INFO     | func/test_llava.py:96 | run_test_llava | 167/625: A woman wearing a helmet and ski gear is standing on a snowy slope.
+2919191 | 2026-01-15 13:24:16 | INFO     | func/test_llava.py:96 | run_test_llava | 168/625: A plate of food with a sandwich, tomatoes, pickles, and fries.
+2919191 | 2026-01-15 13:24:18 | INFO     | func/test_llava.py:96 | run_test_llava | 169/625: A lamp and a table with a glass on it.
+2919191 | 2026-01-15 13:24:20 | INFO     | func/test_llava.py:96 | run_test_llava | 170/625: A living room with a green wall and a white table.
+2919191 | 2026-01-15 13:24:23 | INFO     | func/test_llava.py:96 | run_test_llava | 171/625: A baseball player swinging a bat at a ball.
+2919191 | 2026-01-15 13:24:25 | INFO     | func/test_llava.py:96 | run_test_llava | 172/625: A woman sitting at a table with a laptop and a green mouse.
+2919191 | 2026-01-15 13:24:28 | INFO     | func/test_llava.py:96 | run_test_llava | 173/625: A plate of food with eggs, bacon, potatoes, and strawberries.
+2919191 | 2026-01-15 13:24:30 | INFO     | func/test_llava.py:96 | run_test_llava | 174/625: A dog standing in a bathroom next to a toilet.
+2919191 | 2026-01-15 13:24:33 | INFO     | func/test_llava.py:96 | run_test_llava | 175/625: A man riding a motorcycle in front of a bus and a car.
+2919191 | 2026-01-15 13:24:35 | INFO     | func/test_llava.py:96 | run_test_llava | 176/625: A sheep is laying down next to a white sheep in a cage.
+2919191 | 2026-01-15 13:24:38 | INFO     | func/test_llava.py:96 | run_test_llava | 177/625: A black swan with a red beak is standing in the water.
+2919191 | 2026-01-15 13:24:40 | INFO     | func/test_llava.py:96 | run_test_llava | 178/625: Two cats are laying on a bed with a blanket.
+2919191 | 2026-01-15 13:24:43 | INFO     | func/test_llava.py:96 | run_test_llava | 179/625: A car is stopped on the road as an elephant walks by.
+2919191 | 2026-01-15 13:24:45 | INFO     | func/test_llava.py:96 | run_test_llava | 180/625: A group of people are sitting on the beach and a man is standing behind them.
+2919191 | 2026-01-15 13:24:47 | INFO     | func/test_llava.py:96 | run_test_llava | 181/625: A zebra standing in a rocky area with a tree in the background.
+2919191 | 2026-01-15 13:24:50 | INFO     | func/test_llava.py:96 | run_test_llava | 182/625: A large orange sitting on a parking lot.
+2919191 | 2026-01-15 13:24:52 | INFO     | func/test_llava.py:96 | run_test_llava | 183/625: A fish tank with a variety of fish and coral.
+2919191 | 2026-01-15 13:24:55 | INFO     | func/test_llava.py:96 | run_test_llava | 184/625: A person is riding a skateboard on a wooden platform.
+2919191 | 2026-01-15 13:24:57 | INFO     | func/test_llava.py:96 | run_test_llava | 185/625: A woman with tattoos is laying on a bed.
+2919191 | 2026-01-15 13:24:59 | INFO     | func/test_llava.py:96 | run_test_llava | 186/625: A pizza with a lot of sauce and cheese on a white plate.
+2919191 | 2026-01-15 13:25:02 | INFO     | func/test_llava.py:96 | run_test_llava | 187/625: A baseball player is swinging a bat in front of a crowd of fans.
+2919191 | 2026-01-15 13:25:04 | INFO     | func/test_llava.py:96 | run_test_llava | 188/625: A woman in a blue shirt is talking on a cell phone.
+2919191 | 2026-01-15 13:25:07 | INFO     | func/test_llava.py:96 | run_test_llava | 189/625: A cell phone, a pair of scissors, and a coffee mug on a table.
+2919191 | 2026-01-15 13:25:09 | INFO     | func/test_llava.py:96 | run_test_llava | 190/625: A boat is being lifted out of the water by a crane.
+2919191 | 2026-01-15 13:25:12 | INFO     | func/test_llava.py:96 | run_test_llava | 191/625: A pink toilet with a white seat and lid.
+2919191 | 2026-01-15 13:25:14 | INFO     | func/test_llava.py:96 | run_test_llava | 192/625: A tree with a bunch of flowers on it.
+2919191 | 2026-01-15 13:25:17 | INFO     | func/test_llava.py:96 | run_test_llava | 193/625: A white dog looking out of a car window at a traffic light.
+2919191 | 2026-01-15 13:25:19 | INFO     | func/test_llava.py:96 | run_test_llava | 194/625: A giraffe standing in a field of tall grass and bushes.
+2919191 | 2026-01-15 13:25:21 | INFO     | func/test_llava.py:96 | run_test_llava | 195/625: A woman in a red dress is cutting a cake with a knife.
+2919191 | 2026-01-15 13:25:24 | INFO     | func/test_llava.py:96 | run_test_llava | 196/625: A man riding a horse with a dog walking beside him.
+2919191 | 2026-01-15 13:25:26 | INFO     | func/test_llava.py:96 | run_test_llava | 197/625: A man in a suit and tie stands next to a bicycle.
+2919191 | 2026-01-15 13:25:29 | INFO     | func/test_llava.py:96 | run_test_llava | 198/625: A young girl is playing with a frisbee in a park.
+2919191 | 2026-01-15 13:25:31 | INFO     | func/test_llava.py:96 | run_test_llava | 199/625: A woman riding a horse on a grassy hillside with mountains in the background.
+2919191 | 2026-01-15 13:25:34 | INFO     | func/test_llava.py:96 | run_test_llava | 200/625: A person is skiing in the air with a parachute on.
+2919191 | 2026-01-15 13:25:36 | INFO     | func/test_llava.py:96 | run_test_llava | 201/625: A man in a green and black snow suit is parasailing over the snow.
+2919191 | 2026-01-15 13:25:39 | INFO     | func/test_llava.py:96 | run_test_llava | 202/625: A man holding a surfboard and a boogie board on the beach.
+2919191 | 2026-01-15 13:25:41 | INFO     | func/test_llava.py:96 | run_test_llava | 203/625: A man playing tennis on a court with a tennis racket and ball.
+2919191 | 2026-01-15 13:25:43 | INFO     | func/test_llava.py:96 | run_test_llava | 204/625: A living room with a couch, chair, and table.
+2919191 | 2026-01-15 13:25:46 | INFO     | func/test_llava.py:96 | run_test_llava | 205/625: A stainless steel stove with a pot on the burner and a pot on the counter.
+2919191 | 2026-01-15 13:25:48 | INFO     | func/test_llava.py:96 | run_test_llava | 206/625: A bathroom with a white toilet and a white bathtub.
+2919191 | 2026-01-15 13:25:51 | INFO     | func/test_llava.py:96 | run_test_llava | 207/625: A man and a woman on a motorcycle in the woods.
+2919191 | 2026-01-15 13:25:53 | INFO     | func/test_llava.py:96 | run_test_llava | 208/625: A couple sitting on a bench overlooking the ocean.
+2919191 | 2026-01-15 13:25:55 | INFO     | func/test_llava.py:96 | run_test_llava | 209/625: A bird sitting on a ledge in front of a window overlooking a lake.
+2919191 | 2026-01-15 13:25:58 | INFO     | func/test_llava.py:96 | run_test_llava | 210/625: A street sign that says 8th ave and 8th st.
+2919191 | 2026-01-15 13:26:00 | INFO     | func/test_llava.py:96 | run_test_llava | 211/625: A man is standing on a boat with a surfboard and a guitar.
+2919191 | 2026-01-15 13:26:03 | INFO     | func/test_llava.py:96 | run_test_llava | 212/625: A man sitting on a bench with an umbrella over his head.
+2919191 | 2026-01-15 13:26:05 | INFO     | func/test_llava.py:96 | run_test_llava | 213/625: A man riding a bicycle with a cart attached to it.
+2919191 | 2026-01-15 13:26:08 | INFO     | func/test_llava.py:96 | run_test_llava | 214/625: Three people sitting on a log in the woods, holding frisbees.
+2919191 | 2026-01-15 13:26:10 | INFO     | func/test_llava.py:96 | run_test_llava | 215/625: A tree with a bunch of oranges on it.
+2919191 | 2026-01-15 13:26:12 | INFO     | func/test_llava.py:96 | run_test_llava | 216/625: A basket of carrots and a basket of broccoli on a table.
+2919191 | 2026-01-15 13:26:15 | INFO     | func/test_llava.py:96 | run_test_llava | 217/625: A woman in a military uniform is serving hot dogs to people.
+2919191 | 2026-01-15 13:26:17 | INFO     | func/test_llava.py:96 | run_test_llava | 218/625: A plate of food with toast, eggs, and corn on the cob.
+2919191 | 2026-01-15 13:26:20 | INFO     | func/test_llava.py:96 | run_test_llava | 219/625: A young boy holding a tennis racket and ball on a tennis court.
+2919191 | 2026-01-15 13:26:22 | INFO     | func/test_llava.py:96 | run_test_llava | 220/625: A baseball player is swinging a bat at a ball.
+2919191 | 2026-01-15 13:26:24 | INFO     | func/test_llava.py:96 | run_test_llava | 221/625: A large brick building with a clock tower and a blue sky.
+2919191 | 2026-01-15 13:26:27 | INFO     | func/test_llava.py:96 | run_test_llava | 222/625: A man sitting at a table with a plate of food and a glass of water.
+2919191 | 2026-01-15 13:26:29 | INFO     | func/test_llava.py:96 | run_test_llava | 223/625: A group of people riding bikes down a street in the city.
+2919191 | 2026-01-15 13:26:32 | INFO     | func/test_llava.py:96 | run_test_llava | 224/625: A toilet with a silver lid and a silver handle.
+2919191 | 2026-01-15 13:26:34 | INFO     | func/test_llava.py:96 | run_test_llava | 225/625: A motorcycle rider on a highway with a mountain range in the background.
+2919191 | 2026-01-15 13:26:37 | INFO     | func/test_llava.py:96 | run_test_llava | 226/625: A bird is perched on a yellow and green chair.
+2919191 | 2026-01-15 13:26:39 | INFO     | func/test_llava.py:96 | run_test_llava | 227/625: A group of people standing on a river bank with a herd of cattle in the background.
+2919191 | 2026-01-15 13:26:42 | INFO     | func/test_llava.py:96 | run_test_llava | 228/625: A bed with a yellow and white comforter and a pile of newspapers on it.
+2919191 | 2026-01-15 13:26:44 | INFO     | func/test_llava.py:96 | run_test_llava | 229/625: Two men posing for a picture with their arms around each other.
+2919191 | 2026-01-15 13:26:46 | INFO     | func/test_llava.py:96 | run_test_llava | 230/625: A group of people standing in a field with frisbees.
+2919191 | 2026-01-15 13:26:49 | INFO     | func/test_llava.py:96 | run_test_llava | 231/625: A banana and a piece of paper on a table.
+2919191 | 2026-01-15 13:26:51 | INFO     | func/test_llava.py:96 | run_test_llava | 232/625: A tray of food with a sandwich, soup, and dessert.
+2919191 | 2026-01-15 13:26:54 | INFO     | func/test_llava.py:96 | run_test_llava | 233/625: A man is skateboarding in a parking lot with a fence in the background.
+2919191 | 2026-01-15 13:26:56 | INFO     | func/test_llava.py:96 | run_test_llava | 234/625: A woman with glasses is smiling and holding a plate with a piece of chocolate cake on it.
+2919191 | 2026-01-15 13:26:59 | INFO     | func/test_llava.py:96 | run_test_llava | 235/625: A woman holding a tennis racket on a tennis court.
+2919191 | 2026-01-15 13:27:01 | INFO     | func/test_llava.py:96 | run_test_llava | 236/625: A living room with a fireplace and a television.
+2919191 | 2026-01-15 13:27:04 | INFO     | func/test_llava.py:96 | run_test_llava | 237/625: A laptop computer sitting on a desk next to a lamp.
+2919191 | 2026-01-15 13:27:06 | INFO     | func/test_llava.py:96 | run_test_llava | 238/625: A young girl standing in front of a refrigerator in a kitchen.
+2919191 | 2026-01-15 13:27:08 | INFO     | func/test_llava.py:96 | run_test_llava | 239/625: A sandwich and a cup of coffee sitting on a table.
+2919191 | 2026-01-15 13:27:11 | INFO     | func/test_llava.py:96 | run_test_llava | 240/625: A bathroom with a toilet and a bathtub.
+2919191 | 2026-01-15 13:27:13 | INFO     | func/test_llava.py:96 | run_test_llava | 241/625: A sheriff riding a motorcycle in a parade with a crowd of people behind him.
+2919191 | 2026-01-15 13:27:16 | INFO     | func/test_llava.py:96 | run_test_llava | 242/625: A busy street with cars and a bicycle rider going through a red light.
+2919191 | 2026-01-15 13:27:18 | INFO     | func/test_llava.py:96 | run_test_llava | 243/625: A man standing on the sidewalk next to a red double decker bus.
+2919191 | 2026-01-15 13:27:21 | INFO     | func/test_llava.py:96 | run_test_llava | 244/625: A man and woman dressed in costumes pose for a picture.
+2919191 | 2026-01-15 13:27:23 | INFO     | func/test_llava.py:96 | run_test_llava | 245/625: A train is parked at a station with people waiting to board.
+2919191 | 2026-01-15 13:27:25 | INFO     | func/test_llava.py:96 | run_test_llava | 246/625: Two men shake hands in a room full of people and tables.
+2919191 | 2026-01-15 13:27:28 | INFO     | func/test_llava.py:96 | run_test_llava | 247/625: Two women playing frisbee in a park with a car in the background.
+2919191 | 2026-01-15 13:27:30 | INFO     | func/test_llava.py:96 | run_test_llava | 248/625: A bunch of bananas hanging from a tree.
+2919191 | 2026-01-15 13:27:33 | INFO     | func/test_llava.py:96 | run_test_llava | 249/625: A man is riding a skateboard on a cement block.
+2919191 | 2026-01-15 13:27:35 | INFO     | func/test_llava.py:96 | run_test_llava | 250/625: A rugby player is lifted off the ground by his teammates.
+2919191 | 2026-01-15 13:27:38 | INFO     | func/test_llava.py:96 | run_test_llava | 251/625: A young girl is riding a wave on a surfboard.
+2919191 | 2026-01-15 13:27:40 | INFO     | func/test_llava.py:96 | run_test_llava | 252/625: Two computer monitors are sitting on a desk with a keyboard and mouse.
+2919191 | 2026-01-15 13:27:42 | INFO     | func/test_llava.py:96 | run_test_llava | 253/625: A man in a black shirt and green helmet is swinging a baseball bat.
+2919191 | 2026-01-15 13:27:45 | INFO     | func/test_llava.py:96 | run_test_llava | 254/625: A black refrigerator is sitting in a room that is under construction.
+2919191 | 2026-01-15 13:27:47 | INFO     | func/test_llava.py:96 | run_test_llava | 255/625: A person is getting a tattoo while holding a teddy bear.
+2919191 | 2026-01-15 13:27:50 | INFO     | func/test_llava.py:96 | run_test_llava | 256/625: A bathroom with a sink and a mirror with a reflection of a laptop on it.
+2919191 | 2026-01-15 13:27:52 | INFO     | func/test_llava.py:96 | run_test_llava | 257/625: A man holding a bunch of bananas in front of a wooden structure.
+2919191 | 2026-01-15 13:27:55 | INFO     | func/test_llava.py:96 | run_test_llava | 258/625: Two giraffes standing in a field with trees in the background.
+2919191 | 2026-01-15 13:27:57 | INFO     | func/test_llava.py:96 | run_test_llava | 259/625: A street with a red brick building and a fire hydrant.
+2919191 | 2026-01-15 13:28:00 | INFO     | func/test_llava.py:96 | run_test_llava | 260/625: A parking meter is located next to a bench and a body of water.
+2919191 | 2026-01-15 13:28:02 | INFO     | func/test_llava.py:96 | run_test_llava | 261/625: A man wearing a blue and white striped shirt.
+2919191 | 2026-01-15 13:28:04 | INFO     | func/test_llava.py:96 | run_test_llava | 262/625: A dog is running through a forest with a frisbee in its mouth.
+2919191 | 2026-01-15 13:28:07 | INFO     | func/test_llava.py:96 | run_test_llava | 263/625: A zebra looking at another zebra while eating from a trough.
+2919191 | 2026-01-15 13:28:09 | INFO     | func/test_llava.py:96 | run_test_llava | 264/625: A man is in the air on a snowboard, performing a trick.
+2919191 | 2026-01-15 13:28:12 | INFO     | func/test_llava.py:96 | run_test_llava | 265/625: A man holding a tray of hot dogs and peppers.
+2919191 | 2026-01-15 13:28:14 | INFO     | func/test_llava.py:96 | run_test_llava | 266/625: A man holding a tennis racket and looking down at his shirt.
+2919191 | 2026-01-15 13:28:16 | INFO     | func/test_llava.py:96 | run_test_llava | 267/625: A man playing tennis with a red racket in his hand.
+2919191 | 2026-01-15 13:28:19 | INFO     | func/test_llava.py:96 | run_test_llava | 268/625: A kite is flying in the sky with a blue sky in the background.
+2919191 | 2026-01-15 13:28:21 | INFO     | func/test_llava.py:96 | run_test_llava | 269/625: A person holding a cell phone with the back removed.
+2919191 | 2026-01-15 13:28:24 | INFO     | func/test_llava.py:96 | run_test_llava | 270/625: A container of rice, meat, and greens.
+2919191 | 2026-01-15 13:28:26 | INFO     | func/test_llava.py:96 | run_test_llava | 271/625: A bathroom with two urinals and a sink.
+2919191 | 2026-01-15 13:28:29 | INFO     | func/test_llava.py:96 | run_test_llava | 272/625: A man on a motorcycle is waving to a man on a motorcycle.
+2919191 | 2026-01-15 13:28:31 | INFO     | func/test_llava.py:96 | run_test_llava | 273/625: A person shearing a sheep with a pair of shears.
+2919191 | 2026-01-15 13:28:33 | INFO     | func/test_llava.py:96 | run_test_llava | 274/625: A stop sign is visible through the window of a bus.
+2919191 | 2026-01-15 13:28:36 | INFO     | func/test_llava.py:96 | run_test_llava | 275/625: A man sitting on a step with a stick in his hand and a flock of birds around him.
+2919191 | 2026-01-15 13:28:38 | INFO     | func/test_llava.py:96 | run_test_llava | 276/625: A woman sitting on the ground with a dog and a black dog.
+2919191 | 2026-01-15 13:28:41 | INFO     | func/test_llava.py:96 | run_test_llava | 277/625: A herd of zebras and horses grazing in a field.
+2919191 | 2026-01-15 13:28:43 | INFO     | func/test_llava.py:96 | run_test_llava | 278/625: A man skiing down a snowy mountain with trees in the background.
+2919191 | 2026-01-15 13:28:45 | INFO     | func/test_llava.py:96 | run_test_llava | 279/625: A plate of food with meat, vegetables, and fruit on it.
+2919191 | 2026-01-15 13:28:48 | INFO     | func/test_llava.py:96 | run_test_llava | 280/625: A group of young men holding surfboards in front of a camera.
+2919191 | 2026-01-15 13:28:50 | INFO     | func/test_llava.py:96 | run_test_llava | 281/625: A woman playing tennis on a court with a tennis racket in her hand.
+2919191 | 2026-01-15 13:28:53 | INFO     | func/test_llava.py:96 | run_test_llava | 282/625: A man sitting in a chair with a towel over his head.
+2919191 | 2026-01-15 13:28:55 | INFO     | func/test_llava.py:96 | run_test_llava | 283/625: A man is playing frisbee on a beach with a blue sky in the background.
+2919191 | 2026-01-15 13:28:58 | INFO     | func/test_llava.py:96 | run_test_llava | 284/625: A clock is reflected in a window, with a bicycle rack in the background.
+2919191 | 2026-01-15 13:29:00 | INFO     | func/test_llava.py:96 | run_test_llava | 285/625: A man holding a glass of wine and a towel in a bar.
+2919191 | 2026-01-15 13:29:03 | INFO     | func/test_llava.py:96 | run_test_llava | 286/625: A man riding a motorcycle on a busy street with cars and buses.
+2919191 | 2026-01-15 13:29:05 | INFO     | func/test_llava.py:96 | run_test_llava | 287/625: A man riding a motorcycle with a box on the back.
+2919191 | 2026-01-15 13:29:08 | INFO     | func/test_llava.py:96 | run_test_llava | 288/625: A small kitten sitting on a wooden bench.
+2919191 | 2026-01-15 13:29:10 | INFO     | func/test_llava.py:96 | run_test_llava | 289/625: A black and white dog sitting on a sidewalk next to a fire hydrant.
+2919191 | 2026-01-15 13:29:13 | INFO     | func/test_llava.py:96 | run_test_llava | 290/625: A woman and a man are sitting in a small space with a table and a bed.
+2919191 | 2026-01-15 13:29:15 | INFO     | func/test_llava.py:96 | run_test_llava | 291/625: A woman standing next to a rock wall with a cat on it.
+2919191 | 2026-01-15 13:29:17 | INFO     | func/test_llava.py:96 | run_test_llava | 292/625: A woman sitting at a table with a drink in front of her.
+2919191 | 2026-01-15 13:29:20 | INFO     | func/test_llava.py:96 | run_test_llava | 293/625: Two women are pulling a suitcase down a sidewalk.
+2919191 | 2026-01-15 13:29:22 | INFO     | func/test_llava.py:96 | run_test_llava | 294/625: Two zebras running through a field of tall grass.
+2919191 | 2026-01-15 13:29:25 | INFO     | func/test_llava.py:96 | run_test_llava | 295/625: A woman is walking a horse on a leash in a dirt field.
+2919191 | 2026-01-15 13:29:27 | INFO     | func/test_llava.py:96 | run_test_llava | 296/625: A toy storm trooper is standing on a skateboard.
+2919191 | 2026-01-15 13:29:29 | INFO     | func/test_llava.py:96 | run_test_llava | 297/625: A laptop computer is open on a bed with a television in the background.
+2919191 | 2026-01-15 13:29:32 | INFO     | func/test_llava.py:96 | run_test_llava | 298/625: A young boy holding a Nintendo Wii game controller.
+2919191 | 2026-01-15 13:29:34 | INFO     | func/test_llava.py:96 | run_test_llava | 299/625: A colorful kite is flying in the sky over a city.
+2919191 | 2026-01-15 13:29:37 | INFO     | func/test_llava.py:96 | run_test_llava | 300/625: Two men walking up a flight of stairs in front of a building.
+2919191 | 2026-01-15 13:29:39 | INFO     | func/test_llava.py:96 | run_test_llava | 301/625: A silver watch sitting on top of a stack of CDs.
+2919191 | 2026-01-15 13:29:42 | INFO     | func/test_llava.py:96 | run_test_llava | 302/625: A group of people sitting around a table with plates of food and drinks.
+2919191 | 2026-01-15 13:29:44 | INFO     | func/test_llava.py:96 | run_test_llava | 303/625: A small bathroom with a toilet and a sink.
+2919191 | 2026-01-15 13:29:46 | INFO     | func/test_llava.py:96 | run_test_llava | 304/625: Two men standing under an orange umbrella at a street corner.
+2919191 | 2026-01-15 13:29:49 | INFO     | func/test_llava.py:96 | run_test_llava | 305/625: A giraffe standing in front of a fence and a rock.
+2919191 | 2026-01-15 13:29:51 | INFO     | func/test_llava.py:96 | run_test_llava | 306/625: Two giraffes are standing next to each other in a zoo.
+2919191 | 2026-01-15 13:29:53 | INFO     | func/test_llava.py:96 | run_test_llava | 307/625: A woman and a cat eating pizza together.
+2919191 | 2026-01-15 13:29:56 | INFO     | func/test_llava.py:96 | run_test_llava | 308/625: A man with a beard and a green tie sitting in a chair.
+2919191 | 2026-01-15 13:29:58 | INFO     | func/test_llava.py:96 | run_test_llava | 309/625: A large brown bear standing on a rocky surface.
+2919191 | 2026-01-15 13:30:01 | INFO     | func/test_llava.py:96 | run_test_llava | 310/625: Two people are skiing on a snowy mountain side.
+2919191 | 2026-01-15 13:30:03 | INFO     | func/test_llava.py:96 | run_test_llava | 311/625: Two hot dogs with mustard and ketchup on a plate.
+2919191 | 2026-01-15 13:30:06 | INFO     | func/test_llava.py:96 | run_test_llava | 312/625: Two men are walking on the beach with surfboards.
+2919191 | 2026-01-15 13:30:08 | INFO     | func/test_llava.py:96 | run_test_llava | 313/625: A man is surfing a large wave in the ocean.
+2919191 | 2026-01-15 13:30:10 | INFO     | func/test_llava.py:96 | run_test_llava | 314/625: A group of people are kite surfing in the ocean.
+2919191 | 2026-01-15 13:30:13 | INFO     | func/test_llava.py:96 | run_test_llava | 315/625: A pizza with pepperoni and cheese on a white plate.
+2919191 | 2026-01-15 13:30:15 | INFO     | func/test_llava.py:96 | run_test_llava | 316/625: A cell phone with a camera and a flash on the front.
+2919191 | 2026-01-15 13:30:18 | INFO     | func/test_llava.py:96 | run_test_llava | 317/625: A kitchen with a wooden table and chairs and a stove top oven.
+2919191 | 2026-01-15 13:30:20 | INFO     | func/test_llava.py:96 | run_test_llava | 318/625: A bicyclist riding through a crowded shopping area.
+2919191 | 2026-01-15 13:30:23 | INFO     | func/test_llava.py:96 | run_test_llava | 319/625: A plane flying over a bridge with a large body of water below.
+2919191 | 2026-01-15 13:30:25 | INFO     | func/test_llava.py:96 | run_test_llava | 320/625: A man standing in front of a giraffe in a zoo.
+2919191 | 2026-01-15 13:30:27 | INFO     | func/test_llava.py:96 | run_test_llava | 321/625: A cat sitting in the grass with its paw up.
+2919191 | 2026-01-15 13:30:30 | INFO     | func/test_llava.py:96 | run_test_llava | 322/625: A train is traveling down the tracks with a lush green field on either side.
+2919191 | 2026-01-15 13:30:32 | INFO     | func/test_llava.py:96 | run_test_llava | 323/625: A construction site with a large building in the background.
+2919191 | 2026-01-15 13:30:35 | INFO     | func/test_llava.py:96 | run_test_llava | 324/625: A black and white cat laying on a computer keyboard.
+2919191 | 2026-01-15 13:30:37 | INFO     | func/test_llava.py:96 | run_test_llava | 325/625: A group of people walking down the street with umbrellas.
+2919191 | 2026-01-15 13:30:40 | INFO     | func/test_llava.py:96 | run_test_llava | 326/625: A black suitcase with a tag on it.
+2919191 | 2026-01-15 13:30:42 | INFO     | func/test_llava.py:96 | run_test_llava | 327/625: A young child standing on the beach holding a pink frisbee.
+2919191 | 2026-01-15 13:30:45 | INFO     | func/test_llava.py:96 | run_test_llava | 328/625: Four different types of food are shown in a collage of pictures.
+2919191 | 2026-01-15 13:30:47 | INFO     | func/test_llava.py:96 | run_test_llava | 329/625: A man is skateboarding on a rail in front of a building.
+2919191 | 2026-01-15 13:30:50 | INFO     | func/test_llava.py:96 | run_test_llava | 330/625: A group of people are surfing in the ocean, with some of them riding on surfboards.
+2919191 | 2026-01-15 13:30:52 | INFO     | func/test_llava.py:96 | run_test_llava | 331/625: A toothbrush is standing in a cup next to a sink.
+2919191 | 2026-01-15 13:30:54 | INFO     | func/test_llava.py:96 | run_test_llava | 332/625: A woman playing tennis on a court with a crowd watching.
+2919191 | 2026-01-15 13:30:57 | INFO     | func/test_llava.py:96 | run_test_llava | 333/625: A man with a banana in his mouth standing in a kitchen.
+2919191 | 2026-01-15 13:30:59 | INFO     | func/test_llava.py:96 | run_test_llava | 334/625: A small bathroom with a toilet and a window.
+2919191 | 2026-01-15 13:31:01 | INFO     | func/test_llava.py:96 | run_test_llava | 335/625: Two giraffes standing in a field of tall grass.
+2919191 | 2026-01-15 13:31:04 | INFO     | func/test_llava.py:96 | run_test_llava | 336/625: A bird is perched on top of a book that is being held by a person.
+2919191 | 2026-01-15 13:31:06 | INFO     | func/test_llava.py:96 | run_test_llava | 337/625: A red train is parked at a train station.
+2919191 | 2026-01-15 13:31:09 | INFO     | func/test_llava.py:96 | run_test_llava | 338/625: A man sitting at a table with a plate of food and an umbrella hat on his head.
+2919191 | 2026-01-15 13:31:11 | INFO     | func/test_llava.py:96 | run_test_llava | 339/625: A dog and a black and white dog standing in a yard.
+2919191 | 2026-01-15 13:31:14 | INFO     | func/test_llava.py:96 | run_test_llava | 340/625: A brown horse walking through a field with a tarp on the ground.
+2919191 | 2026-01-15 13:31:16 | INFO     | func/test_llava.py:96 | run_test_llava | 341/625: A bowl of soup with broccoli and parsley on top.
+2919191 | 2026-01-15 13:31:19 | INFO     | func/test_llava.py:96 | run_test_llava | 342/625: A plate with a sandwich cut in half and a bowl of sauce.
+2919191 | 2026-01-15 13:31:21 | INFO     | func/test_llava.py:96 | run_test_llava | 343/625: A man surfing on a wave in the ocean.
+2919191 | 2026-01-15 13:31:24 | INFO     | func/test_llava.py:96 | run_test_llava | 344/625: A woman holding a tennis racket on a tennis court.
+2919191 | 2026-01-15 13:31:26 | INFO     | func/test_llava.py:96 | run_test_llava | 345/625: A room with a bed and a table in it and a doorway to another room.
+2919191 | 2026-01-15 13:31:29 | INFO     | func/test_llava.py:96 | run_test_llava | 346/625: A kite is laying in the water and is upside down.
+2919191 | 2026-01-15 13:31:31 | INFO     | func/test_llava.py:96 | run_test_llava | 347/625: A young boy catching a baseball in a field with other boys.
+2919191 | 2026-01-15 13:31:34 | INFO     | func/test_llava.py:96 | run_test_llava | 348/625: A large clock tower with a yellow and green exterior.
+2919191 | 2026-01-15 13:31:36 | INFO     | func/test_llava.py:96 | run_test_llava | 349/625: A teddy bear is hanging from a Christmas tree.
+2919191 | 2026-01-15 13:31:39 | INFO     | func/test_llava.py:96 | run_test_llava | 350/625: A child is standing in a bathroom with a towel in hand.
+2919191 | 2026-01-15 13:31:41 | INFO     | func/test_llava.py:96 | run_test_llava | 351/625: A small airplane is parked on the tarmac next to a cone.
+2919191 | 2026-01-15 13:31:43 | INFO     | func/test_llava.py:96 | run_test_llava | 352/625: A traffic light is hanging on a pole with a street sign above it.
+2919191 | 2026-01-15 13:31:46 | INFO     | func/test_llava.py:96 | run_test_llava | 353/625: A street with a traffic light and a car driving down the road.
+2919191 | 2026-01-15 13:31:48 | INFO     | func/test_llava.py:96 | run_test_llava | 354/625: A street with a sign that says 20 zone and a sign that says ends.
+2919191 | 2026-01-15 13:31:51 | INFO     | func/test_llava.py:96 | run_test_llava | 355/625: A blue train with its lights on is traveling down the tracks.
+2919191 | 2026-01-15 13:31:53 | INFO     | func/test_llava.py:96 | run_test_llava | 356/625: A man is on a boat with a dog on a leash.
+2919191 | 2026-01-15 13:31:56 | INFO     | func/test_llava.py:96 | run_test_llava | 357/625: A boat is traveling on a large body of water.
+2919191 | 2026-01-15 13:31:58 | INFO     | func/test_llava.py:96 | run_test_llava | 358/625: A large white polar bear standing on a rock in a zoo.
+2919191 | 2026-01-15 13:32:01 | INFO     | func/test_llava.py:96 | run_test_llava | 359/625: A person is standing in a field with a frisbee in their hand.
+2919191 | 2026-01-15 13:32:03 | INFO     | func/test_llava.py:96 | run_test_llava | 360/625: A bowl of broccoli and lemon slices on a table.
+2919191 | 2026-01-15 13:32:06 | INFO     | func/test_llava.py:96 | run_test_llava | 361/625: A person holding a hot dog on a plate with a child in the background.
+2919191 | 2026-01-15 13:32:08 | INFO     | func/test_llava.py:96 | run_test_llava | 362/625: A bedroom with a bed and a chair in it.
+2919191 | 2026-01-15 13:32:11 | INFO     | func/test_llava.py:96 | run_test_llava | 363/625: A group of people are standing around a table with pizza and drinks.
+2919191 | 2026-01-15 13:32:13 | INFO     | func/test_llava.py:96 | run_test_llava | 364/625: A young boy in a baseball uniform is getting ready to hit a ball.
+2919191 | 2026-01-15 13:32:16 | INFO     | func/test_llava.py:96 | run_test_llava | 365/625: A room with a bed, desk, and a bunch of balloons and kites.
+2919191 | 2026-01-15 13:32:18 | INFO     | func/test_llava.py:96 | run_test_llava | 366/625: A table with plates of food and a bowl of salad.
+2919191 | 2026-01-15 13:32:21 | INFO     | func/test_llava.py:96 | run_test_llava | 367/625: A bathroom with a sink, mirror, and a bathtub.
+2919191 | 2026-01-15 13:32:23 | INFO     | func/test_llava.py:96 | run_test_llava | 368/625: A sink and a toilet in a room with a dirty wall.
+2919191 | 2026-01-15 13:32:26 | INFO     | func/test_llava.py:96 | run_test_llava | 369/625: A black motorcycle is parked in front of a building with a 500 sign on it.
+2919191 | 2026-01-15 13:32:28 | INFO     | func/test_llava.py:96 | run_test_llava | 370/625: A black and white photo of a small plane flying over a town.
+2919191 | 2026-01-15 13:32:31 | INFO     | func/test_llava.py:96 | run_test_llava | 371/625: A blue and yellow bus is driving down a street with a red umbrella.
+2919191 | 2026-01-15 13:32:33 | INFO     | func/test_llava.py:96 | run_test_llava | 372/625: A yellow and white train on a street with people walking by.
+2919191 | 2026-01-15 13:32:35 | INFO     | func/test_llava.py:96 | run_test_llava | 373/625: A parking meter with a pink bandana on it.
+2919191 | 2026-01-15 13:32:38 | INFO     | func/test_llava.py:96 | run_test_llava | 374/625: A herd of cattle grazing in a field under a cloudy sky.
+2919191 | 2026-01-15 13:32:40 | INFO     | func/test_llava.py:96 | run_test_llava | 375/625: An elephant is walking through a grassy field with a fence in the background.
+2919191 | 2026-01-15 13:32:43 | INFO     | func/test_llava.py:96 | run_test_llava | 376/625: A dog laying on a couch with a blanket on it.
+2919191 | 2026-01-15 13:32:45 | INFO     | func/test_llava.py:96 | run_test_llava | 377/625: A brown horse with a white tail walking in a field.
+2919191 | 2026-01-15 13:32:48 | INFO     | func/test_llava.py:96 | run_test_llava | 378/625: A large leafy plant with a flower in the middle of it.
+2919191 | 2026-01-15 13:32:50 | INFO     | func/test_llava.py:96 | run_test_llava | 379/625: A person is bending over to adjust their skateboard.
+2919191 | 2026-01-15 13:32:53 | INFO     | func/test_llava.py:96 | run_test_llava | 380/625: A man is riding a wave on a surfboard in the ocean.
+2919191 | 2026-01-15 13:32:55 | INFO     | func/test_llava.py:96 | run_test_llava | 381/625: A group of people sitting on a couch and a man standing in the living room.
+2919191 | 2026-01-15 13:32:58 | INFO     | func/test_llava.py:96 | run_test_llava | 382/625: Two stuffed animals sitting next to each other, one is a teddy bear and the other is a stuffed sheep.
+2919191 | 2026-01-15 13:33:00 | INFO     | func/test_llava.py:96 | run_test_llava | 383/625: A group of people sitting around a table with plates of food and drinks.
+2919191 | 2026-01-15 13:33:02 | INFO     | func/test_llava.py:96 | run_test_llava | 384/625: A cat sitting on the floor in front of a television.
+2919191 | 2026-01-15 13:33:05 | INFO     | func/test_llava.py:96 | run_test_llava | 385/625: A yellow, red and black plane flying through the sky.
+2919191 | 2026-01-15 13:33:07 | INFO     | func/test_llava.py:96 | run_test_llava | 386/625: A red fire hydrant is located on the corner of a street.
+2919191 | 2026-01-15 13:33:09 | INFO     | func/test_llava.py:96 | run_test_llava | 387/625: A train is on the tracks with a green and yellow engine.
+2919191 | 2026-01-15 13:33:12 | INFO     | func/test_llava.py:96 | run_test_llava | 388/625: A cow is nursing a calf in a field.
+2919191 | 2026-01-15 13:33:14 | INFO     | func/test_llava.py:96 | run_test_llava | 389/625: A man riding on the back of an elephant.
+2919191 | 2026-01-15 13:33:17 | INFO     | func/test_llava.py:96 | run_test_llava | 390/625: A woman in a pink shirt is throwing a frisbee on a beach.
+2919191 | 2026-01-15 13:33:19 | INFO     | func/test_llava.py:96 | run_test_llava | 391/625: A horse laying down in a field with a white mark on its head.
+2919191 | 2026-01-15 13:33:22 | INFO     | func/test_llava.py:96 | run_test_llava | 392/625: A group of people standing on a snowy mountain with their skis.
+2919191 | 2026-01-15 13:33:24 | INFO     | func/test_llava.py:96 | run_test_llava | 393/625: A man is doing a trick on a skateboard in the middle of the street.
+2919191 | 2026-01-15 13:33:26 | INFO     | func/test_llava.py:96 | run_test_llava | 394/625: A woman eating a hot dog while sitting at a table with two coffee cups.
+2919191 | 2026-01-15 13:33:29 | INFO     | func/test_llava.py:96 | run_test_llava | 395/625: A man is smiling and holding a plate of food.
+2919191 | 2026-01-15 13:33:31 | INFO     | func/test_llava.py:96 | run_test_llava | 396/625: A man in a wetsuit is surfing on a wave.
+2919191 | 2026-01-15 13:33:34 | INFO     | func/test_llava.py:96 | run_test_llava | 397/625: A cat laying on a bed with a blanket on it.
+2919191 | 2026-01-15 13:33:36 | INFO     | func/test_llava.py:96 | run_test_llava | 398/625: A woman playing a video game with a remote control in her hand.
+2919191 | 2026-01-15 13:33:38 | INFO     | func/test_llava.py:96 | run_test_llava | 399/625: A loaf of bread is sitting on a cooling rack in the kitchen.
+2919191 | 2026-01-15 13:33:41 | INFO     | func/test_llava.py:96 | run_test_llava | 400/625: A pair of flip flops and a pair of scissors on the floor.
+2919191 | 2026-01-15 13:33:43 | INFO     | func/test_llava.py:96 | run_test_llava | 401/625: A bicycle is leaning against a concrete wall.
+2919191 | 2026-01-15 13:33:46 | INFO     | func/test_llava.py:96 | run_test_llava | 402/625: A woman in a dress is crossing the street in front of a group of motorcycles.
+2919191 | 2026-01-15 13:33:48 | INFO     | func/test_llava.py:96 | run_test_llava | 403/625: A red bench is sitting on a sandy beach overlooking a marina.
+2919191 | 2026-01-15 13:33:51 | INFO     | func/test_llava.py:96 | run_test_llava | 404/625: Two giraffes standing in a grassy field with trees in the background.
+2919191 | 2026-01-15 13:33:53 | INFO     | func/test_llava.py:96 | run_test_llava | 405/625: A colorful bird with a long beak perched on a tree branch.
+2919191 | 2026-01-15 13:33:55 | INFO     | func/test_llava.py:96 | run_test_llava | 406/625: A stop sign is on a pole with a street sign above it.
+2919191 | 2026-01-15 13:33:58 | INFO     | func/test_llava.py:96 | run_test_llava | 407/625: A woman with purple hair and a blue shirt taking a picture of herself.
+2919191 | 2026-01-15 13:34:00 | INFO     | func/test_llava.py:96 | run_test_llava | 408/625: A black bear walking through the woods in the daytime.
+2919191 | 2026-01-15 13:34:03 | INFO     | func/test_llava.py:96 | run_test_llava | 409/625: A bunch of bananas and other fruits on display at a market.
+2919191 | 2026-01-15 13:34:05 | INFO     | func/test_llava.py:96 | run_test_llava | 410/625: A man wearing a helmet and goggles is skiing down a snowy hill.
+2919191 | 2026-01-15 13:34:08 | INFO     | func/test_llava.py:96 | run_test_llava | 411/625: A little girl and boy sitting on a stone bench eating food.
+2919191 | 2026-01-15 13:34:10 | INFO     | func/test_llava.py:96 | run_test_llava | 412/625: A man is surfing on a wave in the ocean.
+2919191 | 2026-01-15 13:34:12 | INFO     | func/test_llava.py:96 | run_test_llava | 413/625: A bedroom with a bed and a dresser in the corner.
+2919191 | 2026-01-15 13:34:15 | INFO     | func/test_llava.py:96 | run_test_llava | 414/625: A large red brick building with a clock tower and a flag on top.
+2919191 | 2026-01-15 13:34:17 | INFO     | func/test_llava.py:96 | run_test_llava | 415/625: A group of people sitting around a table in a restaurant.
+2919191 | 2026-01-15 13:34:20 | INFO     | func/test_llava.py:96 | run_test_llava | 416/625: A man is sitting on a bicycle with his feet up.
+2919191 | 2026-01-15 13:34:22 | INFO     | func/test_llava.py:96 | run_test_llava | 417/625: A motorcycle is parked next to a red tractor and a dog.
+2919191 | 2026-01-15 13:34:25 | INFO     | func/test_llava.py:96 | run_test_llava | 418/625: A cat sitting on a sidewalk looking at something.
+2919191 | 2026-01-15 13:34:27 | INFO     | func/test_llava.py:96 | run_test_llava | 419/625: A red and white fire hydrant in a field with a pole next to it.
+2919191 | 2026-01-15 13:34:30 | INFO     | func/test_llava.py:96 | run_test_llava | 420/625: Two trains are parked on the tracks, one is green and the other is purple.
+2919191 | 2026-01-15 13:34:32 | INFO     | func/test_llava.py:96 | run_test_llava | 421/625: Two cows standing in a field with a baby cow standing next to them.
+2919191 | 2026-01-15 13:34:35 | INFO     | func/test_llava.py:96 | run_test_llava | 422/625: A person is holding a bottle of water for a panda bear.
+2919191 | 2026-01-15 13:34:37 | INFO     | func/test_llava.py:96 | run_test_llava | 423/625: A baseball player sliding into a base while the catcher tries to tag him out.
+2919191 | 2026-01-15 13:34:39 | INFO     | func/test_llava.py:96 | run_test_llava | 424/625: A man is skateboarding on a ramp in a park.
+2919191 | 2026-01-15 13:34:42 | INFO     | func/test_llava.py:96 | run_test_llava | 425/625: A plate of food with a sandwich, salad, and lemon wedges.
+2919191 | 2026-01-15 13:34:44 | INFO     | func/test_llava.py:96 | run_test_llava | 426/625: A pizza with vegetables and meat on a white plate.
+2919191 | 2026-01-15 13:34:47 | INFO     | func/test_llava.py:96 | run_test_llava | 427/625: A person is flying a kite on the beach in front of the ocean.
+2919191 | 2026-01-15 13:34:49 | INFO     | func/test_llava.py:96 | run_test_llava | 428/625: A tennis player is in the air swinging his racket.
+2919191 | 2026-01-15 13:34:52 | INFO     | func/test_llava.py:96 | run_test_llava | 429/625: A black and white photo of a clock hanging from a wire.
+2919191 | 2026-01-15 13:34:54 | INFO     | func/test_llava.py:96 | run_test_llava | 430/625: A plate of food with shrimp, fries, and greens on it.
+2919191 | 2026-01-15 13:34:57 | INFO     | func/test_llava.py:96 | run_test_llava | 431/625: A bowl of tomatoes with a flower in it.
+2919191 | 2026-01-15 13:34:59 | INFO     | func/test_llava.py:96 | run_test_llava | 432/625: A toilet with a colorful rug on the lid.
+2919191 | 2026-01-15 13:35:01 | INFO     | func/test_llava.py:96 | run_test_llava | 433/625: Two men riding motorcycles on a dirt track.
+2919191 | 2026-01-15 13:35:04 | INFO     | func/test_llava.py:96 | run_test_llava | 434/625: A group of giraffes standing in a field with trees in the background.
+2919191 | 2026-01-15 13:35:06 | INFO     | func/test_llava.py:96 | run_test_llava | 435/625: A blue fire hydrant is sitting in a field of dead grass.
+2919191 | 2026-01-15 13:35:09 | INFO     | func/test_llava.py:96 | run_test_llava | 436/625: A street sign with a picture of a face on it.
+2919191 | 2026-01-15 13:35:11 | INFO     | func/test_llava.py:96 | run_test_llava | 437/625: A train is traveling down the tracks with a forest in the background.
+2919191 | 2026-01-15 13:35:14 | INFO     | func/test_llava.py:96 | run_test_llava | 438/625: A couple of boats are in the water and one is on the shore.
+2919191 | 2026-01-15 13:35:16 | INFO     | func/test_llava.py:96 | run_test_llava | 439/625: A grey suitcase is sitting on a wooden floor next to a couch.
+2919191 | 2026-01-15 13:35:18 | INFO     | func/test_llava.py:96 | run_test_llava | 440/625: A man and a woman are riding in a horse drawn carriage.
+2919191 | 2026-01-15 13:35:21 | INFO     | func/test_llava.py:96 | run_test_llava | 441/625: A green apple is in the center of a bunch of bananas.
+2919191 | 2026-01-15 13:35:23 | INFO     | func/test_llava.py:96 | run_test_llava | 442/625: A young boy holding two hot dogs with ketchup on them.
+2919191 | 2026-01-15 13:35:26 | INFO     | func/test_llava.py:96 | run_test_llava | 443/625: A hotel room with two beds and a table in the middle.
+2919191 | 2026-01-15 13:35:28 | INFO     | func/test_llava.py:96 | run_test_llava | 444/625: A person is cutting a pizza on a wooden table with wine glasses and plates.
+2919191 | 2026-01-15 13:35:31 | INFO     | func/test_llava.py:96 | run_test_llava | 445/625: A living room with a couch, chair, and television.
+2919191 | 2026-01-15 13:35:33 | INFO     | func/test_llava.py:96 | run_test_llava | 446/625: A large group of people are standing on a hillside flying kites.
+2919191 | 2026-01-15 13:35:35 | INFO     | func/test_llava.py:96 | run_test_llava | 447/625: A man is talking on a cell phone in a room that is being painted.
+2919191 | 2026-01-15 13:35:38 | INFO     | func/test_llava.py:96 | run_test_llava | 448/625: A table with two plates of food and a cup of tea.
+2919191 | 2026-01-15 13:35:40 | INFO     | func/test_llava.py:96 | run_test_llava | 449/625: A bathroom with a sink, toilet, and shower.
+2919191 | 2026-01-15 13:35:43 | INFO     | func/test_llava.py:96 | run_test_llava | 450/625: A white and black motorcycle parked in a grassy area.
+2919191 | 2026-01-15 13:35:45 | INFO     | func/test_llava.py:96 | run_test_llava | 451/625: A black and white cat looking out a window.
+2919191 | 2026-01-15 13:35:48 | INFO     | func/test_llava.py:96 | run_test_llava | 452/625: A street sign that says one way on a pole.
+2919191 | 2026-01-15 13:35:50 | INFO     | func/test_llava.py:96 | run_test_llava | 453/625: A street sign that says Hollywood on a pole.
+2919191 | 2026-01-15 13:35:53 | INFO     | func/test_llava.py:96 | run_test_llava | 454/625: A yellow truck is parked next to a yellow plane.
+2919191 | 2026-01-15 13:35:55 | INFO     | func/test_llava.py:96 | run_test_llava | 455/625: Two elephants standing next to each other with a baby elephant in between them.
+2919191 | 2026-01-15 13:35:57 | INFO     | func/test_llava.py:96 | run_test_llava | 456/625: A group of people standing together with frisbees in their hands.
+2919191 | 2026-01-15 13:36:00 | INFO     | func/test_llava.py:96 | run_test_llava | 457/625: A man standing in front of a display of bananas.
+2919191 | 2026-01-15 13:36:02 | INFO     | func/test_llava.py:96 | run_test_llava | 458/625: A sandwich with meat and cheese on a white plate.
+2919191 | 2026-01-15 13:36:05 | INFO     | func/test_llava.py:96 | run_test_llava | 459/625: A person surfing in the ocean with a blue sky in the background.
+2919191 | 2026-01-15 13:36:07 | INFO     | func/test_llava.py:96 | run_test_llava | 460/625: A young boy standing in front of a television playing a video game.
+2919191 | 2026-01-15 13:36:10 | INFO     | func/test_llava.py:96 | run_test_llava | 461/625: A group of colorful fish kites flying in the sky.
+2919191 | 2026-01-15 13:36:12 | INFO     | func/test_llava.py:96 | run_test_llava | 462/625: A black and white teddy bear sitting on a bench.
+2919191 | 2026-01-15 13:36:15 | INFO     | func/test_llava.py:96 | run_test_llava | 463/625: A tall brick building with a clock tower and a statue on top.
+2919191 | 2026-01-15 13:36:17 | INFO     | func/test_llava.py:96 | run_test_llava | 464/625: A colorful glass sculpture of a painting of a painting of a painting.
+2919191 | 2026-01-15 13:36:19 | INFO     | func/test_llava.py:96 | run_test_llava | 465/625: A bowl of fruit with a green and red pear and an orange.
+2919191 | 2026-01-15 13:36:22 | INFO     | func/test_llava.py:96 | run_test_llava | 466/625: A view of a street with a traffic light and a construction truck.
+2919191 | 2026-01-15 13:36:24 | INFO     | func/test_llava.py:96 | run_test_llava | 467/625: A field of grass with a few birds standing in it.
+2919191 | 2026-01-15 13:36:27 | INFO     | func/test_llava.py:96 | run_test_llava | 468/625: A large orange construction machine is parked in front of a gas station.
+2919191 | 2026-01-15 13:36:29 | INFO     | func/test_llava.py:96 | run_test_llava | 469/625: A yellow pole with a sign on it that says "End Homelessness".
+2919191 | 2026-01-15 13:36:32 | INFO     | func/test_llava.py:96 | run_test_llava | 470/625: A group of people sitting on the beach under a colorful umbrella.
+2919191 | 2026-01-15 13:36:34 | INFO     | func/test_llava.py:96 | run_test_llava | 471/625: A man and a boy are playing frisbee in a park.
+2919191 | 2026-01-15 13:36:37 | INFO     | func/test_llava.py:96 | run_test_llava | 472/625: A young man standing in front of a fence with a skateboard.
+2919191 | 2026-01-15 13:36:39 | INFO     | func/test_llava.py:96 | run_test_llava | 473/625: Two men walking on the beach with surfboards.
+2919191 | 2026-01-15 13:36:42 | INFO     | func/test_llava.py:96 | run_test_llava | 474/625: A bride and groom are standing in front of a cake.
+2919191 | 2026-01-15 13:36:44 | INFO     | func/test_llava.py:96 | run_test_llava | 475/625: A storefront with a window display of cakes and a sign that says "Galena Bukuwski".
+2919191 | 2026-01-15 13:36:47 | INFO     | func/test_llava.py:96 | run_test_llava | 476/625: A duck dressed in a Christmas outfit standing on a bench.
+2919191 | 2026-01-15 13:36:49 | INFO     | func/test_llava.py:96 | run_test_llava | 477/625: A large clock tower with a yellow building in the background.
+2919191 | 2026-01-15 13:36:51 | INFO     | func/test_llava.py:96 | run_test_llava | 478/625: A toaster with a face drawn on it and a spoon on top of it.
+2919191 | 2026-01-15 13:36:54 | INFO     | func/test_llava.py:96 | run_test_llava | 479/625: A horse is walking in a parking lot with cars parked on both sides.
+2919191 | 2026-01-15 13:36:56 | INFO     | func/test_llava.py:96 | run_test_llava | 480/625: A green motorcycle is parked next to a parking meter.
+2919191 | 2026-01-15 13:36:59 | INFO     | func/test_llava.py:96 | run_test_llava | 481/625: Four people sitting on a bench by the water.
+2919191 | 2026-01-15 13:37:01 | INFO     | func/test_llava.py:96 | run_test_llava | 482/625: Two birds flying in the sky over a mountain range.
+2919191 | 2026-01-15 13:37:03 | INFO     | func/test_llava.py:96 | run_test_llava | 483/625: A model train with a group of men walking on the tracks.
+2919191 | 2026-01-15 13:37:06 | INFO     | func/test_llava.py:96 | run_test_llava | 484/625: A black dog wearing a white bow tie and a red bow tie.
+2919191 | 2026-01-15 13:37:08 | INFO     | func/test_llava.py:96 | run_test_llava | 485/625: Two men playing frisbee in a large open area.
+2919191 | 2026-01-15 13:37:11 | INFO     | func/test_llava.py:96 | run_test_llava | 486/625: A young boy riding a skateboard in a park.
+2919191 | 2026-01-15 13:37:13 | INFO     | func/test_llava.py:96 | run_test_llava | 487/625: A bed with a floral comforter and a rug on the floor.
+2919191 | 2026-01-15 13:37:15 | INFO     | func/test_llava.py:96 | run_test_llava | 488/625: A group of people playing a video game in a living room.
+2919191 | 2026-01-15 13:37:18 | INFO     | func/test_llava.py:96 | run_test_llava | 489/625: A person is sitting in front of a laptop and a stack of papers.
+2919191 | 2026-01-15 13:37:20 | INFO     | func/test_llava.py:96 | run_test_llava | 490/625: A red scissors and a green pen on a table.
+2919191 | 2026-01-15 13:37:23 | INFO     | func/test_llava.py:96 | run_test_llava | 491/625: Two men standing in a field with a herd of elephants behind them.
+2919191 | 2026-01-15 13:37:25 | INFO     | func/test_llava.py:96 | run_test_llava | 492/625: A white toilet in a bathroom with a mirror above it.
+2919191 | 2026-01-15 13:37:27 | INFO     | func/test_llava.py:96 | run_test_llava | 493/625: A large white and blue Egyptair plane on the runway.
+2919191 | 2026-01-15 13:37:30 | INFO     | func/test_llava.py:96 | run_test_llava | 494/625: A red double decker bus is driving down a street.
+2919191 | 2026-01-15 13:37:32 | INFO     | func/test_llava.py:96 | run_test_llava | 495/625: A small bird standing on the ground next to a larger bird.
+2919191 | 2026-01-15 13:37:35 | INFO     | func/test_llava.py:96 | run_test_llava | 496/625: A bulldog sitting on a blue blanket in the back of a truck.
+2919191 | 2026-01-15 13:37:37 | INFO     | func/test_llava.py:96 | run_test_llava | 497/625: A bride and groom are getting married in a church.
+2919191 | 2026-01-15 13:37:40 | INFO     | func/test_llava.py:96 | run_test_llava | 498/625: Two men playing frisbee in the water, one of them is wearing a green shirt.
+2919191 | 2026-01-15 13:37:42 | INFO     | func/test_llava.py:96 | run_test_llava | 499/625: A vase with a map of the world on it.
+2919191 | 2026-01-15 13:37:45 | INFO     | func/test_llava.py:96 | run_test_llava | 500/625: A man riding a snowboard down a snowy mountain trail.
+2919191 | 2026-01-15 13:37:48 | INFO     | func/test_llava.py:96 | run_test_llava | 501/625: A group of people skiing on a snowy mountain side.
+2919191 | 2026-01-15 13:37:50 | INFO     | func/test_llava.py:96 | run_test_llava | 502/625: A man is surfing on a wave in the ocean.
+2919191 | 2026-01-15 13:37:53 | INFO     | func/test_llava.py:96 | run_test_llava | 503/625: A man in a grey shirt and shorts is swinging a tennis racket.
+2919191 | 2026-01-15 13:37:55 | INFO     | func/test_llava.py:96 | run_test_llava | 504/625: A television is on a shelf with a mirror above it.
+2919191 | 2026-01-15 13:37:57 | INFO     | func/test_llava.py:96 | run_test_llava | 505/625: A baseball player is swinging a bat at a ball during a game.
+2919191 | 2026-01-15 13:38:00 | INFO     | func/test_llava.py:96 | run_test_llava | 506/625: A refrigerator with a list of the Red Sox team on it.
+2919191 | 2026-01-15 13:38:02 | INFO     | func/test_llava.py:96 | run_test_llava | 507/625: A group of people standing on a street with a skateboard in the middle.
+2919191 | 2026-01-15 13:38:05 | INFO     | func/test_llava.py:96 | run_test_llava | 508/625: A fighter jet flying through a cloudy sky.
+2919191 | 2026-01-15 13:38:07 | INFO     | func/test_llava.py:96 | run_test_llava | 509/625: Two statues of women sitting on a bench with a purse beside them.
+2919191 | 2026-01-15 13:38:10 | INFO     | func/test_llava.py:96 | run_test_llava | 510/625: A red fire hydrant with stickers on it.
+2919191 | 2026-01-15 13:38:12 | INFO     | func/test_llava.py:96 | run_test_llava | 511/625: A man standing on the sidewalk next to a sign.
+2919191 | 2026-01-15 13:38:15 | INFO     | func/test_llava.py:96 | run_test_llava | 512/625: A herd of bison standing in the snow next to a river.
+2919191 | 2026-01-15 13:38:17 | INFO     | func/test_llava.py:96 | run_test_llava | 513/625: Two trucks are parked next to each other in a parking lot.
+2919191 | 2026-01-15 13:38:20 | INFO     | func/test_llava.py:96 | run_test_llava | 514/625: Three elephants standing next to each other in a pen.
+2919191 | 2026-01-15 13:38:22 | INFO     | func/test_llava.py:96 | run_test_llava | 515/625: A baseball player kneeling down talking to a young boy.
+2919191 | 2026-01-15 13:38:24 | INFO     | func/test_llava.py:96 | run_test_llava | 516/625: A tray of food and drinks on a table.
+2919191 | 2026-01-15 13:38:27 | INFO     | func/test_llava.py:96 | run_test_llava | 517/625: A snowboard with a picture of a fish on it.
+2919191 | 2026-01-15 13:38:29 | INFO     | func/test_llava.py:96 | run_test_llava | 518/625: A man playing tennis on a court with a tennis racket.
+2919191 | 2026-01-15 13:38:32 | INFO     | func/test_llava.py:96 | run_test_llava | 519/625: A man is holding a bag of trash while standing on a sidewalk.
+2919191 | 2026-01-15 13:38:34 | INFO     | func/test_llava.py:96 | run_test_llava | 520/625: A teddy bear sitting on a curb next to a tree.
+2919191 | 2026-01-15 13:38:37 | INFO     | func/test_llava.py:96 | run_test_llava | 521/625: A man giving a thumbs up to the camera while sitting at a table.
+2919191 | 2026-01-15 13:38:39 | INFO     | func/test_llava.py:96 | run_test_llava | 522/625: A clock tower is visible in the distance, with a building in the foreground.
+2919191 | 2026-01-15 13:38:42 | INFO     | func/test_llava.py:96 | run_test_llava | 523/625: A woman standing behind a counter in a restaurant.
+2919191 | 2026-01-15 13:38:44 | INFO     | func/test_llava.py:96 | run_test_llava | 524/625: A plane flying over a parking lot with many cars in it.
+2919191 | 2026-01-15 13:38:46 | INFO     | func/test_llava.py:96 | run_test_llava | 525/625: A group of people riding motorcycles down a street.
+2919191 | 2026-01-15 13:38:49 | INFO     | func/test_llava.py:96 | run_test_llava | 526/625: A bicycle is parked next to a bench with a plane flying in the sky.
+2919191 | 2026-01-15 13:38:51 | INFO     | func/test_llava.py:96 | run_test_llava | 527/625: A group of people sitting on a row of benches.
+2919191 | 2026-01-15 13:38:54 | INFO     | func/test_llava.py:96 | run_test_llava | 528/625: A street sign that says Southwest and 1990 on it.
+2919191 | 2026-01-15 13:38:56 | INFO     | func/test_llava.py:96 | run_test_llava | 529/625: A train is parked at a station with another train next to it.
+2919191 | 2026-01-15 13:38:58 | INFO     | func/test_llava.py:96 | run_test_llava | 530/625: A blue semi truck is driving down a street with a car following behind.
+2919191 | 2026-01-15 13:39:01 | INFO     | func/test_llava.py:96 | run_test_llava | 531/625: A person holding an orange umbrella in front of a fence.
+2919191 | 2026-01-15 13:39:03 | INFO     | func/test_llava.py:96 | run_test_llava | 532/625: A dog sitting on a couch with a pillow on it.
+2919191 | 2026-01-15 13:39:06 | INFO     | func/test_llava.py:96 | run_test_llava | 533/625: A chocolate doughnut and a banana in a plastic bag.
+2919191 | 2026-01-15 13:39:08 | INFO     | func/test_llava.py:96 | run_test_llava | 534/625: A man is performing a trick on a skateboard in front of a crowd.
+2919191 | 2026-01-15 13:39:11 | INFO     | func/test_llava.py:96 | run_test_llava | 535/625: A pepperoni pizza with a lot of pepperoni on it.
+2919191 | 2026-01-15 13:39:13 | INFO     | func/test_llava.py:96 | run_test_llava | 536/625: A computer desk with a laptop, monitor, keyboard, mouse and other electronics.
+2919191 | 2026-01-15 13:39:16 | INFO     | func/test_llava.py:96 | run_test_llava | 537/625: A woman holding a yellow and black bug zapper.
+2919191 | 2026-01-15 13:39:18 | INFO     | func/test_llava.py:96 | run_test_llava | 538/625: A group of people walking on a grassy field with children in tow.
+2919191 | 2026-01-15 13:39:21 | INFO     | func/test_llava.py:96 | run_test_llava | 539/625: A bowl of oranges with a spoon in the background.
+2919191 | 2026-01-15 13:39:23 | INFO     | func/test_llava.py:96 | run_test_llava | 540/625: A white toilet is sitting on the ground next to a tree.
+2919191 | 2026-01-15 13:39:26 | INFO     | func/test_llava.py:96 | run_test_llava | 541/625: A large white airplane is parked on the tarmac in front of a control tower.
+2919191 | 2026-01-15 13:39:28 | INFO     | func/test_llava.py:96 | run_test_llava | 542/625: A giraffe standing in a dirt field with trees in the background.
+2919191 | 2026-01-15 13:39:31 | INFO     | func/test_llava.py:96 | run_test_llava | 543/625: A cat laying on a black leather chair with a green and white coat.
+2919191 | 2026-01-15 13:39:33 | INFO     | func/test_llava.py:96 | run_test_llava | 544/625: A group of people walking on the beach with boats in the water.
+2919191 | 2026-01-15 13:39:36 | INFO     | func/test_llava.py:96 | run_test_llava | 545/625: Three elephants are standing in a circus ring.
+2919191 | 2026-01-15 13:39:38 | INFO     | func/test_llava.py:96 | run_test_llava | 546/625: A baseball player slides into home plate while the catcher tries to tag him out.
+2919191 | 2026-01-15 13:39:41 | INFO     | func/test_llava.py:96 | run_test_llava | 547/625: A man riding a skateboard with a dog running beside him.
+2919191 | 2026-01-15 13:39:43 | INFO     | func/test_llava.py:96 | run_test_llava | 548/625: A plate of food with a cookie, ice cream, and strawberries on it.
+2919191 | 2026-01-15 13:39:46 | INFO     | func/test_llava.py:96 | run_test_llava | 549/625: A plate of food with a sandwich, fries, and coleslaw.
+2919191 | 2026-01-15 13:39:48 | INFO     | func/test_llava.py:96 | run_test_llava | 550/625: A tennis player is in the middle of a serve, with a crowd watching.
+2919191 | 2026-01-15 13:39:51 | INFO     | func/test_llava.py:96 | run_test_llava | 551/625: A man and a woman are playing a video game together.
+2919191 | 2026-01-15 13:39:53 | INFO     | func/test_llava.py:96 | run_test_llava | 552/625: A clock that is attached to a metal pole.
+2919191 | 2026-01-15 13:39:56 | INFO     | func/test_llava.py:96 | run_test_llava | 553/625: A person holding a cell phone in their hand.
+2919191 | 2026-01-15 13:39:58 | INFO     | func/test_llava.py:96 | run_test_llava | 554/625: A plate of food and a cup of coffee on a table.
+2919191 | 2026-01-15 13:40:01 | INFO     | func/test_llava.py:96 | run_test_llava | 555/625: A parking meter is located in front of a fence.
+2919191 | 2026-01-15 13:40:03 | INFO     | func/test_llava.py:96 | run_test_llava | 556/625: A sheep standing in a field with a fence in the background.
+2919191 | 2026-01-15 13:40:06 | INFO     | func/test_llava.py:96 | run_test_llava | 557/625: A giraffe looking at the camera with a tree in the background.
+2919191 | 2026-01-15 13:40:08 | INFO     | func/test_llava.py:96 | run_test_llava | 558/625: A train is parked on the tracks in a parking lot.
+2919191 | 2026-01-15 13:40:11 | INFO     | func/test_llava.py:96 | run_test_llava | 559/625: A green truck with a man sitting on top of it.
+2919191 | 2026-01-15 13:40:13 | INFO     | func/test_llava.py:96 | run_test_llava | 560/625: A large white and green boat is on the water.
+2919191 | 2026-01-15 13:40:16 | INFO     | func/test_llava.py:96 | run_test_llava | 561/625: A blue suitcase with a plant growing out of it.
+2919191 | 2026-01-15 13:40:18 | INFO     | func/test_llava.py:96 | run_test_llava | 562/625: A white horse pulling a carriage with a man in it.
+2919191 | 2026-01-15 13:40:21 | INFO     | func/test_llava.py:96 | run_test_llava | 563/625: A can of powdered milk and a banana on a table.
+2919191 | 2026-01-15 13:40:23 | INFO     | func/test_llava.py:96 | run_test_llava | 564/625: A yellow and blue surfboard is sitting on the beach.
+2919191 | 2026-01-15 13:40:26 | INFO     | func/test_llava.py:96 | run_test_llava | 565/625: A man is surfing on a wave in the ocean.
+2919191 | 2026-01-15 13:40:28 | INFO     | func/test_llava.py:96 | run_test_llava | 566/625: A living room with a couch, table, and chairs.
+2919191 | 2026-01-15 13:40:31 | INFO     | func/test_llava.py:96 | run_test_llava | 567/625: A tennis player standing on a tennis court with a racket in his hand.
+2919191 | 2026-01-15 13:40:33 | INFO     | func/test_llava.py:96 | run_test_llava | 568/625: A kitchen with a microwave and a stove top oven.
+2919191 | 2026-01-15 13:40:35 | INFO     | func/test_llava.py:96 | run_test_llava | 569/625: A man riding a bicycle on a city street with cars and a truck behind him.
+2919191 | 2026-01-15 13:40:38 | INFO     | func/test_llava.py:96 | run_test_llava | 570/625: A laptop computer sitting on a table in a restaurant.
+2919191 | 2026-01-15 13:40:40 | INFO     | func/test_llava.py:96 | run_test_llava | 571/625: A street with a traffic light and cars driving down it.
+2919191 | 2026-01-15 13:40:43 | INFO     | func/test_llava.py:96 | run_test_llava | 572/625: A sign for a restaurant and lounge called Cave.
+2919191 | 2026-01-15 13:40:45 | INFO     | func/test_llava.py:96 | run_test_llava | 573/625: A black cat sitting on top of a wooden cabinet.
+2919191 | 2026-01-15 13:40:48 | INFO     | func/test_llava.py:96 | run_test_llava | 574/625: A group of people are enjoying a day at the beach.
+2919191 | 2026-01-15 13:40:50 | INFO     | func/test_llava.py:96 | run_test_llava | 575/625: Two men playing frisbee in a park with trees in the background.
+2919191 | 2026-01-15 13:40:53 | INFO     | func/test_llava.py:96 | run_test_llava | 576/625: A bunch of bananas are growing on a tree.
+2919191 | 2026-01-15 13:40:55 | INFO     | func/test_llava.py:96 | run_test_llava | 577/625: A woman eating a hot dog with a bun and mustard on it.
+2919191 | 2026-01-15 13:40:58 | INFO     | func/test_llava.py:96 | run_test_llava | 578/625: A person holding a cell phone and a person wearing blue socks.
+2919191 | 2026-01-15 13:41:00 | INFO     | func/test_llava.py:96 | run_test_llava | 579/625: A living room with a couch and a mirror on the wall.
+2919191 | 2026-01-15 13:41:03 | INFO     | func/test_llava.py:96 | run_test_llava | 580/625: A tennis match is taking place with a crowd watching the players.
+2919191 | 2026-01-15 13:41:05 | INFO     | func/test_llava.py:96 | run_test_llava | 581/625: A white teddy bear with a scarf and a Coca Cola hat.
+2919191 | 2026-01-15 13:41:08 | INFO     | func/test_llava.py:96 | run_test_llava | 582/625: A bathroom with a sink and wooden cabinets.
+2919191 | 2026-01-15 13:41:10 | INFO     | func/test_llava.py:96 | run_test_llava | 583/625: A young girl is standing in front of a toilet with a paper on the lid.
+2919191 | 2026-01-15 13:41:13 | INFO     | func/test_llava.py:96 | run_test_llava | 584/625: A black motorcycle parked in front of a white building.
+2919191 | 2026-01-15 13:41:15 | INFO     | func/test_llava.py:96 | run_test_llava | 585/625: A red and white bus is parked under a bridge.
+2919191 | 2026-01-15 13:41:17 | INFO     | func/test_llava.py:96 | run_test_llava | 586/625: A green bus with a picture of a family on the side.
+2919191 | 2026-01-15 13:41:20 | INFO     | func/test_llava.py:96 | run_test_llava | 587/625: A street sign that says Othello on a pole.
+2919191 | 2026-01-15 13:41:22 | INFO     | func/test_llava.py:96 | run_test_llava | 588/625: A train is parked at a train station with a yellow front.
+2919191 | 2026-01-15 13:41:25 | INFO     | func/test_llava.py:96 | run_test_llava | 589/625: A little girl holding an umbrella in the woods.
+2919191 | 2026-01-15 13:41:27 | INFO     | func/test_llava.py:96 | run_test_llava | 590/625: A zebra is grazing in a field with other zebras.
+2919191 | 2026-01-15 13:41:30 | INFO     | func/test_llava.py:96 | run_test_llava | 591/625: A plate of food is on a table with a fork and knife.
+2919191 | 2026-01-15 13:41:32 | INFO     | func/test_llava.py:96 | run_test_llava | 592/625: A spoon is sitting next to a carrot on a table.
+2919191 | 2026-01-15 13:41:35 | INFO     | func/test_llava.py:96 | run_test_llava | 593/625: A man and a woman standing in a room with a cake in front of them.
+2919191 | 2026-01-15 13:41:37 | INFO     | func/test_llava.py:96 | run_test_llava | 594/625: A tennis player is about to hit the ball with his racket.
+2919191 | 2026-01-15 13:41:40 | INFO     | func/test_llava.py:96 | run_test_llava | 595/625: A living room with a fireplace and a chair in front of it.
+2919191 | 2026-01-15 13:41:42 | INFO     | func/test_llava.py:96 | run_test_llava | 596/625: Two teddy bears hanging from a mirror with a red and white checkered ribbon around their necks.
+2919191 | 2026-01-15 13:41:45 | INFO     | func/test_llava.py:96 | run_test_llava | 597/625: A large clock tower with a Christmas tree in front of it.
+2919191 | 2026-01-15 13:41:47 | INFO     | func/test_llava.py:96 | run_test_llava | 598/625: A plate of food with a piece of meat and some vegetables.
+2919191 | 2026-01-15 13:41:50 | INFO     | func/test_llava.py:96 | run_test_llava | 599/625: A cat standing on the hood of a car.
+2919191 | 2026-01-15 13:41:52 | INFO     | func/test_llava.py:96 | run_test_llava | 600/625: A man riding a motorcycle on a dirt road with a mountain in the background.
+2919191 | 2026-01-15 13:41:55 | INFO     | func/test_llava.py:96 | run_test_llava | 601/625: A giraffe is licking a rock in a watering hole.
+2919191 | 2026-01-15 13:41:57 | INFO     | func/test_llava.py:96 | run_test_llava | 602/625: A bus is parked at a bus stop with people getting on and off.
+2919191 | 2026-01-15 13:41:59 | INFO     | func/test_llava.py:96 | run_test_llava | 603/625: A street sign that says S Roberto Mestras Festival St.
+2919191 | 2026-01-15 13:42:02 | INFO     | func/test_llava.py:96 | run_test_llava | 604/625: A black and white cat with a blue collar standing in the grass.
+2919191 | 2026-01-15 13:42:04 | INFO     | func/test_llava.py:96 | run_test_llava | 605/625: A row of boats are parked on a dock in a park.
+2919191 | 2026-01-15 13:42:07 | INFO     | func/test_llava.py:96 | run_test_llava | 606/625: Two bears playing together in a grassy field.
+2919191 | 2026-01-15 13:42:09 | INFO     | func/test_llava.py:96 | run_test_llava | 607/625: A dog with a white face and black and white fur.
+2919191 | 2026-01-15 13:42:12 | INFO     | func/test_llava.py:96 | run_test_llava | 608/625: A bunch of pineapples are displayed in a market with a sign above them.
+2919191 | 2026-01-15 13:42:14 | INFO     | func/test_llava.py:96 | run_test_llava | 609/625: A plate of pasta with meat and broccoli on top.
+2919191 | 2026-01-15 13:42:17 | INFO     | func/test_llava.py:96 | run_test_llava | 610/625: A man standing on skis in the snow with a mountain in the background.
+2919191 | 2026-01-15 13:42:19 | INFO     | func/test_llava.py:96 | run_test_llava | 611/625: A collage of different slices of pizza on a plate.
+2919191 | 2026-01-15 13:42:22 | INFO     | func/test_llava.py:96 | run_test_llava | 612/625: A living room with a couch and a mirror on the wall.
+2919191 | 2026-01-15 13:42:24 | INFO     | func/test_llava.py:96 | run_test_llava | 613/625: A man is cutting a pizza with a knife in a kitchen.
+2919191 | 2026-01-15 13:42:27 | INFO     | func/test_llava.py:96 | run_test_llava | 614/625: Two laptops and a mouse on a table with a person sitting on the floor.
+2919191 | 2026-01-15 13:42:29 | INFO     | func/test_llava.py:96 | run_test_llava | 615/625: A vase of flowers is sitting on a table in a room.
+2919191 | 2026-01-15 13:42:31 | INFO     | func/test_llava.py:96 | run_test_llava | 616/625: A man taking a picture of a bathroom stall with his cell phone.
+2919191 | 2026-01-15 13:42:34 | INFO     | func/test_llava.py:96 | run_test_llava | 617/625: Two giraffes standing in a grassy field.
+2919191 | 2026-01-15 13:42:36 | INFO     | func/test_llava.py:96 | run_test_llava | 618/625: A green bus is driving down a street with a motorcycle behind it.
+2919191 | 2026-01-15 13:42:39 | INFO     | func/test_llava.py:96 | run_test_llava | 619/625: A bird flying over the ocean with its wings spread out.
+2919191 | 2026-01-15 13:42:41 | INFO     | func/test_llava.py:96 | run_test_llava | 620/625: A group of people in a boat with an umbrella to protect them from the rain.
+2919191 | 2026-01-15 13:42:44 | INFO     | func/test_llava.py:96 | run_test_llava | 621/625: Two men standing in a yard with a frisbee in the air.
+2919191 | 2026-01-15 13:42:46 | INFO     | func/test_llava.py:96 | run_test_llava | 622/625: A donut with sprinkles and a pair of dumbbells.
+2919191 | 2026-01-15 13:42:48 | INFO     | func/test_llava.py:96 | run_test_llava | 623/625: A white computer monitor sitting on a desk with a keyboard and mouse.
+2919191 | 2026-01-15 13:42:51 | INFO     | func/test_llava.py:96 | run_test_llava | 624/625: A young boy wearing a helmet and holding a baseball bat.
+2919191 | 2026-01-15 13:42:51 | INFO     | func/test_llava.py:100 | run_test_llava | finish testing
+--------+---------------------+----------+------------------------+----------------+---------------------------------------------------
+2919191 | 2026-01-15 13:42:51 | INFO     |              logab:0   | log_wrap       | Execution time 25 minutes 37.1393 seconds
